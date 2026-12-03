@@ -194,8 +194,8 @@ function buildPage(lang) {
 
   // The blog is Spanish only: link it from the Spanish page when it has content
   const recursos = lang === DEFAULT && ARTICLES.length;
-  html = html.replace(/\n([ \t]*)<!--RECURSOS-NAV-->/, (_, i) => (recursos ? `\n${i}<li><a href="recursos/">Recursos</a></li>` : ""));
-  html = html.replace(/\n([ \t]*)<!--RECURSOS-FOOTER-->/, (_, i) => (recursos ? `\n${i}<a href="recursos/">Recursos</a>` : ""));
+  html = html.replace(/\n([ \t]*)<!--RECURSOS-NAV-->/, (_, i) => (recursos ? `\n${i}<li><a href="recursos/">Blog</a></li>` : ""));
+  html = html.replace(/\n([ \t]*)<!--RECURSOS-FOOTER-->/, (_, i) => (recursos ? `\n${i}<a href="recursos/">Blog</a>` : ""));
   html = recursoLinks(html, lang, ARTICLES);
 
   html = relink(html, base, lang);
@@ -217,8 +217,8 @@ function buildStartups(lang) {
   const base = lang === DEFAULT ? "../" : "../../";
   let html = translate(startupsTemplate, lang);
   const recursos = lang === DEFAULT && ARTICLES.length;
-  html = html.replace(/\n([ \t]*)<!--RECURSOS-NAV-->/, (_, i) => (recursos ? `\n${i}<li><a href="recursos/">Recursos</a></li>` : ""));
-  html = html.replace(/\n([ \t]*)<!--RECURSOS-FOOTER-->/, (_, i) => (recursos ? `\n${i}<a href="recursos/">Recursos</a>` : ""));
+  html = html.replace(/\n([ \t]*)<!--RECURSOS-NAV-->/, (_, i) => (recursos ? `\n${i}<li><a href="recursos/">Blog</a></li>` : ""));
+  html = html.replace(/\n([ \t]*)<!--RECURSOS-FOOTER-->/, (_, i) => (recursos ? `\n${i}<a href="recursos/">Blog</a>` : ""));
   html = recursoLinks(html, lang, ARTICLES);
   html = relink(html, base, lang);
   html = legalLinks(html, base, lang);

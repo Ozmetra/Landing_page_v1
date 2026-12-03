@@ -17,7 +17,7 @@ Ozmetra aplica LightStartup y LightSME, marcos de evaluación de procesos desarr
 ## Páginas principales
 - Para programas (aceleradoras, incubadoras, viveros): https://ozmetra.com/
 - Diagnóstico para startups: https://ozmetra.com/startups/
-- Recursos: https://ozmetra.com/recursos/
+- Blog: https://ozmetra.com/recursos/
 
 ## Guías
 - [Documentos obligatorios de la ISO 9001 para una pyme: la lista completa](https://ozmetra.com/recursos/documentos-obligatorios-iso-9001/): Documentos obligatorios de la ISO 9001: qué información hay que mantener y conservar, qué no es obligatorio y el enfoque mínimo. Checklist gratis.
