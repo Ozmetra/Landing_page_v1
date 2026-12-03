@@ -48,6 +48,7 @@ export function recursoLinks(html, lang, articles) {
 export const pageUrl = (lang) => (lang === DEFAULT_LANG ? `${SITE_URL}/` : `${SITE_URL}/${lang}/`);
 export const articleUrl = (slug) => `${SITE_URL}/recursos/${slug}/`;
 export const startupsUrl = (lang) => `${pageUrl(lang)}startups/`;
+export const isoUrl = `${SITE_URL}/iso-9001/`; // Spanish only
 
 export function readAuthors() {
   const file = join(CONTENT, "autores.json");
@@ -100,6 +101,12 @@ ${alts}
 ${stAlts}
     <xhtml:link rel="alternate" hreflang="x-default" href="${startupsUrl(DEFAULT_LANG)}"/>
   </url>`);
+  const iso = [`  <url>
+    <loc>${isoUrl}</loc>
+    <lastmod>${lastChange("tools/iso9001.template.html")}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>`];
   const recursos = articles.length
     ? [`  <url>
     <loc>${SITE_URL}/recursos/</loc>
@@ -115,7 +122,7 @@ ${stAlts}
     : [];
   writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[...home, ...startups, ...recursos].join("\n")}
+${[...home, ...startups, ...iso, ...recursos].join("\n")}
 </urlset>
 `);
 }

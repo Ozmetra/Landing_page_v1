@@ -1718,3 +1718,16 @@ html:is([lang="fr"], [lang="de"], [lang="it"]) .st-hero h1 { font-size: clamp(2.
 /* Nav (2026-11-23): Log in · Sign up · Start free; below 1200px Log in and Sign up live in the menu */
 .nav-register { white-space: nowrap; }
 @media (max-width: 1200px) { .nav-register { display: none; } }
+
+/* ---------- /iso-9001: Ozmetra Compliance, ISO 9001 for SMEs (Spanish only) ---------- */
+.iso-price { padding: clamp(26px, 3.4vw, 36px); display: flex; flex-direction: column; gap: 14px; align-self: center; }
+.iso-amount { margin: 0; display: flex; align-items: baseline; gap: 10px; color: var(--on-tinta); }
+.iso-amount .mono { font-size: clamp(2.6rem, 4.4vw, 3.4rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1; }
+.iso-vat { font-size: 15px; color: var(--on-tinta-soft); }
+.iso-launch { margin: 0; display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: var(--r-inner); background: rgba(198, 242, 78, 0.14); color: var(--on-tinta); font-size: 14.5px; line-height: 1.45; }
+.iso-launch .ph { flex: none; font-size: 20px; color: var(--lima); }
+.iso-launch b { color: var(--lima); }
+.iso-facts { list-style: none; margin: 4px 0 0; padding: 14px 0 0; border-top: 1px solid var(--tinta-line); display: grid; gap: 10px; color: var(--on-tinta-soft); font-size: 14.5px; }
+.iso-facts li { display: flex; gap: 10px; align-items: center; }
+.iso-facts .ph { font-size: 18px; color: var(--on-tinta); }
+.iso-faq { max-width: 860px; }

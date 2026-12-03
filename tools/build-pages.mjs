@@ -18,7 +18,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
-import { readArticles, writeSitemap, startupsUrl, recursoLinks, ASSET_VERSION } from "./recursos-lib.mjs";
+import { readArticles, writeSitemap, startupsUrl, isoUrl, recursoLinks, ASSET_VERSION } from "./recursos-lib.mjs";
 
 // ---- Change this when the final domain is known (no trailing slash) ----
 const SITE_URL = process.env.SITE_URL || "https://ozmetra.com";
@@ -39,6 +39,7 @@ const I18N = sandbox.window.I18N;
 const readText = (path) => readFileSync(path, "utf8").replace(/\r\n/g, "\n");
 const template = readText(join(ROOT, "tools", "index.template.html"));
 const startupsTemplate = readText(join(ROOT, "tools", "startups.template.html"));
+const isoTemplate = readText(join(ROOT, "tools", "iso9001.template.html"));
 
 // Legal texts, as legal.js renders them
 const legalSandbox = { window: {} };
@@ -197,6 +198,8 @@ function buildPage(lang) {
   html = html.replace(/\n([ \t]*)<!--RECURSOS-NAV-->/, (_, i) => (recursos ? `\n${i}<li><a href="recursos/">Recursos</a></li>` : ""));
   html = html.replace(/\n([ \t]*)<!--RECURSOS-FOOTER-->/, (_, i) => (recursos ? `\n${i}<a href="recursos/">Recursos</a>` : ""));
   html = recursoLinks(html, lang, ARTICLES);
+  // Spanish only: footer link to the ISO 9001 page for SMEs
+  html = html.replace(/\n([ \t]*)<!--ISO-FOOTER-->/, (_, i) => (lang === DEFAULT ? `\n${i}<a href="iso-9001/">ISO 9001 para pymes</a>` : ""));
 
   html = relink(html, base, lang);
   html = legalLinks(html, base, lang);
@@ -220,6 +223,8 @@ function buildStartups(lang) {
   html = html.replace(/\n([ \t]*)<!--RECURSOS-NAV-->/, (_, i) => (recursos ? `\n${i}<li><a href="recursos/">Recursos</a></li>` : ""));
   html = html.replace(/\n([ \t]*)<!--RECURSOS-FOOTER-->/, (_, i) => (recursos ? `\n${i}<a href="recursos/">Recursos</a>` : ""));
   html = recursoLinks(html, lang, ARTICLES);
+  // Spanish only: footer link to the ISO 9001 page for SMEs
+  html = html.replace(/\n([ \t]*)<!--ISO-FOOTER-->/, (_, i) => (lang === DEFAULT ? `\n${i}<a href="iso-9001/">ISO 9001 para pymes</a>` : ""));
   html = relink(html, base, lang);
   html = legalLinks(html, base, lang);
   html = html.replaceAll("{{HOME}}", "../");
@@ -257,6 +262,69 @@ function buildCuenta(lang) {
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), html);
   return `${lang}: ${pageUrl(lang)}cuenta/`;
+}
+
+// /iso-9001: Ozmetra Compliance, ISO 9001 preparation for SMEs. Spanish only, so its texts
+// live in the template and only the shared keys (consent, errors) come from i18n.js.
+const ISO_TITLE = "ISO 9001 para pymes en 6 semanas, a precio cerrado | Ozmetra";
+const ISO_DESC = "Preparamos la ISO 9001 de tu pyme en 6 semanas por 1.490 €: diagnóstico, documentación, auditoría interna y formación, listos para la certificadora. Ideal si os la piden en licitaciones.";
+function isoHead(base) {
+  const url = isoUrl;
+  const ogImage = `${SITE_URL}/og/og-es.png`;
+  const ld = {
+    "@context": "https://schema.org",
+    "@graph": [
+      ORG, WEBSITE,
+      { "@type": "WebPage", "@id": `${url}#webpage`, url, name: ISO_TITLE, description: ISO_DESC, inLanguage: "es", isPartOf: { "@id": `${SITE_URL}/#website` } },
+      {
+        "@type": "Service", "@id": `${url}#service`, name: "Preparación ISO 9001 para pymes",
+        serviceType: "ISO 9001 implementation", description: ISO_DESC, inLanguage: "es", url, areaServed: "ES",
+        provider: { "@id": `${SITE_URL}/#org` },
+        audience: { "@type": "BusinessAudience", audienceType: "Small and medium-sized businesses of 10 to 100 people" },
+        offers: { "@type": "Offer", price: "1490", priceCurrency: "EUR", priceSpecification: { "@type": "PriceSpecification", price: "1490", priceCurrency: "EUR", valueAddedTaxIncluded: false } },
+      },
+    ],
+  };
+  // Spanish only: no hreflang alternates, the canonical is enough
+  return [
+    `  <title>${esc(ISO_TITLE)}</title>`,
+    `  <meta name="description" content="${escAttr(ISO_DESC)}">`,
+    `  <meta name="keywords" content="ISO 9001, ISO 9001 pymes, implantar ISO 9001, certificación ISO 9001, ISO 9001 licitaciones, solvencia técnica, sistema de gestión de calidad">`,
+    `  <meta name="robots" content="index, follow, max-image-preview:large">`,
+    `  <link rel="canonical" href="${url}">`,
+    `  <meta property="og:type" content="website">`,
+    `  <meta property="og:site_name" content="Ozmetra">`,
+    `  <meta property="og:title" content="${escAttr(ISO_TITLE)}">`,
+    `  <meta property="og:description" content="${escAttr(ISO_DESC)}">`,
+    `  <meta property="og:url" content="${url}">`,
+    `  <meta property="og:image" content="${ogImage}">`,
+    `  <meta property="og:locale" content="es_ES">`,
+    `  <meta name="twitter:card" content="summary_large_image">`,
+    `  <link rel="icon" href="${base}assets/ozmetra-icono-app.svg" type="image/svg+xml">`,
+    `  <link rel="icon" href="${base}assets/ozmetra-icono-app-192.png" type="image/png" sizes="192x192">`,
+    `  <link rel="apple-touch-icon" href="${base}assets/apple-touch-icon.png">`,
+    `  <link rel="manifest" href="${base}site.webmanifest">`,
+    `  <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`,
+  ].join("\n");
+}
+
+function buildIso() {
+  const base = "../";
+  let html = translate(isoTemplate, DEFAULT);
+  const recursos = ARTICLES.length;
+  html = html.replace(/\n([ \t]*)<!--RECURSOS-NAV-->/, (_, i) => (recursos ? `\n${i}<li><a href="recursos/">Recursos</a></li>` : ""));
+  html = html.replace(/\n([ \t]*)<!--RECURSOS-FOOTER-->/, (_, i) => (recursos ? `\n${i}<a href="recursos/">Recursos</a>` : ""));
+  html = recursoLinks(html, DEFAULT, ARTICLES);
+  html = relink(html, base, DEFAULT);
+  html = legalLinks(html, base, DEFAULT);
+  html = html.replaceAll("{{HOME}}", "../");
+  html = html.replace("<!--SEO-->", isoHead(base).trimStart());
+  html = html.replace(/<html lang="es"><!--HTMLATTRS-->/, `<html lang="es" data-page-lang="es" data-base="${base}">`);
+  html = html.replaceAll("__V__", VERSION);
+  const dir = join(OUT, "iso-9001");
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "index.html"), html);
+  return `es: ${isoUrl}`;
 }
 
 // Legal pages: legal.js renders the chosen language, but the Spanish text is also written
@@ -314,6 +382,7 @@ console.log(`SITE_URL = ${SITE_URL}`);
 for (const l of LANGS) console.log(buildPage(l));
 for (const l of LANGS) console.log(buildStartups(l));
 for (const l of LANGS) console.log(buildCuenta(l));
+console.log(buildIso());
 console.log(buildLegal("terminos.html", "terms"), "·", buildLegal("privacidad.html", "privacy"));
 buildSitemap();
 console.log("sitemap.xml, robots.txt, site.webmanifest");
