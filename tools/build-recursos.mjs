@@ -111,7 +111,7 @@ ${extra}
   <link rel="icon" href="/assets/ozmetra-icono-app.svg" type="image/svg+xml">
   <link rel="icon" href="/assets/ozmetra-icono-app-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="alternate" type="application/rss+xml" title="Recursos · Ozmetra" href="/recursos/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Blog · Ozmetra" href="/recursos/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -132,7 +132,7 @@ const NAV = `<header class="nav is-scrolled" id="top">
       <li><a href="/#programa">Para programas</a></li>
       <li><a href="/startups/">Para startups</a></li>
       <li><a href="/#como-funciona">Cómo funciona</a></li>
-      <li><a href="/recursos/" aria-current="page">Recursos</a></li>
+      <li><a href="/recursos/" aria-current="page">Blog</a></li>
     </ul>
     <div class="nav-actions">
       <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Cambiar a modo claro">
@@ -150,7 +150,7 @@ const FOOTER = `<footer class="footer">
     <nav aria-label="Pie de página">
       <a href="/">Inicio</a>
       <a href="/startups/">Para startups</a>
-      <a href="/recursos/">Recursos</a>
+      <a href="/recursos/">Blog</a>
       <a href="/terminos.html">Términos de Servicio</a>
       <a href="/privacidad.html">Política de Privacidad</a>
     </nav>
@@ -248,7 +248,7 @@ function articlePage(a, all, authors) {
       {
         "@type": "BreadcrumbList", itemListElement: [
           { "@type": "ListItem", position: 1, name: "Inicio", item: `${SITE_URL}/` },
-          { "@type": "ListItem", position: 2, name: "Recursos", item: `${SITE_URL}/recursos/` },
+          { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/recursos/` },
           { "@type": "ListItem", position: 3, name: a.titulo, item: url },
         ],
       },
@@ -273,7 +273,7 @@ ${NAV}
 
 <main class="rc">
   <div class="wrap">
-    <nav class="rc-crumbs" aria-label="Migas de pan"><a href="/">Inicio</a><i class="ph ph-caret-right" aria-hidden="true"></i><a href="/recursos/">Recursos</a><i class="ph ph-caret-right" aria-hidden="true"></i><span>${esc(tema.nombre)}</span></nav>
+    <nav class="rc-crumbs" aria-label="Migas de pan"><a href="/">Inicio</a><i class="ph ph-caret-right" aria-hidden="true"></i><a href="/recursos/">Blog</a><i class="ph ph-caret-right" aria-hidden="true"></i><span>${esc(tema.nombre)}</span></nav>
 
     <header class="rc-head">
       <p class="rc-topic"><i class="ph ${tema.icono}" aria-hidden="true"></i>${esc(tema.nombre)}${a.pilar ? '<span class="rc-pillar">Guía principal</span>' : ""}</p>
@@ -356,7 +356,7 @@ function card(a) {
 // ---------- Index page ----------
 function indexPage(all) {
   const url = `${SITE_URL}/recursos/`;
-  const title = "Recursos para ordenar los procesos de tu startup · Ozmetra";
+  const title = "Blog: procesos claros para tu startup · Ozmetra";
   const description = "Guías y checklists gratis para startups: preparar una auditoría ISO, entrar en una aceleradora, pasar una due diligence, fijar OKR y escalar procesos.";
   const groups = Object.entries(TEMAS)
     .map(([key, t]) => ({ key, t, items: all.filter((a) => a.tema === key).sort((x, y) => (y.pilar ? 1 : 0) - (x.pilar ? 1 : 0)) }))
@@ -376,7 +376,7 @@ ${NAV}
 <main class="rc">
   <div class="wrap">
     <header class="rc-index-head">
-      <p class="rc-kicker">Recursos</p>
+      <p class="rc-kicker">Blog</p>
       <h1>Procesos claros para una startup que crece</h1>
       <p class="rc-deck">Guías prácticas con checklists y plantillas gratuitas. Escritas desde el método de Ozmetra, basado en los marcos LightStartup y LightSME de la Universidad Rey Juan Carlos.</p>
     </header>
@@ -412,7 +412,7 @@ function feed(all) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>Recursos · Ozmetra</title>
+    <title>Blog · Ozmetra</title>
     <link>${SITE_URL}/recursos/</link>
     <description>Guías, checklists y plantillas para los procesos de tu startup.</description>
     <language>es-es</language>
@@ -443,7 +443,7 @@ ${PAPERS.map((p) => `- ${p.name} (${p.isPartOf}, ${p.datePublished}): ${p.url}`)
 ## Páginas principales
 - Para programas (aceleradoras, incubadoras, viveros): ${SITE_URL}/
 - Diagnóstico para startups: ${SITE_URL}/startups/
-- Recursos: ${SITE_URL}/recursos/
+- Blog: ${SITE_URL}/recursos/
 
 ## Guías
 ${all.map((a) => `- [${a.titulo}](${articleUrl(a.slug)}): ${a.descripcion}`).join("\n")}
