@@ -1,0 +1,198 @@
+{
+  "slug": "documentos-obligatorios-iso-9001",
+  "titulo": "Documentos obligatorios de la ISO 9001 para una pyme: la lista completa",
+  "tituloSeo": "Documentos obligatorios de la ISO 9001: lista completa",
+  "descripcion": "Documentos obligatorios de la ISO 9001: qué información hay que mantener y conservar, qué no es obligatorio y el enfoque mínimo. Checklist gratis.",
+  "entradilla": "La lista completa de la información documentada que exige la ISO 9001, qué es opcional aunque te lo vendan como obligatorio y cómo cubrirlo con lo mínimo, con una checklist descargable.",
+  "tema": "iso",
+  "pilar": false,
+  "palabraClave": "documentos obligatorios ISO 9001",
+  "palabrasSecundarias": [
+    "documentación ISO 9001",
+    "información documentada ISO 9001",
+    "requisitos documentales ISO 9001 pyme"
+  ],
+  "autor": "angel",
+  "publicado": "2026-12-03",
+  "actualizado": "2026-12-03",
+  "faq": [
+    {
+      "pregunta": "¿Qué documentos son obligatorios en la ISO 9001?",
+      "respuesta": "Hay que mantener el alcance del sistema, la política de la calidad, los objetivos de la calidad y la información necesaria para que los procesos funcionen. Además hay que conservar registros como la evidencia de competencia, la evaluación de proveedores, los resultados de seguimiento, la auditoría interna, la revisión por la dirección y las no conformidades con sus acciones correctivas."
+    },
+    {
+      "pregunta": "¿Es obligatorio el manual de calidad en la ISO 9001?",
+      "respuesta": "No. Era habitual con la versión de 2008, pero desde la de 2015 no es un requisito. Puedes tenerlo si te resulta útil."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre mantener y conservar información documentada?",
+      "respuesta": "Mantener se refiere a documentos que describen cómo trabajas y se actualizan, como la política de calidad. Conservar se refiere a registros que demuestran que algo ocurrió, como el resultado de una auditoría, y que se guardan sin modificarse."
+    },
+    {
+      "pregunta": "¿Hay que escribir un procedimiento para cada proceso?",
+      "respuesta": "No. La norma pide la información documentada necesaria para que los procesos funcionen, y eso lo decide la empresa. En una pyme suele bastar con una ficha de una página para cada proceso crítico."
+    },
+    {
+      "pregunta": "¿Cambian los documentos obligatorios con la ISO 9001:2026?",
+      "respuesta": "La versión de 2026 es una evolución que mantiene la estructura de cláusulas de la de 2015. Si te certificas con la nueva versión, confirma con tu entidad certificadora si alguna referencia ha cambiado."
+    }
+  ],
+  "relacionados": [
+    "iso-9001-startups",
+    "auditoria-iso",
+    "escalar-procesos-startup"
+  ],
+  "recurso": {
+    "tipo": "checklist",
+    "titulo": "Checklist de documentos obligatorios de la ISO 9001",
+    "descripcion": "Marca cada documento y registro que ya tienes y puedes enseñar. Los que no marques son tu lista de pendientes; los críticos son los que más suelen faltar en la auditoría.",
+    "secciones": [
+      {
+        "titulo": "Documentos que hay que mantener",
+        "items": [
+          {
+            "texto": "Alcance del sistema de gestión de la calidad",
+            "detalle": "Cláusula 4.3. Incluye qué requisitos no aplican y por qué.",
+            "critico": true
+          },
+          {
+            "texto": "Política de la calidad aprobada y comunicada",
+            "detalle": "Cláusula 5.2.",
+            "critico": true
+          },
+          {
+            "texto": "Objetivos de la calidad medibles, con responsable y plazo",
+            "detalle": "Cláusula 6.2.",
+            "critico": true
+          },
+          {
+            "texto": "Fichas de los procesos críticos, en la medida necesaria",
+            "detalle": "Cláusulas 4.4 y 8.1."
+          },
+          {
+            "texto": "Mapa de procesos",
+            "detalle": "No es obligatorio como documento, pero casi todas las certificadoras esperan verlo."
+          }
+        ]
+      },
+      {
+        "titulo": "Personas y recursos",
+        "items": [
+          {
+            "texto": "Evidencia de competencia de quienes hacen trabajos críticos",
+            "detalle": "Cláusula 7.2: formación, titulación o experiencia.",
+            "critico": true
+          },
+          {
+            "texto": "Evidencia de que los equipos de medición son adecuados",
+            "detalle": "Cláusula 7.1.5. Solo si mides o verificas con equipos."
+          }
+        ]
+      },
+      {
+        "titulo": "Clientes, diseño y prestación del servicio",
+        "items": [
+          {
+            "texto": "Revisión de los requisitos del cliente antes de comprometerte",
+            "detalle": "Cláusula 8.2.3: propuestas, contratos, cambios.",
+            "critico": true
+          },
+          {
+            "texto": "Registros de diseño y desarrollo: entradas, controles, salidas y cambios",
+            "detalle": "Cláusula 8.3. Solo si diseñas tus productos o servicios."
+          },
+          {
+            "texto": "Revisión de los cambios en la prestación del servicio",
+            "detalle": "Cláusula 8.5.6."
+          },
+          {
+            "texto": "Trazabilidad y propiedad del cliente",
+            "detalle": "Cláusulas 8.5.2 y 8.5.3. Solo si aplican."
+          }
+        ]
+      },
+      {
+        "titulo": "Proveedores y entregas",
+        "items": [
+          {
+            "texto": "Evaluación, selección y seguimiento de proveedores externos",
+            "detalle": "Cláusula 8.4.1.",
+            "critico": true
+          },
+          {
+            "texto": "Liberación de productos y servicios: qué se verificó y quién lo autorizó",
+            "detalle": "Cláusula 8.6."
+          },
+          {
+            "texto": "Registro de salidas no conformes y qué se hizo con ellas",
+            "detalle": "Cláusula 8.7.2."
+          }
+        ]
+      },
+      {
+        "titulo": "Evaluación y mejora",
+        "items": [
+          {
+            "texto": "Resultados del seguimiento y la medición de procesos e indicadores",
+            "detalle": "Cláusula 9.1.1."
+          },
+          {
+            "texto": "Programa de auditoría interna y resultados",
+            "detalle": "Cláusula 9.2.2.",
+            "critico": true
+          },
+          {
+            "texto": "Resultados de la revisión por la dirección",
+            "detalle": "Cláusula 9.3.3.",
+            "critico": true
+          },
+          {
+            "texto": "No conformidades, acciones tomadas y resultados de las acciones correctivas",
+            "detalle": "Cláusula 10.2.2.",
+            "critico": true
+          }
+        ]
+      },
+      {
+        "titulo": "Control de la documentación",
+        "items": [
+          {
+            "texto": "Cada documento tiene fecha, versión y responsable"
+          },
+          {
+            "texto": "Hay un índice de evidencias que dice dónde está cada registro"
+          },
+          {
+            "texto": "Los registros se guardan protegidos y se pueden encontrar rápido"
+          },
+          {
+            "texto": "Lo escrito coincide con lo que se hace de verdad",
+            "critico": true
+          }
+        ]
+      }
+    ],
+    "niveles": [
+      {
+        "desde": 0,
+        "titulo": "Casi todo por hacer",
+        "texto": "Empieza por lo que más pesa y menos cuesta: alcance, política y objetivos de calidad. Son dos páginas y la base de todo lo demás."
+      },
+      {
+        "desde": 40,
+        "titulo": "Base hecha",
+        "texto": "Tienes los documentos principales; faltan registros. Haz el índice de evidencias y decide quién genera cada registro que no existe."
+      },
+      {
+        "desde": 70,
+        "titulo": "Casi completa",
+        "texto": "Te quedan pocos huecos. Cierra los críticos pendientes y haz la auditoría interna y la revisión por la dirección si aún no las tienes."
+      },
+      {
+        "desde": 90,
+        "titulo": "Documentación lista",
+        "texto": "Cubres la información documentada que pide la norma. Comprueba en una auditoría interna que lo escrito coincide con lo que se hace."
+      }
+    ]
+  }
+}

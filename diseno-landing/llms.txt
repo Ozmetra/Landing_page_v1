@@ -20,6 +20,7 @@ Ozmetra aplica LightStartup y LightSME, marcos de evaluación de procesos desarr
 - Recursos: https://ozmetra.com/recursos/
 
 ## Guías
+- [Documentos obligatorios de la ISO 9001 para una pyme: la lista completa](https://ozmetra.com/recursos/documentos-obligatorios-iso-9001/): Documentos obligatorios de la ISO 9001: qué información hay que mantener y conservar, qué no es obligatorio y el enfoque mínimo. Checklist gratis.
 - [Ejemplos de OKR para startups según su fase: pre-seed, seed y Serie A](https://ozmetra.com/recursos/ejemplos-okr-startup/): Ejemplos de OKR para startups por área (producto, ventas, marketing, clientes, operaciones y personas) y por fase, con errores típicos y plantilla gratis.
 - [Los procesos que se rompen cuando una startup pasa de 10 a 50 personas](https://ozmetra.com/recursos/procesos-que-se-rompen-al-crecer/): Los siete procesos que se rompen al crecer una startup de 10 a 50 personas, las señales para detectarlos a tiempo y un arreglo barato para cada uno.
 - [Qué revisa un inversor antes de una Serie A (y qué suele faltar)](https://ozmetra.com/recursos/que-revisa-un-inversor-serie-a/): Qué revisa un inversor antes de una Serie A: diferencias con la seed, preguntas operativas, fallos que retrasan el cierre y checklist de preparación gratis.
