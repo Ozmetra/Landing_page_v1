@@ -42,10 +42,9 @@
     }
   ],
   "relacionados": [
+    "documentos-obligatorios-iso-9001",
     "auditoria-iso",
-    "escalar-procesos-startup",
-    "checklist-due-diligence-operativa",
-    "plantilla-okr-startup"
+    "escalar-procesos-startup"
   ],
   "recurso": {
     "tipo": "checklist",

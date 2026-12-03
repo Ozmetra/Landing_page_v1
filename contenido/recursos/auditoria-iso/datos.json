@@ -47,9 +47,9 @@
     }
   ],
   "relacionados": [
+    "documentos-obligatorios-iso-9001",
     "iso-9001-startups",
-    "modelo-madurez-procesos",
-    "escalar-procesos-startup"
+    "modelo-madurez-procesos"
   ],
   "recurso": {
     "tipo": "checklist",
@@ -59,54 +59,120 @@
       {
         "titulo": "Antes de auditar",
         "items": [
-          { "texto": "Hay un programa de auditoría con procesos, cláusulas, auditor y fecha", "critico": true },
-          { "texto": "Quien audita cada proceso no es quien lo hace", "detalle": "Otro equipo, otra startup o un auditor externo.", "critico": true },
-          { "texto": "Hay una lista de comprobación con una pregunta por requisito" },
-          { "texto": "Las personas que se van a entrevistar saben cuándo y para qué" }
+          {
+            "texto": "Hay un programa de auditoría con procesos, cláusulas, auditor y fecha",
+            "critico": true
+          },
+          {
+            "texto": "Quien audita cada proceso no es quien lo hace",
+            "detalle": "Otro equipo, otra startup o un auditor externo.",
+            "critico": true
+          },
+          {
+            "texto": "Hay una lista de comprobación con una pregunta por requisito"
+          },
+          {
+            "texto": "Las personas que se van a entrevistar saben cuándo y para qué"
+          }
         ]
       },
       {
         "titulo": "Sistema y liderazgo",
         "items": [
-          { "texto": "El alcance del sistema está por escrito y coincide con lo que hacéis", "critico": true },
-          { "texto": "La política está aprobada por la dirección y el equipo la conoce" },
-          { "texto": "Los objetivos tienen indicador, responsable y datos de avance", "critico": true },
-          { "texto": "Los riesgos y oportunidades tienen acciones decididas" }
+          {
+            "texto": "El alcance del sistema está por escrito y coincide con lo que hacéis",
+            "critico": true
+          },
+          {
+            "texto": "La política está aprobada por la dirección y el equipo la conoce"
+          },
+          {
+            "texto": "Los objetivos tienen indicador, responsable y datos de avance",
+            "critico": true
+          },
+          {
+            "texto": "Los riesgos y oportunidades tienen acciones decididas"
+          }
         ]
       },
       {
         "titulo": "Procesos y evidencias",
         "items": [
-          { "texto": "Cada proceso clave tiene dueño y forma de control" },
-          { "texto": "Se han revisado muestras elegidas por el auditor, no preparadas", "detalle": "Tickets, altas de cliente, cambios en producción." },
-          { "texto": "Lo que dicen los documentos coincide con lo que cuentan las personas", "critico": true },
-          { "texto": "Hay registros de formación o experiencia en los roles críticos" },
-          { "texto": "Las incidencias y reclamaciones quedan registradas y cerradas" }
+          {
+            "texto": "Cada proceso clave tiene dueño y forma de control"
+          },
+          {
+            "texto": "Se han revisado muestras elegidas por el auditor, no preparadas",
+            "detalle": "Tickets, altas de cliente, cambios en producción."
+          },
+          {
+            "texto": "Lo que dicen los documentos coincide con lo que cuentan las personas",
+            "critico": true
+          },
+          {
+            "texto": "Hay registros de formación o experiencia en los roles críticos"
+          },
+          {
+            "texto": "Las incidencias y reclamaciones quedan registradas y cerradas"
+          }
         ]
       },
       {
         "titulo": "Solo ISO/IEC 20000-1",
         "items": [
-          { "texto": "Hay catálogo de servicios y acuerdos de nivel de servicio con los clientes" },
-          { "texto": "Incidencias, peticiones, problemas y cambios siguen un proceso definido" },
-          { "texto": "Disponibilidad, capacidad y continuidad del servicio se miden y se prueban" }
+          {
+            "texto": "Hay catálogo de servicios y acuerdos de nivel de servicio con los clientes"
+          },
+          {
+            "texto": "Incidencias, peticiones, problemas y cambios siguen un proceso definido"
+          },
+          {
+            "texto": "Disponibilidad, capacidad y continuidad del servicio se miden y se prueban"
+          }
         ]
       },
       {
         "titulo": "Después de auditar",
         "items": [
-          { "texto": "El informe clasifica cada hallazgo y cita su evidencia", "critico": true },
-          { "texto": "Cada no conformidad tiene análisis de causa, acción, responsable y plazo", "critico": true },
-          { "texto": "Se ha comprobado que las acciones funcionaron" },
-          { "texto": "La revisión por la dirección ha tratado los resultados y está registrada", "critico": true }
+          {
+            "texto": "El informe clasifica cada hallazgo y cita su evidencia",
+            "critico": true
+          },
+          {
+            "texto": "Cada no conformidad tiene análisis de causa, acción, responsable y plazo",
+            "critico": true
+          },
+          {
+            "texto": "Se ha comprobado que las acciones funcionaron"
+          },
+          {
+            "texto": "La revisión por la dirección ha tratado los resultados y está registrada",
+            "critico": true
+          }
         ]
       }
     ],
     "niveles": [
-      { "desde": 0, "titulo": "Sin auditoría todavía", "texto": "Empieza por el programa y el alcance. Con eso y una lista de comprobación puedes hacer tu primera auditoría interna en unas semanas." },
-      { "desde": 40, "titulo": "Auditoría a medias", "texto": "Tienes piezas, pero faltan evidencias o el cierre de acciones. Elige muestras reales y termina el ciclo hasta la revisión por la dirección." },
-      { "desde": 70, "titulo": "Casi listo", "texto": "Cierra los puntos críticos pendientes y confirma fechas con una entidad de certificación acreditada." },
-      { "desde": 90, "titulo": "Listo para la certificadora", "texto": "Tu auditoría interna se parece a la que vas a pasar. Ensaya con cada dueño de proceso cómo enseñará sus evidencias." }
+      {
+        "desde": 0,
+        "titulo": "Sin auditoría todavía",
+        "texto": "Empieza por el programa y el alcance. Con eso y una lista de comprobación puedes hacer tu primera auditoría interna en unas semanas."
+      },
+      {
+        "desde": 40,
+        "titulo": "Auditoría a medias",
+        "texto": "Tienes piezas, pero faltan evidencias o el cierre de acciones. Elige muestras reales y termina el ciclo hasta la revisión por la dirección."
+      },
+      {
+        "desde": 70,
+        "titulo": "Casi listo",
+        "texto": "Cierra los puntos críticos pendientes y confirma fechas con una entidad de certificación acreditada."
+      },
+      {
+        "desde": 90,
+        "titulo": "Listo para la certificadora",
+        "texto": "Tu auditoría interna se parece a la que vas a pasar. Ensaya con cada dueño de proceso cómo enseñará sus evidencias."
+      }
     ]
   }
 }
