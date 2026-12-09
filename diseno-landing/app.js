@@ -497,14 +497,12 @@
   const planValue = () => (planRadios.find((r) => r.checked) || planRadios[0]).value;
   const submitLabel = $("[data-waitlist-form] button[type=submit] [data-i18n]");
   // Programme plans ask for the type of programme and are usually requested by the programme
-  // team; paid plans "request a plan" instead of "start free"
+  // team. Every plan starts with a free pilot, so the button always asks for one
   function applyPlan(plan) {
     const isProgram = plan === "programs";
     programField.hidden = !isProgram;
     if (isProgram && wlRole.value === "founder") wlRole.value = "director";
     if (!isProgram && wlRole.value === "director") wlRole.value = "founder";
-    submitLabel.dataset.i18n = plan === "free" ? "cta.join" : "plans.cta";
-    submitLabel.textContent = t(submitLabel.dataset.i18n);
   }
   function setPlan(plan) {
     planRadios.forEach((r) => (r.checked = r.value === plan));
@@ -534,7 +532,7 @@
         p_quiz_phase: plan === "programs" ? $("#wl-program").value : null,
         p_quiz_size: null, p_quiz_pain: null,
         p_source: "waitlist", p_consent: true,
-        // Plan chosen in the form (waitlist.plan): free, custom or programs
+        // Plan chosen in the form (waitlist.plan): custom (companies) or programs
         p_plan: plan,
         ...(wlPrompt.value.trim() && { p_prompt: wlPrompt.value.trim() }),
       }, attribution());
@@ -543,7 +541,7 @@
       consentErr.textContent = t("err.send");
       return;
     }
-    // Companies (free or custom plan) get their access reply; programmes get the demo reply
+    // Companies (custom plan) get their access reply; programmes get the demo reply
     const isStartup = planValue() !== "programs";
     $("[data-success-program]", wl).hidden = isStartup;
     $("[data-success-startup]", wl).hidden = !isStartup;

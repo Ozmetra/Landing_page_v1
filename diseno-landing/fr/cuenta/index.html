@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="acc.title">Mon compte · Ozmetra</title>
-  <meta name="description" content="Créez votre compte gratuit et commencez dès aujourd'hui. Votre profil affiche votre offre et les informations de votre entreprise.">
+  <meta name="description" content="Créez votre compte et demandez votre pilote gratuit. Votre profil affiche votre offre et les informations de votre entreprise.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="../../assets/ozmetra-icono-app.svg" type="image/svg+xml">
   <link rel="icon" href="../../assets/ozmetra-icono-app-192.png" type="image/png" sizes="192x192">
@@ -73,9 +73,9 @@
       <div class="auth-copy">
         <span class="eyebrow" data-i18n="acc.eyebrow">Votre compte Ozmetra</span>
         <h1 data-i18n="acc.h1">Analysez les processus de votre entreprise</h1>
-        <p data-i18n="acc.p">Créez votre compte gratuit et commencez dès aujourd'hui. Votre profil affiche votre offre et les informations de votre entreprise.</p>
+        <p data-i18n="acc.p">Créez votre compte et demandez votre pilote gratuit. Votre profil affiche votre offre et les informations de votre entreprise.</p>
         <ul class="signup-points">
-          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">L'offre Gratuite ne demande pas de carte</span></li>
+          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">Pilote gratuit avant de vous engager, sans carte</span></li>
           <li><i class="ph ph-magnifying-glass" aria-hidden="true"></i><span data-i18n="signup.pt2">Chaque constat, avec la source qui l'appuie</span></li>
           <li><i class="ph ph-lock-simple" aria-hidden="true"></i><span data-i18n="signup.pt3">Vous décidez de ce que vous partagez et de qui le voit</span></li>
         </ul>
@@ -92,11 +92,10 @@
         <form class="form-stack" data-register-form data-auth-panel="register" novalidate>
           <fieldset class="plan-pick">
             <legend data-i18n="form.plan">Offre</legend>
-            <label class="plan-option"><input type="radio" name="plan" value="free" checked><span class="po-name" data-i18n="plans.free.name">Gratuite</span><span class="po-price" data-i18n="plans.free.price">0 €</span></label>
-            <label class="plan-option"><input type="radio" name="plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Sur mesure</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/mois</small></span></label>
+            <label class="plan-option"><input type="radio" name="plan" value="custom" checked><span class="po-name" data-i18n="plans.custom.name">Entreprises</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/mois</small></span></label>
             <label class="plan-option"><input type="radio" name="plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Pépinières et accélérateurs</span><span class="po-price"><span data-i18n="plans.programs.price">49,99 €</span><small data-i18n="plans.month">/mois</small></span></label>
           </fieldset>
-          <p class="plan-pick-note" data-plan-note hidden data-i18n="acc.paidNote">Les offres payantes sont activées après un court appel avec nous. En attendant, vous avez tout le contenu de l'offre Gratuite.</p>
+          <p class="plan-pick-note" data-plan-note data-i18n="acc.paidNote">Votre offre est activée après un court appel avec nous, où nous organisons votre pilote gratuit.</p>
 
           <div class="field-row">
             <div class="field">
@@ -249,8 +248,7 @@
           <form class="pc-change" data-change-plan-form>
             <fieldset class="plan-pick">
               <legend data-i18n="acc.changePlan">Changer d'offre</legend>
-              <label class="plan-option"><input type="radio" name="new_plan" value="free"><span class="po-name" data-i18n="plans.free.name">Gratuite</span><span class="po-price" data-i18n="plans.free.price">0 €</span></label>
-              <label class="plan-option"><input type="radio" name="new_plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Sur mesure</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/mois</small></span></label>
+              <label class="plan-option"><input type="radio" name="new_plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Entreprises</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/mois</small></span></label>
               <label class="plan-option"><input type="radio" name="new_plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Pépinières et accélérateurs</span><span class="po-price"><span data-i18n="plans.programs.price">49,99 €</span><small data-i18n="plans.month">/mois</small></span></label>
             </fieldset>
             <button class="btn btn-outline" type="submit" disabled><span class="btn-label"><span data-i18n="acc.requestChange">Demander le changement</span></span></button>

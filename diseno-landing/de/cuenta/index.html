@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="acc.title">Mein Konto · Ozmetra</title>
-  <meta name="description" content="Erstelle dein kostenloses Konto und starte noch heute. In deinem Profil siehst du deinen Plan und die Daten deines Unternehmens.">
+  <meta name="description" content="Erstelle dein Konto und frag deinen kostenlosen Pilot an. In deinem Profil siehst du deinen Plan und die Daten deines Unternehmens.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="../../assets/ozmetra-icono-app.svg" type="image/svg+xml">
   <link rel="icon" href="../../assets/ozmetra-icono-app-192.png" type="image/png" sizes="192x192">
@@ -73,9 +73,9 @@
       <div class="auth-copy">
         <span class="eyebrow" data-i18n="acc.eyebrow">Dein Ozmetra-Konto</span>
         <h1 data-i18n="acc.h1">Analysiere die Prozesse deines Unternehmens</h1>
-        <p data-i18n="acc.p">Erstelle dein kostenloses Konto und starte noch heute. In deinem Profil siehst du deinen Plan und die Daten deines Unternehmens.</p>
+        <p data-i18n="acc.p">Erstelle dein Konto und frag deinen kostenlosen Pilot an. In deinem Profil siehst du deinen Plan und die Daten deines Unternehmens.</p>
         <ul class="signup-points">
-          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">Der Gratis-Plan braucht keine Karte</span></li>
+          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">Kostenloser Pilot vor dem Abschluss, ohne Karte</span></li>
           <li><i class="ph ph-magnifying-glass" aria-hidden="true"></i><span data-i18n="signup.pt2">Jeder Befund mit der Quelle, die ihn belegt</span></li>
           <li><i class="ph ph-lock-simple" aria-hidden="true"></i><span data-i18n="signup.pt3">Du entscheidest, was du teilst und wer es sieht</span></li>
         </ul>
@@ -92,11 +92,10 @@
         <form class="form-stack" data-register-form data-auth-panel="register" novalidate>
           <fieldset class="plan-pick">
             <legend data-i18n="form.plan">Plan</legend>
-            <label class="plan-option"><input type="radio" name="plan" value="free" checked><span class="po-name" data-i18n="plans.free.name">Gratis</span><span class="po-price" data-i18n="plans.free.price">0 €</span></label>
-            <label class="plan-option"><input type="radio" name="plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Individuell</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/Monat</small></span></label>
+            <label class="plan-option"><input type="radio" name="plan" value="custom" checked><span class="po-name" data-i18n="plans.custom.name">Unternehmen</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/Monat</small></span></label>
             <label class="plan-option"><input type="radio" name="plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Gründerzentren &amp; Accelerators</span><span class="po-price"><span data-i18n="plans.programs.price">49,99 €</span><small data-i18n="plans.month">/Monat</small></span></label>
           </fieldset>
-          <p class="plan-pick-note" data-plan-note hidden data-i18n="acc.paidNote">Bezahlte Pläne werden nach einem kurzen Gespräch mit uns aktiviert. Bis dahin hast du alles aus dem Gratis-Plan.</p>
+          <p class="plan-pick-note" data-plan-note data-i18n="acc.paidNote">Dein Plan wird nach einem kurzen Gespräch mit uns aktiviert, in dem wir deinen kostenlosen Pilot organisieren.</p>
 
           <div class="field-row">
             <div class="field">
@@ -249,8 +248,7 @@
           <form class="pc-change" data-change-plan-form>
             <fieldset class="plan-pick">
               <legend data-i18n="acc.changePlan">Plan wechseln</legend>
-              <label class="plan-option"><input type="radio" name="new_plan" value="free"><span class="po-name" data-i18n="plans.free.name">Gratis</span><span class="po-price" data-i18n="plans.free.price">0 €</span></label>
-              <label class="plan-option"><input type="radio" name="new_plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Individuell</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/Monat</small></span></label>
+              <label class="plan-option"><input type="radio" name="new_plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Unternehmen</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/Monat</small></span></label>
               <label class="plan-option"><input type="radio" name="new_plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Gründerzentren &amp; Accelerators</span><span class="po-price"><span data-i18n="plans.programs.price">49,99 €</span><small data-i18n="plans.month">/Monat</small></span></label>
             </fieldset>
             <button class="btn btn-outline" type="submit" disabled><span class="btn-label"><span data-i18n="acc.requestChange">Wechsel anfragen</span></span></button>
