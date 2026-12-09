@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="acc.title">My account · Ozmetra</title>
-  <meta name="description" content="Create your free account and start today. Your profile shows your plan and your company details.">
+  <meta name="description" content="Create your account and request your free pilot. Your profile shows your plan and your company details.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="../../assets/ozmetra-icono-app.svg" type="image/svg+xml">
   <link rel="icon" href="../../assets/ozmetra-icono-app-192.png" type="image/png" sizes="192x192">
@@ -73,9 +73,9 @@
       <div class="auth-copy">
         <span class="eyebrow" data-i18n="acc.eyebrow">Your Ozmetra account</span>
         <h1 data-i18n="acc.h1">Analyse your company's processes</h1>
-        <p data-i18n="acc.p">Create your free account and start today. Your profile shows your plan and your company details.</p>
+        <p data-i18n="acc.p">Create your account and request your free pilot. Your profile shows your plan and your company details.</p>
         <ul class="signup-points">
-          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">The Free plan needs no card</span></li>
+          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">Free pilot before you sign up, no card needed</span></li>
           <li><i class="ph ph-magnifying-glass" aria-hidden="true"></i><span data-i18n="signup.pt2">Every finding, with the source behind it</span></li>
           <li><i class="ph ph-lock-simple" aria-hidden="true"></i><span data-i18n="signup.pt3">You decide what you share and who sees it</span></li>
         </ul>
@@ -92,11 +92,10 @@
         <form class="form-stack" data-register-form data-auth-panel="register" novalidate>
           <fieldset class="plan-pick">
             <legend data-i18n="form.plan">Plan</legend>
-            <label class="plan-option"><input type="radio" name="plan" value="free" checked><span class="po-name" data-i18n="plans.free.name">Free</span><span class="po-price" data-i18n="plans.free.price">€0</span></label>
-            <label class="plan-option"><input type="radio" name="plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Custom</span><span class="po-price"><span data-i18n="plans.custom.price">€35.99</span><small data-i18n="plans.month">/month</small></span></label>
+            <label class="plan-option"><input type="radio" name="plan" value="custom" checked><span class="po-name" data-i18n="plans.custom.name">Companies</span><span class="po-price"><span data-i18n="plans.custom.price">€35.99</span><small data-i18n="plans.month">/month</small></span></label>
             <label class="plan-option"><input type="radio" name="plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Incubators &amp; accelerators</span><span class="po-price"><span data-i18n="plans.programs.price">€49.99</span><small data-i18n="plans.month">/month</small></span></label>
           </fieldset>
-          <p class="plan-pick-note" data-plan-note hidden data-i18n="acc.paidNote">Paid plans are activated after a short call with us. Meanwhile, you have everything in the Free plan.</p>
+          <p class="plan-pick-note" data-plan-note data-i18n="acc.paidNote">Your plan is activated after a short call with us, where we set up your free pilot.</p>
 
           <div class="field-row">
             <div class="field">
@@ -249,8 +248,7 @@
           <form class="pc-change" data-change-plan-form>
             <fieldset class="plan-pick">
               <legend data-i18n="acc.changePlan">Change plan</legend>
-              <label class="plan-option"><input type="radio" name="new_plan" value="free"><span class="po-name" data-i18n="plans.free.name">Free</span><span class="po-price" data-i18n="plans.free.price">€0</span></label>
-              <label class="plan-option"><input type="radio" name="new_plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Custom</span><span class="po-price"><span data-i18n="plans.custom.price">€35.99</span><small data-i18n="plans.month">/month</small></span></label>
+              <label class="plan-option"><input type="radio" name="new_plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Companies</span><span class="po-price"><span data-i18n="plans.custom.price">€35.99</span><small data-i18n="plans.month">/month</small></span></label>
               <label class="plan-option"><input type="radio" name="new_plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Incubators &amp; accelerators</span><span class="po-price"><span data-i18n="plans.programs.price">€49.99</span><small data-i18n="plans.month">/month</small></span></label>
             </fieldset>
             <button class="btn btn-outline" type="submit" disabled><span class="btn-label"><span data-i18n="acc.requestChange">Request the change</span></span></button>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="acc.title">Il mio account · Ozmetra</title>
-  <meta name="description" content="Crea il tuo account gratis e inizia oggi. Dal tuo profilo vedrai il tuo piano e i dati della tua azienda.">
+  <meta name="description" content="Crea il tuo account e richiedi il tuo pilota gratuito. Dal tuo profilo vedrai il tuo piano e i dati della tua azienda.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="../../assets/ozmetra-icono-app.svg" type="image/svg+xml">
   <link rel="icon" href="../../assets/ozmetra-icono-app-192.png" type="image/png" sizes="192x192">
@@ -73,9 +73,9 @@
       <div class="auth-copy">
         <span class="eyebrow" data-i18n="acc.eyebrow">Il tuo account Ozmetra</span>
         <h1 data-i18n="acc.h1">Analizza i processi della tua azienda</h1>
-        <p data-i18n="acc.p">Crea il tuo account gratis e inizia oggi. Dal tuo profilo vedrai il tuo piano e i dati della tua azienda.</p>
+        <p data-i18n="acc.p">Crea il tuo account e richiedi il tuo pilota gratuito. Dal tuo profilo vedrai il tuo piano e i dati della tua azienda.</p>
         <ul class="signup-points">
-          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">Il piano Gratis non richiede carta</span></li>
+          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">Pilota gratuito prima di sottoscrivere, senza carta</span></li>
           <li><i class="ph ph-magnifying-glass" aria-hidden="true"></i><span data-i18n="signup.pt2">Ogni risultato, con la fonte che lo sostiene</span></li>
           <li><i class="ph ph-lock-simple" aria-hidden="true"></i><span data-i18n="signup.pt3">Decidi tu cosa condividere e chi lo vede</span></li>
         </ul>
@@ -92,11 +92,10 @@
         <form class="form-stack" data-register-form data-auth-panel="register" novalidate>
           <fieldset class="plan-pick">
             <legend data-i18n="form.plan">Piano</legend>
-            <label class="plan-option"><input type="radio" name="plan" value="free" checked><span class="po-name" data-i18n="plans.free.name">Gratis</span><span class="po-price" data-i18n="plans.free.price">0 €</span></label>
-            <label class="plan-option"><input type="radio" name="plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Personalizzato</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/mese</small></span></label>
+            <label class="plan-option"><input type="radio" name="plan" value="custom" checked><span class="po-name" data-i18n="plans.custom.name">Aziende</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/mese</small></span></label>
             <label class="plan-option"><input type="radio" name="plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Poli d'impresa e acceleratori</span><span class="po-price"><span data-i18n="plans.programs.price">49,99 €</span><small data-i18n="plans.month">/mese</small></span></label>
           </fieldset>
-          <p class="plan-pick-note" data-plan-note hidden data-i18n="acc.paidNote">I piani a pagamento si attivano dopo una breve chiamata con noi. Nel frattempo hai tutto il piano Gratis.</p>
+          <p class="plan-pick-note" data-plan-note data-i18n="acc.paidNote">Il tuo piano si attiva dopo una breve chiamata con noi, in cui organizziamo il tuo pilota gratuito.</p>
 
           <div class="field-row">
             <div class="field">
@@ -249,8 +248,7 @@
           <form class="pc-change" data-change-plan-form>
             <fieldset class="plan-pick">
               <legend data-i18n="acc.changePlan">Cambia piano</legend>
-              <label class="plan-option"><input type="radio" name="new_plan" value="free"><span class="po-name" data-i18n="plans.free.name">Gratis</span><span class="po-price" data-i18n="plans.free.price">0 €</span></label>
-              <label class="plan-option"><input type="radio" name="new_plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Personalizzato</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/mese</small></span></label>
+              <label class="plan-option"><input type="radio" name="new_plan" value="custom"><span class="po-name" data-i18n="plans.custom.name">Aziende</span><span class="po-price"><span data-i18n="plans.custom.price">35,99 €</span><small data-i18n="plans.month">/mese</small></span></label>
               <label class="plan-option"><input type="radio" name="new_plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Poli d'impresa e acceleratori</span><span class="po-price"><span data-i18n="plans.programs.price">49,99 €</span><small data-i18n="plans.month">/mese</small></span></label>
             </fieldset>
             <button class="btn btn-outline" type="submit" disabled><span class="btn-label"><span data-i18n="acc.requestChange">Richiedi il cambio</span></span></button>
