@@ -2357,7 +2357,7 @@ window.I18N = {
    These entries extend and override the texts above for every language. */
 Object.assign(window.I18N.es, {
   "meta.title": "Ozmetra · Análisis de procesos con IA gratis para empresas",
-  "meta.desc": "Analiza gratis los procesos de tu empresa con IA. SaaS a medida desde 35,99 €/mes y plan para viveros y aceleradoras desde 49,99 €/mes.",
+  "meta.desc": "Analiza gratis los procesos de tu empresa con IA. SaaS a medida desde 27,99 €/mes y plan para viveros y aceleradoras desde 49,99 €/mes.",
   "seo.keywords": "análisis de procesos gratis, análisis de procesos con IA, diagnóstico de procesos, auditoría con IA, software de procesos para empresas, SaaS personalizado, software para aceleradoras, software para incubadoras, vivero de empresas, selección de startups, evaluación de startups, seguimiento de cartera de startups, modelo de madurez de procesos",
   "seo.ogAlt": "Ozmetra: análisis de procesos con IA, gratis para empresas y con planes para viveros y aceleradoras",
   "nav.plans": "Precios",
@@ -2390,7 +2390,7 @@ Object.assign(window.I18N.es, {
   "plans.free.cta": "Empezar gratis",
   "plans.custom.for": "Para empresas",
   "plans.custom.name": "Personalizado",
-  "plans.custom.price": "35,99 €",
+  "plans.custom.price": "27,99 €",
   "plans.custom.desc": "Un SaaS hecho a medida para tu empresa, con las mismas funciones y acompañamiento completo.",
   "plans.custom.f1": "Todo lo del plan Gratis",
   "plans.custom.f2": "SaaS personalizado para tu empresa",
@@ -2409,12 +2409,12 @@ Object.assign(window.I18N.es, {
   "plans.programs.cta": "Solicitar el plan para programas",
   "plans.note": "¿No sabes qué plan elegir? Te ayudamos en una llamada corta.",
   "plans.opt.free": "Gratis · para empresas",
-  "plans.opt.custom": "Personalizado · desde 35,99 €/mes",
+  "plans.opt.custom": "Personalizado · desde 27,99 €/mes",
   "plans.opt.programs": "Viveros y aceleradoras · desde 49,99 €/mes",
 
   "faq.q1": "¿Qué incluye el plan gratuito?",
   "faq.a1": "El plan Gratis es para empresas: analiza vuestros procesos internos con los agentes de IA, os da una puntuación en 8 áreas ajustada a vuestra fase y un plan de mejora priorizado, con la fuente de cada hallazgo. No pide tarjeta.",
-  "faq.a4": "Hay tres planes. Gratis, para que cualquier empresa analice sus procesos sin coste. Personalizado, desde 35,99 € al mes: un SaaS a medida con investigación interna, auditoría con IA e implantación. Y Viveros y aceleradoras, desde 49,99 € al mes: todo lo anterior más un dashboard para controlar a tus empresas y el filtrado de empresas con el análisis de procesos integrado.",
+  "faq.a4": "Hay tres planes. Gratis, para que cualquier empresa analice sus procesos sin coste. Personalizado, desde 27,99 € al mes: un SaaS a medida con investigación interna, auditoría con IA e implantación. Y Viveros y aceleradoras, desde 49,99 € al mes: todo lo anterior más un dashboard para controlar a tus empresas y el filtrado de empresas con el análisis de procesos integrado.",
   "faq.a6": "Claro. Te lo enseñamos por videollamada o en persona, en vuestras instalaciones. Déjanos tu teléfono o empieza gratis y lo organizamos.",
   "faq.q9": "¿Cuántas empresas puede seguir un vivero o una aceleradora?",
   "faq.a9": "El plan Viveros y aceleradoras está pensado para seguir a varias empresas a la vez desde un mismo dashboard y filtrarlas con el análisis de procesos. El precio parte de 49,99 € al mes y lo ajustamos al tamaño de vuestro programa.",
@@ -2425,7 +2425,7 @@ Object.assign(window.I18N.es, {
 
 Object.assign(window.I18N.en, {
   "meta.title": "Ozmetra · Free AI process analysis for companies",
-  "meta.desc": "Analyse your company's processes with AI for free. Custom SaaS from €35.99/month and a plan for business incubators and accelerators from €49.99/month.",
+  "meta.desc": "Analyse your company's processes with AI for free. Custom SaaS from €27.99/month and a plan for business incubators and accelerators from €49.99/month.",
   "seo.keywords": "free process analysis, AI process analysis, process diagnosis, AI audit, process software for companies, custom SaaS, accelerator software, incubator software, business incubator, startup selection, startup evaluation, startup portfolio tracking, process maturity model",
   "seo.ogAlt": "Ozmetra: AI process analysis, free for companies, with plans for incubators and accelerators",
   "nav.plans": "Pricing",
@@ -2458,7 +2458,7 @@ Object.assign(window.I18N.en, {
   "plans.free.cta": "Start free",
   "plans.custom.for": "For companies",
   "plans.custom.name": "Custom",
-  "plans.custom.price": "€35.99",
+  "plans.custom.price": "€27.99",
   "plans.custom.desc": "A SaaS built for your company, with the same features and full support.",
   "plans.custom.f1": "Everything in Free",
   "plans.custom.f2": "SaaS customised for your company",
@@ -2477,12 +2477,12 @@ Object.assign(window.I18N.en, {
   "plans.programs.cta": "Request the programme plan",
   "plans.note": "Not sure which plan to choose? We'll help you on a short call.",
   "plans.opt.free": "Free · for companies",
-  "plans.opt.custom": "Custom · from €35.99/month",
+  "plans.opt.custom": "Custom · from €27.99/month",
   "plans.opt.programs": "Incubators & accelerators · from €49.99/month",
 
   "faq.q1": "What does the free plan include?",
   "faq.a1": "The Free plan is for companies: it analyses your internal processes with the AI agents and gives you scores across 8 areas, adjusted to your stage, plus a ranked improvement plan with the source of every finding. No card needed.",
-  "faq.a4": "There are three plans. Free, so any company can analyse its processes at no cost. Custom, from €35.99 a month: a SaaS built for you, with in-depth research, an AI audit and rollout. And Incubators & accelerators, from €49.99 a month: all of the above plus a dashboard to oversee your companies and company filtering with built-in process analysis.",
+  "faq.a4": "There are three plans. Free, so any company can analyse its processes at no cost. Custom, from €27.99 a month: a SaaS built for you, with in-depth research, an AI audit and rollout. And Incubators & accelerators, from €49.99 a month: all of the above plus a dashboard to oversee your companies and company filtering with built-in process analysis.",
   "faq.a6": "Of course. We'll show you by video call or in person, at your premises. Leave us your phone number or start free and we'll set it up.",
   "faq.q9": "How many companies can an incubator or accelerator follow?",
   "faq.a9": "The Incubators & accelerators plan is designed to follow several companies at once from a single dashboard and filter them with process analysis. Pricing starts at €49.99 a month and we adjust it to the size of your programme.",
@@ -2493,7 +2493,7 @@ Object.assign(window.I18N.en, {
 
 Object.assign(window.I18N.fr, {
   "meta.title": "Ozmetra · Analyse des processus par IA gratuite pour les entreprises",
-  "meta.desc": "Analysez gratuitement les processus de votre entreprise avec l'IA. SaaS sur mesure dès 35,99 €/mois et offre pour pépinières et accélérateurs dès 49,99 €/mois.",
+  "meta.desc": "Analysez gratuitement les processus de votre entreprise avec l'IA. SaaS sur mesure dès 27,99 €/mois et offre pour pépinières et accélérateurs dès 49,99 €/mois.",
   "seo.keywords": "analyse des processus gratuite, analyse des processus par IA, diagnostic des processus, audit par IA, logiciel de processus pour entreprises, SaaS sur mesure, logiciel pour accélérateurs, logiciel pour incubateurs, pépinière d'entreprises, sélection de startups, évaluation de startups, suivi de portefeuille de startups, modèle de maturité des processus",
   "seo.ogAlt": "Ozmetra : analyse des processus par IA, gratuite pour les entreprises, avec des offres pour pépinières et accélérateurs",
   "nav.plans": "Tarifs",
@@ -2526,7 +2526,7 @@ Object.assign(window.I18N.fr, {
   "plans.free.cta": "Commencer gratuitement",
   "plans.custom.for": "Pour les entreprises",
   "plans.custom.name": "Sur mesure",
-  "plans.custom.price": "35,99 €",
+  "plans.custom.price": "27,99 €",
   "plans.custom.desc": "Un SaaS conçu pour votre entreprise, avec les mêmes fonctions et un accompagnement complet.",
   "plans.custom.f1": "Tout le contenu de l'offre Gratuite",
   "plans.custom.f2": "SaaS personnalisé pour votre entreprise",
@@ -2545,12 +2545,12 @@ Object.assign(window.I18N.fr, {
   "plans.programs.cta": "Demander l'offre programmes",
   "plans.note": "Vous hésitez entre les offres ? Nous vous aidons lors d'un court appel.",
   "plans.opt.free": "Gratuite · pour les entreprises",
-  "plans.opt.custom": "Sur mesure · dès 35,99 €/mois",
+  "plans.opt.custom": "Sur mesure · dès 27,99 €/mois",
   "plans.opt.programs": "Pépinières et accélérateurs · dès 49,99 €/mois",
 
   "faq.q1": "Que comprend l'offre gratuite ?",
   "faq.a1": "L'offre Gratuite s'adresse aux entreprises : elle analyse vos processus internes avec les agents d'IA, vous donne un score sur 8 domaines adapté à votre phase et un plan d'amélioration priorisé, avec la source de chaque constat. Sans carte.",
-  "faq.a4": "Il y a trois offres. Gratuite, pour que toute entreprise analyse ses processus sans frais. Sur mesure, dès 35,99 € par mois : un SaaS adapté avec étude interne, audit par IA et mise en place. Et Pépinières et accélérateurs, dès 49,99 € par mois : tout cela plus un tableau de bord pour suivre vos entreprises et le filtrage des entreprises avec l'analyse des processus intégrée.",
+  "faq.a4": "Il y a trois offres. Gratuite, pour que toute entreprise analyse ses processus sans frais. Sur mesure, dès 27,99 € par mois : un SaaS adapté avec étude interne, audit par IA et mise en place. Et Pépinières et accélérateurs, dès 49,99 € par mois : tout cela plus un tableau de bord pour suivre vos entreprises et le filtrage des entreprises avec l'analyse des processus intégrée.",
   "faq.a6": "Bien sûr. Nous vous le montrons en visioconférence ou en personne, dans vos locaux. Laissez-nous votre téléphone ou commencez gratuitement et nous l'organisons.",
   "faq.q9": "Combien d'entreprises une pépinière ou un accélérateur peut-il suivre ?",
   "faq.a9": "L'offre Pépinières et accélérateurs permet de suivre plusieurs entreprises à la fois depuis un même tableau de bord et de les filtrer grâce à l'analyse des processus. Le prix commence à 49,99 € par mois et s'ajuste à la taille de votre programme.",
@@ -2561,7 +2561,7 @@ Object.assign(window.I18N.fr, {
 
 Object.assign(window.I18N.de, {
   "meta.title": "Ozmetra · Kostenlose KI-Prozessanalyse für Unternehmen",
-  "meta.desc": "Analysiere die Prozesse deines Unternehmens kostenlos mit KI. Maßgeschneidertes SaaS ab 35,99 €/Monat und ein Plan für Gründerzentren und Accelerators ab 49,99 €/Monat.",
+  "meta.desc": "Analysiere die Prozesse deines Unternehmens kostenlos mit KI. Maßgeschneidertes SaaS ab 27,99 €/Monat und ein Plan für Gründerzentren und Accelerators ab 49,99 €/Monat.",
   "seo.keywords": "kostenlose Prozessanalyse, KI-Prozessanalyse, Prozessdiagnose, KI-Audit, Prozesssoftware für Unternehmen, maßgeschneidertes SaaS, Software für Accelerators, Software für Inkubatoren, Gründerzentrum, Startup-Auswahl, Startup-Bewertung, Startup-Portfolio-Tracking, Prozessreifegradmodell",
   "seo.ogAlt": "Ozmetra: KI-Prozessanalyse, kostenlos für Unternehmen, mit Plänen für Gründerzentren und Accelerators",
   "nav.plans": "Preise",
@@ -2594,7 +2594,7 @@ Object.assign(window.I18N.de, {
   "plans.free.cta": "Kostenlos starten",
   "plans.custom.for": "Für Unternehmen",
   "plans.custom.name": "Individuell",
-  "plans.custom.price": "35,99 €",
+  "plans.custom.price": "27,99 €",
   "plans.custom.desc": "Ein SaaS nach Maß für dein Unternehmen, mit denselben Funktionen und vollständiger Begleitung.",
   "plans.custom.f1": "Alles aus dem Gratis-Plan",
   "plans.custom.f2": "Individuelles SaaS für dein Unternehmen",
@@ -2613,12 +2613,12 @@ Object.assign(window.I18N.de, {
   "plans.programs.cta": "Programm-Plan anfragen",
   "plans.note": "Unsicher, welcher Plan passt? Wir helfen dir in einem kurzen Gespräch.",
   "plans.opt.free": "Gratis · für Unternehmen",
-  "plans.opt.custom": "Individuell · ab 35,99 €/Monat",
+  "plans.opt.custom": "Individuell · ab 27,99 €/Monat",
   "plans.opt.programs": "Gründerzentren & Accelerators · ab 49,99 €/Monat",
 
   "faq.q1": "Was enthält der kostenlose Plan?",
   "faq.a1": "Der Gratis-Plan ist für Unternehmen: Er analysiert eure internen Prozesse mit den KI-Agenten, bewertet 8 Bereiche passend zu eurer Phase und liefert einen priorisierten Verbesserungsplan, jeder Befund mit Quelle. Keine Karte nötig.",
-  "faq.a4": "Es gibt drei Pläne. Gratis, damit jedes Unternehmen seine Prozesse kostenlos analysieren kann. Individuell, ab 35,99 € im Monat: ein SaaS nach Maß mit interner Untersuchung, KI-Audit und Einführung. Und Gründerzentren & Accelerators, ab 49,99 € im Monat: alles davor plus ein Dashboard zur Steuerung deiner Unternehmen und der Unternehmensfilter mit integrierter Prozessanalyse.",
+  "faq.a4": "Es gibt drei Pläne. Gratis, damit jedes Unternehmen seine Prozesse kostenlos analysieren kann. Individuell, ab 27,99 € im Monat: ein SaaS nach Maß mit interner Untersuchung, KI-Audit und Einführung. Und Gründerzentren & Accelerators, ab 49,99 € im Monat: alles davor plus ein Dashboard zur Steuerung deiner Unternehmen und der Unternehmensfilter mit integrierter Prozessanalyse.",
   "faq.a6": "Klar. Wir zeigen es dir per Videocall oder vor Ort bei euch. Hinterlasse uns deine Telefonnummer oder starte kostenlos, und wir organisieren es.",
   "faq.q9": "Wie viele Unternehmen kann ein Gründerzentrum oder Accelerator begleiten?",
   "faq.a9": "Der Plan für Gründerzentren & Accelerators ist dafür gemacht, mehrere Unternehmen gleichzeitig in einem Dashboard zu begleiten und sie mit der Prozessanalyse zu filtern. Der Preis beginnt bei 49,99 € im Monat und richtet sich nach der Größe eures Programms.",
@@ -2629,7 +2629,7 @@ Object.assign(window.I18N.de, {
 
 Object.assign(window.I18N.it, {
   "meta.title": "Ozmetra · Analisi dei processi con IA gratis per le aziende",
-  "meta.desc": "Analizza gratis i processi della tua azienda con l'IA. SaaS su misura da 35,99 €/mese e piano per poli d'impresa e acceleratori da 49,99 €/mese.",
+  "meta.desc": "Analizza gratis i processi della tua azienda con l'IA. SaaS su misura da 27,99 €/mese e piano per poli d'impresa e acceleratori da 49,99 €/mese.",
   "seo.keywords": "analisi dei processi gratis, analisi dei processi con IA, diagnosi dei processi, audit con IA, software di processi per aziende, SaaS su misura, software per acceleratori, software per incubatori, polo d'impresa, selezione di startup, valutazione di startup, monitoraggio del portafoglio di startup, modello di maturità dei processi",
   "seo.ogAlt": "Ozmetra: analisi dei processi con IA, gratis per le aziende, con piani per poli d'impresa e acceleratori",
   "nav.plans": "Prezzi",
@@ -2662,7 +2662,7 @@ Object.assign(window.I18N.it, {
   "plans.free.cta": "Inizia gratis",
   "plans.custom.for": "Per le aziende",
   "plans.custom.name": "Personalizzato",
-  "plans.custom.price": "35,99 €",
+  "plans.custom.price": "27,99 €",
   "plans.custom.desc": "Un SaaS su misura per la tua azienda, con le stesse funzioni e un accompagnamento completo.",
   "plans.custom.f1": "Tutto il piano Gratis",
   "plans.custom.f2": "SaaS personalizzato per la tua azienda",
@@ -2681,12 +2681,12 @@ Object.assign(window.I18N.it, {
   "plans.programs.cta": "Richiedi il piano per programmi",
   "plans.note": "Non sai quale piano scegliere? Ti aiutiamo con una breve chiamata.",
   "plans.opt.free": "Gratis · per le aziende",
-  "plans.opt.custom": "Personalizzato · da 35,99 €/mese",
+  "plans.opt.custom": "Personalizzato · da 27,99 €/mese",
   "plans.opt.programs": "Poli d'impresa e acceleratori · da 49,99 €/mese",
 
   "faq.q1": "Cosa include il piano gratuito?",
   "faq.a1": "Il piano Gratis è per le aziende: analizza i vostri processi interni con gli agenti di IA, vi dà un punteggio in 8 aree adattato alla vostra fase e un piano di miglioramento con priorità, con la fonte di ogni risultato. Senza carta.",
-  "faq.a4": "Ci sono tre piani. Gratis, perché qualsiasi azienda possa analizzare i propri processi senza costi. Personalizzato, da 35,99 € al mese: un SaaS su misura con indagine interna, audit con IA e implementazione. E Poli d'impresa e acceleratori, da 49,99 € al mese: tutto questo più una dashboard per controllare le tue aziende e il filtro delle aziende con l'analisi dei processi integrata.",
+  "faq.a4": "Ci sono tre piani. Gratis, perché qualsiasi azienda possa analizzare i propri processi senza costi. Personalizzato, da 27,99 € al mese: un SaaS su misura con indagine interna, audit con IA e implementazione. E Poli d'impresa e acceleratori, da 49,99 € al mese: tutto questo più una dashboard per controllare le tue aziende e il filtro delle aziende con l'analisi dei processi integrata.",
   "faq.a6": "Certo. Te lo mostriamo in videochiamata o di persona, nella vostra sede. Lasciaci il tuo telefono o inizia gratis e lo organizziamo.",
   "faq.q9": "Quante aziende può seguire un polo d'impresa o un acceleratore?",
   "faq.a9": "Il piano Poli d'impresa e acceleratori è pensato per seguire più aziende alla volta da un'unica dashboard e filtrarle con l'analisi dei processi. Il prezzo parte da 49,99 € al mese e lo adattiamo alla dimensione del vostro programma.",
@@ -3143,12 +3143,12 @@ Object.assign(window.I18N.it, {
   "acc.err.email": "Inserisci un'email valida."
 });
 
-/* ---------- Pricing (2026-12-09): no free plan. One company plan at 35,99 €/month (Free and Custom merged,
+/* ---------- Pricing (2026-12-09): no free plan. One company plan at 27,99 €/month (Free and Custom merged,
    internal key "custom"), the programme plan from 49,99 €/month, and a free pilot before signing up.
    These entries override the texts above for every language. ---------- */
 Object.assign(window.I18N.es, {
   "meta.title": "Ozmetra · Análisis de procesos con IA para empresas",
-  "meta.desc": "Analiza y mejora los procesos de tu empresa con IA por 35,99 €/mes, con piloto gratuito antes de contratar. Plan para viveros y aceleradoras desde 49,99 €/mes.",
+  "meta.desc": "Analiza y mejora los procesos de tu empresa con IA por 27,99 €/mes, con piloto gratuito antes de contratar. Plan para viveros y aceleradoras desde 49,99 €/mes.",
   "seo.keywords": "piloto gratuito, análisis de procesos con IA, diagnóstico de procesos, auditoría con IA, software de procesos para empresas, SaaS personalizado, software para aceleradoras, software para incubadoras, vivero de empresas, selección de startups, evaluación de startups, seguimiento de cartera de startups, modelo de madurez de procesos",
   "seo.ogAlt": "Ozmetra: análisis de procesos con IA para empresas, viveros y aceleradoras, con piloto gratuito",
   "cta.nav": "Piloto gratuito",
@@ -3162,7 +3162,7 @@ Object.assign(window.I18N.es, {
   "plans.p": "Un plan para tu empresa y otro para programas que acompañan a varias empresas. Antes de contratar, pide un piloto gratuito.",
   "plans.custom.for": "Para empresas",
   "plans.custom.name": "Empresas",
-  "plans.custom.price": "35,99 €",
+  "plans.custom.price": "27,99 €",
   "plans.custom.desc": "Analiza y mejora los procesos de tu empresa con IA, con un SaaS adaptado a tu equipo y acompañamiento completo.",
   "plans.custom.f1": "Análisis de procesos con los agentes de IA",
   "plans.custom.f2": "Puntuación en 8 áreas y plan de mejora priorizado, con la fuente de cada hallazgo",
@@ -3172,11 +3172,11 @@ Object.assign(window.I18N.es, {
   "plans.custom.cta": "Pedir un piloto gratuito",
   "plans.programs.f1": "Todo lo del plan Empresas",
   "plans.pilot": "Empieza con un piloto gratuito",
-  "plans.opt.custom": "Empresas · 35,99 €/mes",
+  "plans.opt.custom": "Empresas · 27,99 €/mes",
 
   "faq.q1": "¿Qué incluye el piloto gratuito?",
   "faq.a1": "Antes de contratar, analizamos con los agentes de IA los procesos internos de tu empresa o de tu programa: una puntuación en 8 áreas ajustada a vuestra fase y un plan de mejora priorizado, con la fuente de cada hallazgo. No pide tarjeta ni compromiso.",
-  "faq.a4": "Hay dos planes. Empresas, por 35,99 € al mes: análisis de procesos con IA, un SaaS adaptado a tu empresa, investigación interna, auditoría con IA e implantación. Y Viveros y aceleradoras, desde 49,99 € al mes: todo lo anterior más un dashboard para controlar a tus empresas y el filtrado de empresas con el análisis de procesos integrado. Los dos empiezan con un piloto gratuito.",
+  "faq.a4": "Hay dos planes. Empresas, por 27,99 € al mes: análisis de procesos con IA, un SaaS adaptado a tu empresa, investigación interna, auditoría con IA e implantación. Y Viveros y aceleradoras, desde 49,99 € al mes: todo lo anterior más un dashboard para controlar a tus empresas y el filtrado de empresas con el análisis de procesos integrado. Los dos empiezan con un piloto gratuito.",
   "faq.a6": "Claro. Te lo enseñamos por videollamada o en persona, en vuestras instalaciones. Déjanos tu teléfono o pide un piloto gratuito y lo organizamos.",
   "faq.a12": "Si quieres analizar y mejorar los procesos de tu empresa, elige Empresas. Si diriges un vivero, una incubadora o una aceleradora y acompañas a varias empresas, elige Viveros y aceleradoras. En los dos casos puedes empezar con un piloto gratuito.",
 
@@ -3186,7 +3186,7 @@ Object.assign(window.I18N.es, {
 });
 Object.assign(window.I18N.en, {
   "meta.title": "Ozmetra · AI process analysis for companies",
-  "meta.desc": "Analyse and improve your company's processes with AI for €35.99/month, with a free pilot before you sign up. A plan for incubators and accelerators from €49.99/month.",
+  "meta.desc": "Analyse and improve your company's processes with AI for €27.99/month, with a free pilot before you sign up. A plan for incubators and accelerators from €49.99/month.",
   "seo.keywords": "free pilot, AI process analysis, process diagnosis, AI audit, process software for companies, custom SaaS, accelerator software, incubator software, business incubator, startup selection, startup evaluation, startup portfolio tracking, process maturity model",
   "seo.ogAlt": "Ozmetra: AI process analysis for companies, incubators and accelerators, with a free pilot",
   "cta.nav": "Free pilot",
@@ -3200,7 +3200,7 @@ Object.assign(window.I18N.en, {
   "plans.p": "One plan for your company and one for programmes that support several companies. Before you sign up, request a free pilot.",
   "plans.custom.for": "For companies",
   "plans.custom.name": "Companies",
-  "plans.custom.price": "€35.99",
+  "plans.custom.price": "€27.99",
   "plans.custom.desc": "Analyse and improve your company's processes with AI, with a SaaS adapted to your team and full support.",
   "plans.custom.f1": "Process analysis with the AI agents",
   "plans.custom.f2": "Scores across 8 areas and a ranked improvement plan, with the source of every finding",
@@ -3210,11 +3210,11 @@ Object.assign(window.I18N.en, {
   "plans.custom.cta": "Request a free pilot",
   "plans.programs.f1": "Everything in Companies",
   "plans.pilot": "Start with a free pilot",
-  "plans.opt.custom": "Companies · €35.99/month",
+  "plans.opt.custom": "Companies · €27.99/month",
 
   "faq.q1": "What does the free pilot include?",
   "faq.a1": "Before you sign up, we use the AI agents to analyse the internal processes of your company or programme: scores across 8 areas, adjusted to your stage, and a ranked improvement plan with the source of every finding. No card, no commitment.",
-  "faq.a4": "There are two plans. Companies, for €35.99 a month: AI process analysis, a SaaS adapted to your company, in-depth research, an AI audit and rollout. And Incubators & accelerators, from €49.99 a month: all of the above plus a dashboard to oversee your companies and company filtering with built-in process analysis. Both start with a free pilot.",
+  "faq.a4": "There are two plans. Companies, for €27.99 a month: AI process analysis, a SaaS adapted to your company, in-depth research, an AI audit and rollout. And Incubators & accelerators, from €49.99 a month: all of the above plus a dashboard to oversee your companies and company filtering with built-in process analysis. Both start with a free pilot.",
   "faq.a6": "Of course. We'll show you by video call or in person, at your premises. Leave us your phone number or request a free pilot and we'll set it up.",
   "faq.a12": "If you want to analyse and improve your company's processes, choose Companies. If you run an incubator or accelerator and support several companies, choose Incubators & accelerators. Either way, you can start with a free pilot.",
 
@@ -3224,7 +3224,7 @@ Object.assign(window.I18N.en, {
 });
 Object.assign(window.I18N.fr, {
   "meta.title": "Ozmetra · Analyse des processus par IA pour les entreprises",
-  "meta.desc": "Analysez et améliorez les processus de votre entreprise avec l'IA pour 35,99 €/mois, avec un pilote gratuit avant de vous engager. Offre pour pépinières et accélérateurs dès 49,99 €/mois.",
+  "meta.desc": "Analysez et améliorez les processus de votre entreprise avec l'IA pour 27,99 €/mois, avec un pilote gratuit avant de vous engager. Offre pour pépinières et accélérateurs dès 49,99 €/mois.",
   "seo.keywords": "pilote gratuit, analyse des processus par IA, diagnostic des processus, audit par IA, logiciel de processus pour entreprises, SaaS sur mesure, logiciel pour accélérateurs, logiciel pour incubateurs, pépinière d'entreprises, sélection de startups, évaluation de startups, suivi de portefeuille de startups, modèle de maturité des processus",
   "seo.ogAlt": "Ozmetra : analyse des processus par IA pour entreprises, pépinières et accélérateurs, avec un pilote gratuit",
   "cta.nav": "Pilote gratuit",
@@ -3238,7 +3238,7 @@ Object.assign(window.I18N.fr, {
   "plans.p": "Une offre pour votre entreprise et une autre pour les programmes qui accompagnent plusieurs entreprises. Avant de vous engager, demandez un pilote gratuit.",
   "plans.custom.for": "Pour les entreprises",
   "plans.custom.name": "Entreprises",
-  "plans.custom.price": "35,99 €",
+  "plans.custom.price": "27,99 €",
   "plans.custom.desc": "Analysez et améliorez les processus de votre entreprise avec l'IA, avec un SaaS adapté à votre équipe et un accompagnement complet.",
   "plans.custom.f1": "Analyse des processus avec les agents d'IA",
   "plans.custom.f2": "Score sur 8 domaines et plan d'amélioration priorisé, avec la source de chaque constat",
@@ -3248,11 +3248,11 @@ Object.assign(window.I18N.fr, {
   "plans.custom.cta": "Demander un pilote gratuit",
   "plans.programs.f1": "Tout le contenu de l'offre Entreprises",
   "plans.pilot": "Commencez par un pilote gratuit",
-  "plans.opt.custom": "Entreprises · 35,99 €/mois",
+  "plans.opt.custom": "Entreprises · 27,99 €/mois",
 
   "faq.q1": "Que comprend le pilote gratuit ?",
   "faq.a1": "Avant de vous engager, nous analysons avec les agents d'IA les processus internes de votre entreprise ou de votre programme : un score sur 8 domaines adapté à votre stade et un plan d'amélioration priorisé, avec la source de chaque constat. Sans carte ni engagement.",
-  "faq.a4": "Il y a deux offres. Entreprises, pour 35,99 € par mois : analyse des processus par IA, un SaaS adapté à votre entreprise, une étude approfondie, un audit par IA et le déploiement. Et Pépinières et accélérateurs, dès 49,99 € par mois : tout cela plus un tableau de bord pour suivre vos entreprises et le filtrage des entreprises avec l'analyse des processus intégrée. Les deux commencent par un pilote gratuit.",
+  "faq.a4": "Il y a deux offres. Entreprises, pour 27,99 € par mois : analyse des processus par IA, un SaaS adapté à votre entreprise, une étude approfondie, un audit par IA et le déploiement. Et Pépinières et accélérateurs, dès 49,99 € par mois : tout cela plus un tableau de bord pour suivre vos entreprises et le filtrage des entreprises avec l'analyse des processus intégrée. Les deux commencent par un pilote gratuit.",
   "faq.a6": "Bien sûr. Nous vous le montrons en visioconférence ou en personne, dans vos locaux. Laissez-nous votre téléphone ou demandez un pilote gratuit et nous l'organisons.",
   "faq.a12": "Si vous voulez analyser et améliorer les processus de votre entreprise, choisissez Entreprises. Si vous dirigez une pépinière, un incubateur ou un accélérateur et accompagnez plusieurs entreprises, choisissez Pépinières et accélérateurs. Dans les deux cas, vous pouvez commencer par un pilote gratuit.",
 
@@ -3262,7 +3262,7 @@ Object.assign(window.I18N.fr, {
 });
 Object.assign(window.I18N.de, {
   "meta.title": "Ozmetra · KI-Prozessanalyse für Unternehmen",
-  "meta.desc": "Analysiere und verbessere die Prozesse deines Unternehmens mit KI für 35,99 €/Monat, mit einem kostenlosen Pilot vor dem Abschluss. Ein Plan für Gründerzentren und Accelerators ab 49,99 €/Monat.",
+  "meta.desc": "Analysiere und verbessere die Prozesse deines Unternehmens mit KI für 27,99 €/Monat, mit einem kostenlosen Pilot vor dem Abschluss. Ein Plan für Gründerzentren und Accelerators ab 49,99 €/Monat.",
   "seo.keywords": "kostenloser Pilot, KI-Prozessanalyse, Prozessdiagnose, KI-Audit, Prozesssoftware für Unternehmen, maßgeschneidertes SaaS, Software für Accelerators, Software für Inkubatoren, Gründerzentrum, Startup-Auswahl, Startup-Bewertung, Startup-Portfolio-Tracking, Prozessreifegradmodell",
   "seo.ogAlt": "Ozmetra: KI-Prozessanalyse für Unternehmen, Gründerzentren und Accelerators, mit kostenlosem Pilot",
   "cta.nav": "Kostenloser Pilot",
@@ -3276,7 +3276,7 @@ Object.assign(window.I18N.de, {
   "plans.p": "Ein Plan für dein Unternehmen und einer für Programme, die mehrere Unternehmen begleiten. Vor dem Abschluss kannst du einen kostenlosen Pilot anfragen.",
   "plans.custom.for": "Für Unternehmen",
   "plans.custom.name": "Unternehmen",
-  "plans.custom.price": "35,99 €",
+  "plans.custom.price": "27,99 €",
   "plans.custom.desc": "Analysiere und verbessere die Prozesse deines Unternehmens mit KI, mit einem SaaS, das zu deinem Team passt, und voller Begleitung.",
   "plans.custom.f1": "Prozessanalyse mit den KI-Agenten",
   "plans.custom.f2": "Bewertung in 8 Bereichen und priorisierter Verbesserungsplan, mit der Quelle jedes Befunds",
@@ -3286,11 +3286,11 @@ Object.assign(window.I18N.de, {
   "plans.custom.cta": "Kostenlosen Pilot anfragen",
   "plans.programs.f1": "Alles aus dem Plan Unternehmen",
   "plans.pilot": "Starte mit einem kostenlosen Pilot",
-  "plans.opt.custom": "Unternehmen · 35,99 €/Monat",
+  "plans.opt.custom": "Unternehmen · 27,99 €/Monat",
 
   "faq.q1": "Was enthält der kostenlose Pilot?",
   "faq.a1": "Vor dem Abschluss analysieren wir mit den KI-Agenten die internen Prozesse deines Unternehmens oder Programms: eine Bewertung in 8 Bereichen, angepasst an eure Phase, und einen priorisierten Verbesserungsplan mit der Quelle jedes Befunds. Ohne Karte und ohne Verpflichtung.",
-  "faq.a4": "Es gibt zwei Pläne. Unternehmen, für 35,99 € im Monat: KI-Prozessanalyse, ein SaaS für dein Unternehmen, tiefgehende Untersuchung, KI-Audit und Einführung. Und Gründerzentren & Accelerators, ab 49,99 € im Monat: all das plus ein Dashboard für alle deine Unternehmen und die Filterung von Unternehmen mit integrierter Prozessanalyse. Beide starten mit einem kostenlosen Pilot.",
+  "faq.a4": "Es gibt zwei Pläne. Unternehmen, für 27,99 € im Monat: KI-Prozessanalyse, ein SaaS für dein Unternehmen, tiefgehende Untersuchung, KI-Audit und Einführung. Und Gründerzentren & Accelerators, ab 49,99 € im Monat: all das plus ein Dashboard für alle deine Unternehmen und die Filterung von Unternehmen mit integrierter Prozessanalyse. Beide starten mit einem kostenlosen Pilot.",
   "faq.a6": "Klar. Wir zeigen es dir per Videocall oder vor Ort bei euch. Hinterlasse uns deine Telefonnummer oder frag einen kostenlosen Pilot an, und wir organisieren es.",
   "faq.a12": "Wenn du die Prozesse deines Unternehmens analysieren und verbessern willst, wähle Unternehmen. Wenn du ein Gründerzentrum, einen Inkubator oder einen Accelerator leitest und mehrere Unternehmen begleitest, wähle Gründerzentren & Accelerators. In beiden Fällen kannst du mit einem kostenlosen Pilot starten.",
 
@@ -3300,7 +3300,7 @@ Object.assign(window.I18N.de, {
 });
 Object.assign(window.I18N.it, {
   "meta.title": "Ozmetra · Analisi dei processi con IA per le aziende",
-  "meta.desc": "Analizza e migliora i processi della tua azienda con l'IA a 35,99 €/mese, con un pilota gratuito prima di sottoscrivere. Piano per poli d'impresa e acceleratori da 49,99 €/mese.",
+  "meta.desc": "Analizza e migliora i processi della tua azienda con l'IA a 27,99 €/mese, con un pilota gratuito prima di sottoscrivere. Piano per poli d'impresa e acceleratori da 49,99 €/mese.",
   "seo.keywords": "pilota gratuito, analisi dei processi con IA, diagnosi dei processi, audit con IA, software di processi per aziende, SaaS su misura, software per acceleratori, software per incubatori, polo d'impresa, selezione di startup, valutazione di startup, monitoraggio del portafoglio di startup, modello di maturità dei processi",
   "seo.ogAlt": "Ozmetra: analisi dei processi con IA per aziende, poli d'impresa e acceleratori, con pilota gratuito",
   "cta.nav": "Pilota gratuito",
@@ -3314,7 +3314,7 @@ Object.assign(window.I18N.it, {
   "plans.p": "Un piano per la tua azienda e uno per i programmi che accompagnano più aziende. Prima di sottoscrivere, richiedi un pilota gratuito.",
   "plans.custom.for": "Per le aziende",
   "plans.custom.name": "Aziende",
-  "plans.custom.price": "35,99 €",
+  "plans.custom.price": "27,99 €",
   "plans.custom.desc": "Analizza e migliora i processi della tua azienda con l'IA, con un SaaS adattato al tuo team e un accompagnamento completo.",
   "plans.custom.f1": "Analisi dei processi con gli agenti di IA",
   "plans.custom.f2": "Punteggio in 8 aree e piano di miglioramento prioritizzato, con la fonte di ogni risultato",
@@ -3324,11 +3324,11 @@ Object.assign(window.I18N.it, {
   "plans.custom.cta": "Richiedi un pilota gratuito",
   "plans.programs.f1": "Tutto del piano Aziende",
   "plans.pilot": "Inizia con un pilota gratuito",
-  "plans.opt.custom": "Aziende · 35,99 €/mese",
+  "plans.opt.custom": "Aziende · 27,99 €/mese",
 
   "faq.q1": "Cosa include il pilota gratuito?",
   "faq.a1": "Prima di sottoscrivere, analizziamo con gli agenti di IA i processi interni della tua azienda o del tuo programma: un punteggio in 8 aree adattato alla vostra fase e un piano di miglioramento prioritizzato, con la fonte di ogni risultato. Senza carta né impegno.",
-  "faq.a4": "Ci sono due piani. Aziende, a 35,99 € al mese: analisi dei processi con IA, un SaaS adattato alla tua azienda, indagine approfondita, audit con IA e implementazione. E Poli d'impresa e acceleratori, da 49,99 € al mese: tutto questo più una dashboard per seguire le tue aziende e il filtraggio delle aziende con l'analisi dei processi integrata. Entrambi iniziano con un pilota gratuito.",
+  "faq.a4": "Ci sono due piani. Aziende, a 27,99 € al mese: analisi dei processi con IA, un SaaS adattato alla tua azienda, indagine approfondita, audit con IA e implementazione. E Poli d'impresa e acceleratori, da 49,99 € al mese: tutto questo più una dashboard per seguire le tue aziende e il filtraggio delle aziende con l'analisi dei processi integrata. Entrambi iniziano con un pilota gratuito.",
   "faq.a6": "Certo. Te lo mostriamo in videochiamata o di persona, nella vostra sede. Lasciaci il tuo telefono o richiedi un pilota gratuito e lo organizziamo.",
   "faq.a12": "Se vuoi analizzare e migliorare i processi della tua azienda, scegli Aziende. Se dirigi un polo d'impresa, un incubatore o un acceleratore e accompagni più aziende, scegli Poli d'impresa e acceleratori. In entrambi i casi puoi iniziare con un pilota gratuito.",
 
