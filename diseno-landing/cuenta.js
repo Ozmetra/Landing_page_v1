@@ -128,7 +128,7 @@
   regPlans.forEach((r) => r.addEventListener("change", applyRegPlan));
   // ?plan=custom from the pricing cards preselects the plan
   const askedPlan = new URLSearchParams(location.search).get("plan");
-  if (["custom", "programs"].includes(askedPlan)) regPlans.forEach((r) => (r.checked = r.value === askedPlan));
+  if (["custom", "crm", "programs"].includes(askedPlan)) regPlans.forEach((r) => (r.checked = r.value === askedPlan));
   applyRegPlan();
 
   regForm.addEventListener("submit", async (e) => {
@@ -218,14 +218,14 @@
 
   /* ---------- Profile ---------- */
   let account = null;
-  const PLAN_FEATURES = { free: 4, custom: 5, programs: 4 };
+  const PLAN_FEATURES = { free: 4, custom: 5, crm: 4, programs: 4 };
 
   function renderPlan() {
     const plan = account.plan;
     $("[data-plan-name]").textContent = t(`plans.${plan}.name`);
     $("[data-plan-price]").textContent = t(`plans.${plan}.price`);
-    // The companies plan has a fixed price; only the programme plan is a "from" price
-    $("[data-plan-from]").hidden = plan !== "programs";
+    // The companies plan has a fixed price; CRM and programmes are "from" prices
+    $("[data-plan-from]").hidden = !["crm", "programs"].includes(plan);
     $("[data-plan-unit]").textContent = plan === "free" ? t("plans.free.unit") : t("plans.month");
     const status = $("[data-plan-status]");
     status.textContent = t(`acc.status.${account.plan_status}`);
@@ -254,7 +254,7 @@
     const paid = account.plan !== "free" && account.plan_status !== "cancelled";
     $("[data-bill-method]").textContent = t(paid ? "acc.billMethod.invoice" : "acc.billMethod.none");
     $("[data-bill-amount]").textContent = paid
-      ? `${account.plan === "programs" ? `${t("plans.from")} ` : ""}${t(`plans.${account.plan}.price`)}${t("plans.month")}`
+      ? `${["crm", "programs"].includes(account.plan) ? `${t("plans.from")} ` : ""}${t(`plans.${account.plan}.price`)}${t("plans.month")}`
       : t("plans.free.price");
     const f = $("[data-billing-form]");
     for (const k of ["billing_name", "billing_tax_id", "billing_address", "billing_email"]) f.elements[k].value = account[k] ?? "";
