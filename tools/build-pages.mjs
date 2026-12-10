@@ -128,7 +128,7 @@ function seoHead(lang, base) {
         keywords: t(lang, "seo.keywords"),
         // The two plans shown in #planes, per month (companies: fixed price; programmes: "from" price)
         offers: [
-          { key: "custom", price: "35.99" },
+          { key: "custom", price: "27.99" },
           { key: "programs", price: "49.99" },
         ].map(({ key, price }) => ({
           "@type": "Offer", name: t(lang, `plans.${key}.name`), description: t(lang, `plans.${key}.desc`),
