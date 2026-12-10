@@ -532,7 +532,7 @@
         p_quiz_phase: plan === "programs" ? $("#wl-program").value : null,
         p_quiz_size: null, p_quiz_pain: null,
         p_source: "waitlist", p_consent: true,
-        // Plan chosen in the form (waitlist.plan): custom (companies) or programs
+        // Plan chosen in the form (waitlist.plan): custom (companies), crm or programs
         p_plan: plan,
         ...(wlPrompt.value.trim() && { p_prompt: wlPrompt.value.trim() }),
       }, attribution());
