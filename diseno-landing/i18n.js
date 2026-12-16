@@ -3337,9 +3337,8 @@ Object.assign(window.I18N.it, {
   "acc.statusText.requested": "Abbiamo ricevuto la tua richiesta. Ti scriviamo entro 24-48 ore per organizzare il tuo pilota gratuito e attivare il tuo piano."
 });
 
-/* ---------- Pricing (2026-12-10): CRM for startups and SMEs, from 9,99 €/month, as a third card ---------- */
+/* ---------- Pricing (2026-12-10): CRM plan texts, kept for accounts on the CRM plan (not listed in #planes: offered only to some companies) ---------- */
 Object.assign(window.I18N.es, {
-  "plans.p": "Analiza los procesos de tu empresa, lleva tus ventas con nuestro CRM o acompaña a varias empresas desde un programa. Antes de contratar, pide un piloto gratuito.",
   "plans.crm.for": "Para startups y pymes",
   "plans.crm.name": "CRM",
   "plans.crm.price": "9,99 €",
@@ -3348,10 +3347,8 @@ Object.assign(window.I18N.es, {
   "plans.crm.f2": "Embudo de ventas por etapas",
   "plans.crm.f3": "Secuencias de correo y campañas",
   "plans.crm.f4": "Actividades, tareas e informe diario",
-  "faq.a4": "Hay tres planes. Empresas, por 27,99 € al mes: análisis de procesos con IA, un SaaS adaptado a tu empresa, investigación interna, auditoría con IA e implantación. CRM, desde 9,99 € al mes: un CRM a medida para startups y pymes, con contactos, embudo de ventas, secuencias de correo y campañas. Y Viveros y aceleradoras, desde 49,99 € al mes: análisis de procesos más un dashboard para controlar a tus empresas y el filtrado de empresas con el análisis de procesos integrado. Antes de contratar, puedes pedir un piloto gratuito."
 });
 Object.assign(window.I18N.en, {
-  "plans.p": "Analyse your company's processes, run your sales with our CRM or support several companies from a programme. Before you sign up, request a free pilot.",
   "plans.crm.for": "For startups and SMEs",
   "plans.crm.name": "CRM",
   "plans.crm.price": "€9.99",
@@ -3360,10 +3357,8 @@ Object.assign(window.I18N.en, {
   "plans.crm.f2": "Sales pipeline by stage",
   "plans.crm.f3": "Email sequences and campaigns",
   "plans.crm.f4": "Activities, tasks and a daily report",
-  "faq.a4": "There are three plans. Companies, for €27.99 a month: AI process analysis, a SaaS adapted to your company, in-depth research, an AI audit and rollout. CRM, from €9.99 a month: a CRM built for startups and SMEs, with contacts, a sales pipeline, email sequences and campaigns. And Incubators & accelerators, from €49.99 a month: process analysis plus a dashboard to oversee your companies and company filtering with built-in process analysis. Before you sign up, you can request a free pilot."
 });
 Object.assign(window.I18N.fr, {
-  "plans.p": "Analysez les processus de votre entreprise, gérez vos ventes avec notre CRM ou accompagnez plusieurs entreprises depuis un programme. Avant de vous engager, demandez un pilote gratuit.",
   "plans.crm.for": "Pour les startups et PME",
   "plans.crm.name": "CRM",
   "plans.crm.price": "9,99 €",
@@ -3372,10 +3367,8 @@ Object.assign(window.I18N.fr, {
   "plans.crm.f2": "Pipeline de ventes par étapes",
   "plans.crm.f3": "Séquences d'emails et campagnes",
   "plans.crm.f4": "Activités, tâches et rapport quotidien",
-  "faq.a4": "Il y a trois offres. Entreprises, pour 27,99 € par mois : analyse des processus par IA, un SaaS adapté à votre entreprise, une étude approfondie, un audit par IA et le déploiement. CRM, dès 9,99 € par mois : un CRM sur mesure pour les startups et les PME, avec contacts, pipeline de ventes, séquences d'emails et campagnes. Et Pépinières et accélérateurs, dès 49,99 € par mois : l'analyse des processus plus un tableau de bord pour suivre vos entreprises et le filtrage des entreprises avec l'analyse des processus intégrée. Avant de vous engager, vous pouvez demander un pilote gratuit."
 });
 Object.assign(window.I18N.de, {
-  "plans.p": "Analysiere die Prozesse deines Unternehmens, steuere deinen Vertrieb mit unserem CRM oder begleite mehrere Unternehmen in einem Programm. Vor dem Abschluss kannst du einen kostenlosen Pilot anfragen.",
   "plans.crm.for": "Für Startups und KMU",
   "plans.crm.name": "CRM",
   "plans.crm.price": "9,99 €",
@@ -3384,10 +3377,8 @@ Object.assign(window.I18N.de, {
   "plans.crm.f2": "Vertriebspipeline nach Phasen",
   "plans.crm.f3": "E-Mail-Sequenzen und Kampagnen",
   "plans.crm.f4": "Aktivitäten, Aufgaben und Tagesbericht",
-  "faq.a4": "Es gibt drei Pläne. Unternehmen, für 27,99 € im Monat: KI-Prozessanalyse, ein SaaS für dein Unternehmen, tiefgehende Untersuchung, KI-Audit und Einführung. CRM, ab 9,99 € im Monat: ein CRM nach Maß für Startups und KMU, mit Kontakten, Vertriebspipeline, E-Mail-Sequenzen und Kampagnen. Und Gründerzentren & Accelerators, ab 49,99 € im Monat: Prozessanalyse plus ein Dashboard für alle deine Unternehmen und die Filterung von Unternehmen mit integrierter Prozessanalyse. Vor dem Abschluss kannst du einen kostenlosen Pilot anfragen."
 });
 Object.assign(window.I18N.it, {
-  "plans.p": "Analizza i processi della tua azienda, gestisci le vendite con il nostro CRM o accompagna più aziende da un programma. Prima di sottoscrivere, richiedi un pilota gratuito.",
   "plans.crm.for": "Per startup e PMI",
   "plans.crm.name": "CRM",
   "plans.crm.price": "9,99 €",
@@ -3396,5 +3387,4 @@ Object.assign(window.I18N.it, {
   "plans.crm.f2": "Pipeline di vendita per fasi",
   "plans.crm.f3": "Sequenze email e campagne",
   "plans.crm.f4": "Attività, compiti e report giornaliero",
-  "faq.a4": "Ci sono tre piani. Aziende, a 27,99 € al mese: analisi dei processi con IA, un SaaS adattato alla tua azienda, indagine approfondita, audit con IA e implementazione. CRM, da 9,99 € al mese: un CRM su misura per startup e PMI, con contatti, pipeline di vendita, sequenze email e campagne. E Poli d'impresa e acceleratori, da 49,99 € al mese: analisi dei processi più una dashboard per seguire le tue aziende e il filtraggio delle aziende con l'analisi dei processi integrata. Prima di sottoscrivere, puoi richiedere un pilota gratuito."
 });

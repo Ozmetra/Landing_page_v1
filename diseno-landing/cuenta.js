@@ -128,7 +128,7 @@
   regPlans.forEach((r) => r.addEventListener("change", applyRegPlan));
   // ?plan=custom from the pricing cards preselects the plan
   const askedPlan = new URLSearchParams(location.search).get("plan");
-  if (["custom", "crm", "programs"].includes(askedPlan)) regPlans.forEach((r) => (r.checked = r.value === askedPlan));
+  if (["custom", "programs"].includes(askedPlan)) regPlans.forEach((r) => (r.checked = r.value === askedPlan));
   applyRegPlan();
 
   regForm.addEventListener("submit", async (e) => {
