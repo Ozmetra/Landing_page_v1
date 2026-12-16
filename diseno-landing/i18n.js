@@ -3388,3 +3388,70 @@ Object.assign(window.I18N.it, {
   "plans.crm.f3": "Sequenze email e campagne",
   "plans.crm.f4": "Attività, compiti e report giornaliero",
 });
+
+/* ---------- Hero prompt (2026-12-16): examples and ideas for startups and companies on their own, alternating with programmes ---------- */
+Object.assign(window.I18N.es, {
+  "prompt.label": "¿Qué quieres que Ozmetra analice?",
+  "prompt.ph": "Hemos pasado de 15 a 40 personas: dime qué procesos se nos están rompiendo",
+  "prompt.examples": ["Hemos pasado de 15 a 40 personas: dime qué procesos se nos están rompiendo", "Compara a las 40 candidatas de la convocatoria y dime cuáles están listas para escalar", "Revisa cómo damos de alta a nuevos clientes y dime dónde se atasca", "¿Qué startups de la cohorte dependen de una sola persona clave?", "¿Qué procesos debemos ordenar antes de levantar nuestra siguiente ronda?", "Prepara un resumen de cada candidata para el comité de selección"],
+  "prompt.chip.1": "Diagnosticar mi startup",
+  "prompt.fill.1": "Diagnostica los procesos de mi startup y dime cuál mejorar primero",
+  "prompt.chip.2": "Preparar la ronda",
+  "prompt.fill.2": "¿Qué revisará un inversor de nuestra operación y qué nos falta antes de la siguiente ronda?",
+  "prompt.chip.3": "Evaluar candidatas",
+  "prompt.fill.3": "Evalúa a las startups candidatas de nuestra convocatoria y dime cuáles encajan mejor en el programa",
+  "prompt.chip.4": "Comparar la cohorte",
+  "prompt.fill.4": "Compara a las startups de la cohorte con el mismo framework y dime dónde necesita ayuda cada una",
+});
+Object.assign(window.I18N.en, {
+  "prompt.label": "What do you want Ozmetra to analyse?",
+  "prompt.ph": "We've grown from 15 to 40 people: tell me which processes are breaking",
+  "prompt.examples": ["We've grown from 15 to 40 people: tell me which processes are breaking", "Compare the 40 applicants in this intake and tell me which are ready to scale", "Check how we onboard new customers and show me where it gets stuck", "Which startups in the cohort depend on a single key person?", "Which processes should we sort out before raising our next round?", "Prepare a summary of each candidate for the selection committee"],
+  "prompt.chip.1": "Diagnose my startup",
+  "prompt.fill.1": "Diagnose my startup's processes and tell me which one to fix first",
+  "prompt.chip.2": "Get ready for the round",
+  "prompt.fill.2": "What will an investor check in our operations, and what's missing before the next round?",
+  "prompt.chip.3": "Assess applicants",
+  "prompt.fill.3": "Assess the startups applying to our intake and tell me which fit the programme best",
+  "prompt.chip.4": "Compare the cohort",
+  "prompt.fill.4": "Compare the startups in the cohort with the same framework and tell me where each one needs help",
+});
+Object.assign(window.I18N.fr, {
+  "prompt.label": "Que voulez-vous qu'Ozmetra analyse ?",
+  "prompt.ph": "Nous sommes passés de 15 à 40 personnes : dis-moi quels processus cassent",
+  "prompt.examples": ["Nous sommes passés de 15 à 40 personnes : dis-moi quels processus cassent", "Compare les 40 candidates de l'appel et dis-moi lesquelles sont prêtes à passer à l'échelle", "Analyse notre onboarding client et montre-moi où ça bloque", "Quelles startups de la promotion dépendent d'une seule personne clé ?", "Quels processus remettre en ordre avant notre prochaine levée ?", "Prépare une synthèse de chaque candidate pour le comité de sélection"],
+  "prompt.chip.1": "Diagnostiquer ma startup",
+  "prompt.fill.1": "Diagnostique les processus de ma startup et dis-moi lequel améliorer en premier",
+  "prompt.chip.2": "Préparer la levée",
+  "prompt.fill.2": "Que vérifiera un investisseur dans notre fonctionnement, et que nous manque-t-il avant la prochaine levée ?",
+  "prompt.chip.3": "Évaluer les candidates",
+  "prompt.fill.3": "Évalue les startups candidates de notre appel et dis-moi lesquelles correspondent le mieux au programme",
+  "prompt.chip.4": "Comparer la promotion",
+  "prompt.fill.4": "Compare les startups de la promotion avec le même cadre et dis-moi où chacune a besoin d'aide",
+});
+Object.assign(window.I18N.de, {
+  "prompt.label": "Was soll Ozmetra analysieren?",
+  "prompt.ph": "Wir sind von 15 auf 40 Leute gewachsen: Sag mir, welche Prozesse gerade brechen",
+  "prompt.examples": ["Wir sind von 15 auf 40 Leute gewachsen: Sag mir, welche Prozesse gerade brechen", "Vergleich die 40 Bewerber dieser Runde und sag mir, welche bereit zum Skalieren sind", "Prüf unser Kunden-Onboarding und zeig mir, wo es hakt", "Welche Startups der Kohorte hängen von einer einzigen Schlüsselperson ab?", "Welche Prozesse sollten wir vor unserer nächsten Finanzierungsrunde ordnen?", "Erstelle für das Auswahlkomitee eine Zusammenfassung jedes Bewerbers"],
+  "prompt.chip.1": "Mein Startup diagnostizieren",
+  "prompt.fill.1": "Diagnostiziere die Prozesse meines Startups und sag mir, welchen ich zuerst verbessern soll",
+  "prompt.chip.2": "Auf die Runde vorbereiten",
+  "prompt.fill.2": "Was prüft ein Investor in unserem Betrieb und was fehlt uns vor der nächsten Runde?",
+  "prompt.chip.3": "Bewerber prüfen",
+  "prompt.fill.3": "Prüf die Startups, die sich für unsere Runde beworben haben, und sag mir, welche am besten ins Programm passen",
+  "prompt.chip.4": "Kohorte vergleichen",
+  "prompt.fill.4": "Vergleich die Startups der Kohorte mit demselben Framework und sag mir, wo jedes Hilfe braucht",
+});
+Object.assign(window.I18N.it, {
+  "prompt.label": "Cosa vuoi che Ozmetra analizzi?",
+  "prompt.ph": "Siamo passati da 15 a 40 persone: dimmi quali processi si stanno rompendo",
+  "prompt.examples": ["Siamo passati da 15 a 40 persone: dimmi quali processi si stanno rompendo", "Confronta le 40 candidate del bando e dimmi quali sono pronte a crescere", "Controlla come attiviamo i nuovi clienti e dimmi dove si blocca", "Quali startup della coorte dipendono da una sola persona chiave?", "Quali processi dobbiamo sistemare prima del prossimo round?", "Prepara una sintesi di ogni candidata per il comitato di selezione"],
+  "prompt.chip.1": "Diagnosticare la mia startup",
+  "prompt.fill.1": "Diagnostica i processi della mia startup e dimmi quale migliorare per primo",
+  "prompt.chip.2": "Prepararsi al round",
+  "prompt.fill.2": "Cosa controllerà un investitore nella nostra operatività e cosa ci manca prima del prossimo round?",
+  "prompt.chip.3": "Valutare le candidate",
+  "prompt.fill.3": "Valuta le startup candidate del nostro bando e dimmi quali si adattano meglio al programma",
+  "prompt.chip.4": "Confrontare la coorte",
+  "prompt.fill.4": "Confronta le startup della coorte con lo stesso framework e dimmi dove ognuna ha bisogno di aiuto",
+});
