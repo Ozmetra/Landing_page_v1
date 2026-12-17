@@ -3455,3 +3455,30 @@ Object.assign(window.I18N.it, {
   "prompt.chip.4": "Confrontare la coorte",
   "prompt.fill.4": "Confronta le startup della coorte con lo stesso framework e dimmi dove ognuna ha bisogno di aiuto",
 });
+
+/* ---------- No public prices (2026-12-17): the pricing section is gone and no text quotes a price ---------- */
+Object.assign(window.I18N.es, {
+  "meta.desc": "Analiza y mejora los procesos de tu empresa con IA, con un piloto gratuito antes de contratar. También para viveros y aceleradoras que acompañan a varias empresas.",
+  "faq.a4": "Empiezas con un piloto gratuito, sin tarjeta ni compromiso. Después ajustamos las condiciones a cada empresa o programa: cuéntanos qué necesitas y te enviamos una propuesta.",
+  "faq.a9": "El plan Viveros y aceleradoras está pensado para seguir a varias empresas a la vez desde un mismo dashboard y filtrarlas con el análisis de procesos. Lo ajustamos al tamaño de vuestro programa.",
+});
+Object.assign(window.I18N.en, {
+  "meta.desc": "Analyse and improve your company's processes with AI, with a free pilot before you sign up. Also for incubators and accelerators that support several companies.",
+  "faq.a4": "You start with a free pilot, no card and no commitment. Then we adapt the terms to each company or programme: tell us what you need and we'll send you a proposal.",
+  "faq.a9": "The Incubators & accelerators plan is designed to follow several companies at once from a single dashboard and filter them with process analysis. We adapt it to the size of your programme.",
+});
+Object.assign(window.I18N.fr, {
+  "meta.desc": "Analysez et améliorez les processus de votre entreprise avec l'IA, avec un pilote gratuit avant de vous engager. Aussi pour les pépinières et accélérateurs qui accompagnent plusieurs entreprises.",
+  "faq.a4": "Vous commencez par un pilote gratuit, sans carte ni engagement. Ensuite, nous adaptons les conditions à chaque entreprise ou programme : dites-nous ce dont vous avez besoin et nous vous envoyons une proposition.",
+  "faq.a9": "L'offre Pépinières et accélérateurs permet de suivre plusieurs entreprises à la fois depuis un même tableau de bord et de les filtrer grâce à l'analyse des processus. Nous l'adaptons à la taille de votre programme.",
+});
+Object.assign(window.I18N.de, {
+  "meta.desc": "Analysiere und verbessere die Prozesse deines Unternehmens mit KI, mit einem kostenlosen Pilot vor dem Abschluss. Auch für Gründerzentren und Accelerators, die mehrere Unternehmen begleiten.",
+  "faq.a4": "Du startest mit einem kostenlosen Pilot, ohne Karte und ohne Verpflichtung. Danach passen wir die Bedingungen an jedes Unternehmen oder Programm an: Sag uns, was du brauchst, und wir schicken dir ein Angebot.",
+  "faq.a9": "Der Plan für Gründerzentren & Accelerators ist dafür gemacht, mehrere Unternehmen gleichzeitig in einem Dashboard zu begleiten und sie mit der Prozessanalyse zu filtern. Wir passen ihn an die Größe eures Programms an.",
+});
+Object.assign(window.I18N.it, {
+  "meta.desc": "Analizza e migliora i processi della tua azienda con l'IA, con un pilota gratuito prima di sottoscrivere. Anche per poli d'impresa e acceleratori che accompagnano più aziende.",
+  "faq.a4": "Inizi con un pilota gratuito, senza carta e senza impegno. Poi adattiamo le condizioni a ogni azienda o programma: raccontaci di cosa hai bisogno e ti inviamo una proposta.",
+  "faq.a9": "Il piano Poli d'impresa e acceleratori è pensato per seguire più aziende alla volta da un'unica dashboard e filtrarle con l'analisi dei processi. Lo adattiamo alla dimensione del vostro programma.",
+});

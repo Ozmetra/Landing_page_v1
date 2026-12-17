@@ -1719,3 +1719,6 @@ html:is([lang="fr"], [lang="de"], [lang="it"]) .st-hero h1 { font-size: clamp(2.
 /* Nav (2026-11-23): Log in · Sign up · Start free; below 1200px Log in and Sign up live in the menu */
 .nav-register { white-space: nowrap; }
 @media (max-width: 1200px) { .nav-register { display: none; } }
+
+/* No public prices (2026-12-17): plan options show only the name, so they no longer need room for a price */
+.plan-option { min-height: 0; justify-content: center; }

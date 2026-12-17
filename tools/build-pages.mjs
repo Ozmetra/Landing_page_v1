@@ -126,17 +126,6 @@ function seoHead(lang, base) {
         description: desc, inLanguage: lang, url, image: ogImage, publisher: { "@id": `${SITE_URL}/#org` },
         audience: { "@type": "BusinessAudience", audienceType: "Companies, startups, business incubators and startup accelerators" },
         keywords: t(lang, "seo.keywords"),
-        // The plans shown in #planes, per month (companies: fixed price; programmes: "from" price)
-        offers: [
-          { key: "custom", price: "27.99" },
-          { key: "programs", price: "49.99" },
-        ].map(({ key, price }) => ({
-          "@type": "Offer", name: t(lang, `plans.${key}.name`), description: t(lang, `plans.${key}.desc`),
-          price, priceCurrency: "EUR", url: `${url}#planes`, availability: "https://schema.org/InStock",
-          ...(price !== "0" && {
-            priceSpecification: { "@type": "UnitPriceSpecification", ...(key !== "custom" && { minPrice: price }), price, priceCurrency: "EUR", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } },
-          }),
-        })),
       },
       { "@type": "FAQPage", "@id": `${url}#faq`, inLanguage: lang, mainEntity: faq },
     ],
