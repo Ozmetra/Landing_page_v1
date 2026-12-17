@@ -26,7 +26,6 @@
       <ul class="nav-links" id="nav-menu" data-nav-menu>
         <li><a href="#como-funciona" data-i18n="nav.how">Cómo funciona</a></li>
         <li><a href="#programa" data-i18n="nav.programs">Para programas</a></li>
-        <li><a href="#planes" data-i18n="nav.plans">Precios</a></li>
         <li><a href="#faq" data-i18n="nav.faq">Preguntas</a></li>
         <!--RECURSOS-NAV-->
         <li class="nav-menu-cta"><a class="btn btn-ghost" href="{{CUENTA}}#acceder" data-account-link><i class="ph ph-user-circle" aria-hidden="true"></i><span data-i18n="cta.login">Acceder</span></a></li>
@@ -616,51 +615,6 @@
     </div>
   </section>
 
-  <!-- PLANS: companies (27,99 €/month) and viveros and accelerators. The CRM is not listed: it is offered only to some companies -->
-  <section class="section plans" id="planes" aria-labelledby="plans-h2">
-    <div class="wrap">
-      <div class="section-head section-head-center">
-        <span class="eyebrow" data-i18n="plans.eyebrow">Precios</span>
-        <h2 id="plans-h2" data-i18n="plans.h2">Planes y precios</h2>
-        <p data-i18n="plans.p">Analiza los procesos de tu empresa, lleva tus ventas con nuestro CRM o acompaña a varias empresas desde un programa. Antes de contratar, pide un piloto gratuito.</p>
-      </div>
-      <div class="plans-grid plans-grid-2">
-        <article class="plan" aria-labelledby="plan-custom-h">
-          <span class="plan-for" data-i18n="plans.custom.for">Para empresas</span>
-          <h3 id="plan-custom-h" data-i18n="plans.custom.name">Empresas</h3>
-          <p class="plan-price"><span class="plan-amount" data-i18n="plans.custom.price">27,99 €</span> <span class="plan-unit" data-i18n="plans.month">/mes</span></p>
-          <p class="plan-desc" data-i18n="plans.custom.desc">Analiza y mejora los procesos de tu empresa con IA, con un SaaS adaptado a tu equipo y acompañamiento completo.</p>
-          <a class="btn btn-outline plan-cta" href="{{CUENTA}}?plan=custom#registro"><span data-i18n="plans.custom.cta">Pedir un piloto gratuito</span> <i class="ph-bold ph-arrow-right"></i></a>
-          <p class="plan-includes" data-i18n="plans.includes">¿Qué incluye?</p>
-          <ul>
-            <li data-i18n="plans.custom.f1">Análisis de procesos con los agentes de IA</li>
-            <li data-i18n="plans.custom.f2">Puntuación en 8 áreas y plan de mejora priorizado, con la fuente de cada hallazgo</li>
-            <li data-i18n="plans.custom.f3">SaaS personalizado para tu empresa</li>
-            <li data-i18n="plans.custom.f4">Investigación interna de tus procesos y auditoría con IA</li>
-            <li data-i18n="plans.custom.f5">Implantación del producto en tu equipo</li>
-          </ul>
-        </article>
-
-        <article class="plan plan-featured" aria-labelledby="plan-programs-h">
-          <span class="plan-ribbon" data-i18n="plans.ribbon">El más completo</span>
-          <span class="plan-for" data-i18n="plans.programs.for">Para programas</span>
-          <h3 id="plan-programs-h" data-i18n="plans.programs.name">Viveros y aceleradoras</h3>
-          <p class="plan-price"><span class="plan-from" data-i18n="plans.from">Desde</span> <span class="plan-amount" data-i18n="plans.programs.price">49,99 €</span> <span class="plan-unit" data-i18n="plans.month">/mes</span></p>
-          <p class="plan-desc" data-i18n="plans.programs.desc">Para viveros de empresas, incubadoras y aceleradoras que acompañan a varias empresas a la vez.</p>
-          <a class="btn btn-primary plan-cta" href="{{CUENTA}}?plan=programs#registro"><span data-i18n="plans.cta">Solicitar plan</span> <i class="ph-bold ph-arrow-right"></i></a>
-          <p class="plan-includes" data-i18n="plans.includes">¿Qué incluye?</p>
-          <ul>
-            <li data-i18n="plans.programs.f1">Todo lo del plan Empresas</li>
-            <li data-i18n="plans.programs.f2">Dashboard para controlar todas tus empresas</li>
-            <li data-i18n="plans.programs.f3">Filtrado de empresas con el análisis de procesos integrado</li>
-            <li data-i18n="plans.programs.f4">Para convocatorias, selección y seguimiento de cohortes</li>
-          </ul>
-        </article>
-      </div>
-      <p class="plans-note"><span data-i18n="plans.note">¿No sabes qué plan elegir? Te ayudamos en una llamada corta.</span> <a href="#lista" data-open-tab="call" data-i18n="cta.call">Agendar una llamada</a></p>
-    </div>
-  </section>
-
   <!-- SIGN-UP: plan picker + form / call request -->
   <section class="section signup" id="lista" aria-labelledby="signup-h2">
     <div class="wrap signup-grid">
@@ -689,8 +643,8 @@
             <div class="form-stack">
               <fieldset class="plan-pick">
                 <legend data-i18n="form.plan">Plan</legend>
-                <label class="plan-option"><input type="radio" name="plan" value="custom" checked><span class="po-name" data-i18n="plans.custom.name">Empresas</span><span class="po-price"><span data-i18n="plans.custom.price">27,99 €</span><small data-i18n="plans.month">/mes</small></span></label>
-                <label class="plan-option"><input type="radio" name="plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Viveros y aceleradoras</span><span class="po-price"><span data-i18n="plans.programs.price">49,99 €</span><small data-i18n="plans.month">/mes</small></span></label>
+                <label class="plan-option"><input type="radio" name="plan" value="custom" checked><span class="po-name" data-i18n="plans.custom.name">Empresas</span></label>
+                <label class="plan-option"><input type="radio" name="plan" value="programs"><span class="po-name" data-i18n="plans.programs.short">Viveros y aceleradoras</span></label>
               </fieldset>
 
               <div class="field field-prompt" data-wl-prompt hidden>
@@ -871,7 +825,6 @@
   <div class="wrap">
     <a class="brand" href="#top"><img class="logo-on-dark" src="assets/ozmetra-logo-horizontal-blanco.svg" alt="Ozmetra" width="616" height="200" style="height:52px"><img class="logo-on-light" src="assets/ozmetra-logo-horizontal.svg" alt="Ozmetra" width="616" height="200" style="height:52px"></a>
     <nav data-i18n-aria="aria.footer" aria-label="Pie de página">
-      <a href="#planes" data-i18n="nav.plans">Precios</a>
       <a href="{{STARTUPS}}" data-i18n="nav.startups">Para startups</a>
       <a href="#como-funciona" data-i18n="nav.how">Cómo funciona</a>
       <a href="#framework" data-i18n="nav.framework">Framework</a>
