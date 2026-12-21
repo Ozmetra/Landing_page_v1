@@ -1722,3 +1722,25 @@ html:is([lang="fr"], [lang="de"], [lang="it"]) .st-hero h1 { font-size: clamp(2.
 
 /* No public prices (2026-12-17): plan options show only the name, so they no longer need room for a price */
 .plan-option { min-height: 0; justify-content: center; }
+
+/* Home for companies (2026-12-21): benefits, who it fits and three-tile bento */
+.benefits { padding-top: clamp(56px, 7vw, 96px); }
+.benefits .moment { gap: 14px; }
+.fit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 40px; margin: 40px 0 0; }
+.fit dt { font-weight: 600; font-size: 16px; color: var(--ink); }
+.fit dd { margin: 6px 0 0; color: var(--ink-soft); font-size: 15.5px; line-height: 1.55; max-width: 44ch; }
+[data-page="home"] .t-privacy { grid-column: span 6; }
+@media (max-width: 900px) { .fit { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { [data-page="home"] .t-track { grid-column: span 6; } }
+@media (max-width: 640px) { [data-page="home"] :is(.t-track, .t-privacy) { grid-column: auto; } }
+/* The text inside a source pill is a span too: only the pill keeps the border */
+.evidence .src span span { height: auto; padding: 0; border: 0; }
+.signup-card .waitlist { align-self: stretch; }
+/* The button in the bar is longer than before: keep the bar inside small screens */
+@media (max-width: 480px) {
+  .nav .wrap { gap: 8px; }
+  .nav .brand img { height: 40px; }
+  .nav-actions { gap: 6px; }
+  .nav .nav-cta { font-size: 13px; padding-inline: 12px; }
+  .prompt-send, .signup-card .btn { white-space: normal; }
+}

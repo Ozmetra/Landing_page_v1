@@ -1,10 +1,11 @@
 # Ozmetra
 
-> Ozmetra es un software con IA que analiza los procesos internos de las startups. Ayuda a aceleradoras, incubadoras y viveros de empresas a seleccionar candidatas con evidencias y a dar continuidad a la mentoría cuando termina el programa. También ofrece un diagnóstico de procesos para startups de 15 a 60 personas que han crecido rápido. Con sede en España; web en español, inglés, francés, alemán e italiano.
+> Ozmetra es un software con IA que diagnostica los procesos internos de startups y pymes de 15 a 60 personas: qué falla, por qué y qué arreglar primero. También ayuda a aceleradoras, incubadoras y viveros de empresas a seleccionar candidatas con evidencias y a dar continuidad a la mentoría cuando termina el programa. Con sede en España; web en español, inglés, francés, alemán e italiano.
 
 ## Qué hace
-- Analiza cada startup en ocho áreas: estrategia, producto, equipo, operaciones, ventas, marketing, finanzas y tecnología.
+- Analiza cada empresa en ocho áreas: estrategia, producto, equipo, operaciones, ventas, marketing, finanzas y tecnología.
 - Compara cada startup con una referencia para su fase (pre-seed, seed, Serie A) del modelo LightStartup.
+- Para startups y pymes: entrevistas al equipo por chat o voz, lectura de los documentos que compartan, puntuación de 8 áreas y plan de mejora priorizado, con la fuente de cada hallazgo. Piloto gratuito.
 - Para programas (aceleradoras, incubadoras, viveros): evaluación de candidatas, comparación de la cohorte, informe para el comité y seguimiento tras el programa. Piloto gratuito para la próxima convocatoria.
 - Para startups: diagnóstico de procesos en dos semanas, con entrevistas a 3-5 personas del equipo, puntuación de 8 áreas, plan de mejora priorizado y una sesión de 60 minutos con el equipo fundador.
 - Ayuda a preparar la documentación que piden normas como ISO 9001 e ISO/IEC 20000-1. Ozmetra no certifica: la certificación la concede una entidad acreditada.
@@ -15,7 +16,8 @@ Ozmetra aplica LightStartup y LightSME, marcos de evaluación de procesos desarr
 - Towards a Framework for Service Quality Improvement in Startup Companies (HICSS 58, 2025): https://hdl.handle.net/10125/109456
 
 ## Páginas principales
-- Para programas (aceleradoras, incubadoras, viveros): https://ozmetra.com/
+- Diagnóstico de procesos para empresas: https://ozmetra.com/
+- Para programas (aceleradoras, incubadoras, viveros): https://ozmetra.com/programas/
 - Diagnóstico para startups: https://ozmetra.com/startups/
 - Blog: https://ozmetra.com/recursos/
 

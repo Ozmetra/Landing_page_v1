@@ -129,9 +129,9 @@ const NAV = `<header class="nav is-scrolled" id="top">
       <img class="logo-on-dark" src="/assets/ozmetra-logo-horizontal-blanco.svg" alt="Ozmetra" width="616" height="200"><img class="logo-on-light" src="/assets/ozmetra-logo-horizontal.svg" alt="Ozmetra" width="616" height="200">
     </a>
     <ul class="nav-links">
-      <li><a href="/#programa">Para programas</a></li>
+      <li><a href="/">Para empresas</a></li>
       <li><a href="/startups/">Para startups</a></li>
-      <li><a href="/#como-funciona">Cómo funciona</a></li>
+      <li><a href="/programas/">Para programas</a></li>
       <li><a href="/recursos/" aria-current="page">Blog</a></li>
     </ul>
     <div class="nav-actions">
@@ -169,6 +169,7 @@ const FOOTER = `<footer class="footer">
 
 const SCRIPTS = `<script>window.I18N={es:{"theme.toLight":"Cambiar a modo claro","theme.toDark":"Cambiar a modo oscuro"}}</script>
 <script src="/theme.js?v=${STYLES_VERSION}"></script>
+<script src="/medir.js?v=${VERSION}"></script>
 <script src="/recursos.js?v=${VERSION}"></script>`;
 
 // Bottom call to action: the articles speak to founders, so it leads to the diagnosis
@@ -180,7 +181,7 @@ function ctaBlock(slug, cta = {}) {
       <div>
         <p class="rc-kicker">Ozmetra</p>
         <h2 id="cta-h">${esc(cta.titulo || "¿Quieres ver los procesos de tu startup con este nivel de detalle?")}</h2>
-        <p>${esc(cta.texto || "En dos semanas analizamos cómo trabaja vuestro equipo por dentro y os entregamos un plan priorizado para ordenar lo que se ha descontrolado al crecer.")} ¿Diriges una aceleradora o un vivero? <a href="/?${utm}#programa">Mira el piloto gratuito para programas</a>.</p>
+        <p>${esc(cta.texto || "En dos semanas analizamos cómo trabaja vuestro equipo por dentro y os entregamos un plan priorizado para ordenar lo que se ha descontrolado al crecer.")} ¿Diriges una aceleradora o un vivero? <a href="/programas/?${utm}">Mira el piloto gratuito para programas</a>.</p>
       </div>
       <a class="btn btn-primary" href="/startups/?${utm}#diagnostico" data-cta="final"><span>Ver el diagnóstico</span><i class="ph-bold ph-arrow-right" aria-hidden="true"></i></a>
     </section>`;
@@ -427,11 +428,12 @@ ${items}
 function llmsTxt(all) {
   return `# Ozmetra
 
-> Ozmetra es un software con IA que analiza los procesos internos de las startups. Ayuda a aceleradoras, incubadoras y viveros de empresas a seleccionar candidatas con evidencias y a dar continuidad a la mentoría cuando termina el programa. También ofrece un diagnóstico de procesos para startups de 15 a 60 personas que han crecido rápido. Con sede en España; web en español, inglés, francés, alemán e italiano.
+> Ozmetra es un software con IA que diagnostica los procesos internos de startups y pymes de 15 a 60 personas: qué falla, por qué y qué arreglar primero. También ayuda a aceleradoras, incubadoras y viveros de empresas a seleccionar candidatas con evidencias y a dar continuidad a la mentoría cuando termina el programa. Con sede en España; web en español, inglés, francés, alemán e italiano.
 
 ## Qué hace
-- Analiza cada startup en ocho áreas: estrategia, producto, equipo, operaciones, ventas, marketing, finanzas y tecnología.
+- Analiza cada empresa en ocho áreas: estrategia, producto, equipo, operaciones, ventas, marketing, finanzas y tecnología.
 - Compara cada startup con una referencia para su fase (pre-seed, seed, Serie A) del modelo LightStartup.
+- Para startups y pymes: entrevistas al equipo por chat o voz, lectura de los documentos que compartan, puntuación de 8 áreas y plan de mejora priorizado, con la fuente de cada hallazgo. Piloto gratuito.
 - Para programas (aceleradoras, incubadoras, viveros): evaluación de candidatas, comparación de la cohorte, informe para el comité y seguimiento tras el programa. Piloto gratuito para la próxima convocatoria.
 - Para startups: diagnóstico de procesos en dos semanas, con entrevistas a 3-5 personas del equipo, puntuación de 8 áreas, plan de mejora priorizado y una sesión de 60 minutos con el equipo fundador.
 - Ayuda a preparar la documentación que piden normas como ISO 9001 e ISO/IEC 20000-1. Ozmetra no certifica: la certificación la concede una entidad acreditada.
@@ -441,7 +443,8 @@ Ozmetra aplica LightStartup y LightSME, marcos de evaluación de procesos desarr
 ${PAPERS.map((p) => `- ${p.name} (${p.isPartOf}, ${p.datePublished}): ${p.url}`).join("\n")}
 
 ## Páginas principales
-- Para programas (aceleradoras, incubadoras, viveros): ${SITE_URL}/
+- Diagnóstico de procesos para empresas: ${SITE_URL}/
+- Para programas (aceleradoras, incubadoras, viveros): ${SITE_URL}/programas/
 - Diagnóstico para startups: ${SITE_URL}/startups/
 - Blog: ${SITE_URL}/recursos/
 

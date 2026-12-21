@@ -410,3 +410,13 @@ Don't introducir una segunda familia de texto; la mono no sirve para titulares n
 
 Don't inventar clientes, logos ni métricas reales.
 
+
+## Medición (sin cookies)
+
+`diseno-landing/medir.js` registra en Supabase (tabla `web_events`) cuántas visitas llegan por canal y cuántas pulsan el botón, empiezan el formulario y lo envían. No guarda IP ni identificadores entre visitas.
+
+- **Ver el embudo** (SQL Editor de Supabase): `select * from web_funnel(now() - interval '30 days');`
+- **Excluir tus visitas:** abre `https://ozmetra.com/?interno=1` una vez en cada navegador que uses (`?interno=0` lo deshace).
+- **Enlaces de campaña:** añade siempre `?utm_source=…&utm_medium=…&utm_campaign=…`. Por ejemplo, `https://ozmetra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=diagnostico-enero`.
+
+La home (empresas) y `/programas/` (aceleradoras, incubadoras y viveros) salen de `tools/index.template.html`. Los textos de `/programas/` son las claves `pr.` de `i18n.js`.

@@ -24,19 +24,35 @@
   </div>
   <div class="mark"><img src="../diseno-landing/assets/ozmetra-simbolo-claro.svg" alt=""></div>
 <script>
-  const T = {
+  // Programmes page: ?v=programas
+  const T_PR = {
     es: ["Mira por dentro","a cada startup.","Software con IA para aceleradoras, incubadoras y viveros"],
     en: ["See inside","every startup.","AI software for accelerators, incubators and hubs"],
     fr: ["Voyez de l'intérieur","chaque startup.","Logiciel d'IA pour accélérateurs, incubateurs et pépinières"],
     de: ["Schau in","jedes Startup.","KI-Software für Accelerators, Inkubatoren und Gründerzentren"],
     it: ["Guarda dentro","ogni startup.","Software con IA per acceleratori, incubatori e poli d'impresa"],
   };
-  const C = {
+  const C_PR = {
     es: ["Selección", "Mentoría", "Continuidad"],
     en: ["Selection", "Mentoring", "Continuity"],
     fr: ["Sélection", "Mentorat", "Continuité"],
     de: ["Auswahl", "Mentoring", "Kontinuität"],
     it: ["Selezione", "Mentoring", "Continuità"],
+  };
+  // Home (companies)
+  const T = {
+    es: ["Descubre qué<br>procesos frenan","a tu empresa.","Diagnóstico con IA para startups y pymes"],
+    en: ["Find out which<br>processes","hold you back.","AI diagnosis for startups and SMEs"],
+    fr: ["Découvrez quels<br>processus","vous freinent.","Diagnostic par IA pour startups et PME"],
+    de: ["Finde heraus,<br>welche Prozesse","dich bremsen.","KI-Diagnose für Startups und KMU"],
+    it: ["Scopri quali<br>processi","ti frenano.","Diagnosi con IA per startup e PMI"],
+  };
+  const C = {
+    es: ["Qué falla","Por qué","Qué arreglar primero"],
+    en: ["What fails","Why","What to fix first"],
+    fr: ["Ce qui bloque","Pourquoi","Quoi corriger d'abord"],
+    de: ["Was hakt","Warum","Was zuerst dran ist"],
+    it: ["Cosa non va","Perché","Cosa sistemare prima"],
   };
   // /startups variant: ?v=startups
   const T_ST = {
@@ -56,6 +72,8 @@
   const q = new URLSearchParams(location.search);
   const l = q.get("lang") || "es";
   if (q.get("v") === "startups") { Object.assign(T, T_ST); Object.assign(C, C_ST); }
+  if (!q.get("v")) document.getElementById("h").style.cssText = "font-size:68px;margin-top:36px";
+  if (q.get("v") === "programas") { Object.assign(T, T_PR); Object.assign(C, C_PR); }
   document.getElementById("h").innerHTML = `${T[l][0]}<br><span>${T[l][1]}</span>`;
   document.getElementById("p").textContent = T[l][2];
   document.getElementById("c").innerHTML = C[l].map((c) => `<b>${c}</b>`).join("");
