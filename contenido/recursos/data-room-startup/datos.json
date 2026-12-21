@@ -1,0 +1,232 @@
+{
+  "slug": "data-room-startup",
+  "titulo": "Data room para startups: qué documentos meter y cómo ordenarlos",
+  "tituloSeo": "Data room para startups: qué meter y cómo ordenarlo",
+  "descripcion": "Qué meter en el data room de una startup: estructura de carpetas, documentos por área, qué compartir en cada fase y qué no subir. Índice gratis.",
+  "entradilla": "Una estructura de siete carpetas lista para copiar, los documentos de cada área, lo que casi siempre se olvida y lo que no deberías subir, con un índice descargable para marcar lo que ya tienes.",
+  "tema": "inversores",
+  "pilar": false,
+  "palabraClave": "qué meter en el data room de una startup",
+  "palabrasSecundarias": [
+    "data room startup",
+    "data room inversores",
+    "índice data room"
+  ],
+  "autor": "angel",
+  "publicado": "2026-12-21",
+  "actualizado": "2026-12-21",
+  "faq": [
+    {
+      "pregunta": "¿Qué es un data room en una ronda de inversión?",
+      "respuesta": "Es un espacio online donde la startup comparte su documentación con los inversores, con permisos por carpeta y registro de accesos. Se usa sobre todo durante la due diligence."
+    },
+    {
+      "pregunta": "¿Qué documentos debe tener el data room de una startup?",
+      "respuesta": "Como base: escrituras, cap table y pacto de socios; cuentas y modelo financiero; lista de clientes y contratos clave; arquitectura y propiedad intelectual; organigrama, plantilla anonimizada y mapa de procesos; documentación de protección de datos y seguridad; y contratos con proveedores críticos."
+    },
+    {
+      "pregunta": "¿Cuándo hay que preparar el data room?",
+      "respuesta": "Antes de abrir la ronda. Algunos documentos, como cesiones de propiedad intelectual sin firmar o un cap table que no cuadra, pueden tardar semanas en resolverse."
+    },
+    {
+      "pregunta": "¿Sirve Google Drive como data room?",
+      "respuesta": "En una ronda pequeña puede bastar, si los permisos están bien puestos y solo hay una versión de cada documento. Un servicio específico compensa cuando hay varios inversores a la vez o necesitas saber quién ha visto cada archivo."
+    },
+    {
+      "pregunta": "¿Hay que dar acceso a todo desde el principio?",
+      "respuesta": "No. Lo habitual es compartir primero la presentación y las métricas principales, ampliar cuando hay interés serio y abrir el resto tras el term sheet y con un acuerdo de confidencialidad."
+    },
+    {
+      "pregunta": "¿Puedo subir contratos con clientes o datos de empleados?",
+      "respuesta": "Con cuidado. Muchos contratos tienen cláusulas de confidencialidad, y los datos personales deben limitarse a los necesarios. Suele bastar una tabla de plantilla anonimizada. Consulta los casos dudosos con tu asesor legal."
+    }
+  ],
+  "relacionados": [
+    "checklist-due-diligence-operativa",
+    "que-revisa-un-inversor-serie-a",
+    "escalar-procesos-startup"
+  ],
+  "recurso": {
+    "tipo": "checklist",
+    "titulo": "Índice de data room para startups",
+    "descripcion": "Marca lo que ya está subido, vigente y revisado. Lo que quede sin marcar es tu lista de trabajo; los puntos críticos son los que pueden frenar una ronda.",
+    "secciones": [
+      {
+        "titulo": "1. Sociedad y gobierno",
+        "items": [
+          {
+            "texto": "Escritura de constitución, modificaciones y estatutos vigentes"
+          },
+          {
+            "texto": "Cap table actualizado que coincide con las escrituras",
+            "detalle": "Incluye opciones, notas convertibles y compromisos pendientes.",
+            "critico": true
+          },
+          {
+            "texto": "Pacto de socios en vigor, firmado por todos",
+            "critico": true
+          },
+          {
+            "texto": "Actas de juntas y del consejo, si lo hay"
+          }
+        ]
+      },
+      {
+        "titulo": "2. Finanzas",
+        "items": [
+          {
+            "texto": "Cuentas anuales de los últimos ejercicios y balance reciente",
+            "critico": true
+          },
+          {
+            "texto": "Modelo financiero con las hipótesis explicadas"
+          },
+          {
+            "texto": "Caja, gasto mensual y meses de margen a fecha de hoy"
+          },
+          {
+            "texto": "Préstamos y ayudas públicas, con sus condiciones"
+          },
+          {
+            "texto": "Certificados de estar al corriente con Hacienda y la Seguridad Social"
+          }
+        ]
+      },
+      {
+        "titulo": "3. Clientes y ventas",
+        "items": [
+          {
+            "texto": "Ingresos por cliente conciliados con la facturación",
+            "critico": true
+          },
+          {
+            "texto": "Contratos de los clientes que más pesan",
+            "detalle": "Con la confidencialidad revisada antes de compartirlos."
+          },
+          {
+            "texto": "Modelo de contrato estándar"
+          },
+          {
+            "texto": "Embudo de ventas con la definición de cada etapa"
+          },
+          {
+            "texto": "Bajas de clientes y motivos"
+          },
+          {
+            "texto": "Hoja con la definición de cada métrica",
+            "detalle": "La misma que se usa en la presentación."
+          }
+        ]
+      },
+      {
+        "titulo": "4. Producto y tecnología",
+        "items": [
+          {
+            "texto": "Cesión de propiedad intelectual de fundadores, empleados y freelances",
+            "detalle": "Incluye a quien hizo la primera versión.",
+            "critico": true
+          },
+          {
+            "texto": "Descripción de la arquitectura en una o dos páginas"
+          },
+          {
+            "texto": "Hoja de ruta del producto"
+          },
+          {
+            "texto": "Marcas y dominios a nombre de la empresa"
+          },
+          {
+            "texto": "Licencias de terceros y deuda técnica conocida"
+          }
+        ]
+      },
+      {
+        "titulo": "5. Personas y operaciones",
+        "items": [
+          {
+            "texto": "Organigrama actual y previsto tras la ronda"
+          },
+          {
+            "texto": "Tabla de plantilla anonimizada",
+            "detalle": "Puesto, tipo de contrato, antigüedad y coste."
+          },
+          {
+            "texto": "Mapa de procesos con el dueño de cada uno"
+          },
+          {
+            "texto": "Fichas de una página de los procesos críticos",
+            "detalle": "Escritas como se hacen hoy."
+          },
+          {
+            "texto": "Plan de opciones para empleados, si existe"
+          }
+        ]
+      },
+      {
+        "titulo": "6. Seguridad, cumplimiento y terceros",
+        "items": [
+          {
+            "texto": "Registro de actividades de tratamiento y política de privacidad"
+          },
+          {
+            "texto": "Contratos con los proveedores que tratan datos personales por ti",
+            "critico": true
+          },
+          {
+            "texto": "Política de accesos y de copias de seguridad"
+          },
+          {
+            "texto": "Contratos con los proveedores críticos"
+          },
+          {
+            "texto": "Seguros, alquileres y litigios o reclamaciones abiertas"
+          }
+        ]
+      },
+      {
+        "titulo": "7. Orden y control",
+        "items": [
+          {
+            "texto": "Índice en la raíz con fecha, versión y responsable de cada documento"
+          },
+          {
+            "texto": "Una sola versión de cada documento"
+          },
+          {
+            "texto": "Permisos por carpeta comprobados con una cuenta de prueba",
+            "critico": true
+          },
+          {
+            "texto": "Ingresos, clientes y plantilla coinciden en todos los documentos",
+            "critico": true
+          },
+          {
+            "texto": "No hay contraseñas ni datos personales innecesarios"
+          }
+        ]
+      }
+    ],
+    "niveles": [
+      {
+        "desde": 0,
+        "titulo": "Por construir",
+        "texto": "Empieza por lo que depende de otras personas: firmas, cesiones y certificados. Crea las carpetas y el índice mientras llegan."
+      },
+      {
+        "desde": 40,
+        "titulo": "Base puesta",
+        "texto": "Tienes lo principal. Cierra los puntos críticos y completa personas y operaciones, que es donde más suele faltar."
+      },
+      {
+        "desde": 70,
+        "titulo": "Casi listo",
+        "texto": "Quedan huecos concretos. Apúntalos en el índice con fecha prevista y pide a alguien de fuera que lo pruebe."
+      },
+      {
+        "desde": 90,
+        "titulo": "Listo para abrir",
+        "texto": "Puedes empezar la ronda. Pon un responsable y revísalo cada mes mientras dure."
+      }
+    ]
+  }
+}

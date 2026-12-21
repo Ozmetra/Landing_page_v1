@@ -20,6 +20,9 @@ Ozmetra aplica LightStartup y LightSME, marcos de evaluación de procesos desarr
 - Blog: https://ozmetra.com/recursos/
 
 ## Guías
+- [Data room para startups: qué documentos meter y cómo ordenarlos](https://ozmetra.com/recursos/data-room-startup/): Qué meter en el data room de una startup: estructura de carpetas, documentos por área, qué compartir en cada fase y qué no subir. Índice gratis.
+- [Cómo documentar el alta de clientes en una startup (con plantilla)](https://ozmetra.com/recursos/documentar-alta-clientes/): Cómo documentar el alta de clientes en una página: pasos, responsables, plazos y evidencias, con un ejemplo de SaaS B2B y plantilla gratis.
+- [Niveles de madurez de procesos: qué significa estar en L0, L1, L2 o L3](https://ozmetra.com/recursos/niveles-madurez-procesos/): Niveles de madurez de procesos L0 a L3 explicados con ejemplos: qué evidencias demuestran cada uno y cómo subir al siguiente. Checklist gratis.
 - [Documentos obligatorios de la ISO 9001 para una pyme: la lista completa](https://ozmetra.com/recursos/documentos-obligatorios-iso-9001/): Documentos obligatorios de la ISO 9001: qué información hay que mantener y conservar, qué no es obligatorio y el enfoque mínimo. Checklist gratis.
 - [Ejemplos de OKR para startups según su fase: pre-seed, seed y Serie A](https://ozmetra.com/recursos/ejemplos-okr-startup/): Ejemplos de OKR para startups por área (producto, ventas, marketing, clientes, operaciones y personas) y por fase, con errores típicos y plantilla gratis.
 - [Los procesos que se rompen cuando una startup pasa de 10 a 50 personas](https://ozmetra.com/recursos/procesos-que-se-rompen-al-crecer/): Los siete procesos que se rompen al crecer una startup de 10 a 50 personas, las señales para detectarlos a tiempo y un arreglo barato para cada uno.
