@@ -1,0 +1,214 @@
+{
+  "slug": "documentar-alta-clientes",
+  "titulo": "Cómo documentar el alta de clientes en una startup (con plantilla)",
+  "tituloSeo": "Cómo documentar el alta de clientes, con plantilla",
+  "descripcion": "Cómo documentar el alta de clientes en una página: pasos, responsables, plazos y evidencias, con un ejemplo de SaaS B2B y plantilla gratis.",
+  "entradilla": "Qué debe incluir el proceso de alta de clientes, un ejemplo completo para una SaaS B2B, cómo escribirlo en una tarde y qué medir, con una plantilla de procedimiento descargable.",
+  "tema": "escalar",
+  "pilar": false,
+  "palabraClave": "documentar el alta de clientes",
+  "palabrasSecundarias": [
+    "onboarding de clientes proceso",
+    "proceso de alta de clientes",
+    "documentar procesos startup"
+  ],
+  "autor": "angel",
+  "publicado": "2026-12-21",
+  "actualizado": "2026-12-21",
+  "faq": [
+    {
+      "pregunta": "¿Qué es el proceso de alta de clientes?",
+      "respuesta": "Es lo que ocurre desde que un cliente firma hasta que obtiene su primer resultado con tu producto o servicio. También se llama onboarding de clientes e incluye el traspaso desde ventas, la configuración, la carga de datos, la formación y la comprobación del resultado."
+    },
+    {
+      "pregunta": "¿Cuándo termina el alta de un cliente?",
+      "respuesta": "Cuando el cliente ha conseguido el primer resultado que buscaba, no cuando su cuenta está creada. Conviene escribir ese final en una frase y confirmarlo con el cliente."
+    },
+    {
+      "pregunta": "¿Quién debe ser el responsable del alta de clientes?",
+      "respuesta": "Una sola persona que responda del proceso completo, aunque otros hagan parte de los pasos. Suele ser quien lleva la atención a clientes; en equipos muy pequeños, quien lleva operaciones o uno de los fundadores."
+    },
+    {
+      "pregunta": "¿Cuánto debe durar el alta de un cliente?",
+      "respuesta": "Depende del producto, de los datos que haya que cargar y del tamaño del cliente. En lugar de copiar una cifra, mide tus últimas altas, fija un plazo que puedas cumplir y mejóralo a partir de ahí."
+    },
+    {
+      "pregunta": "¿Conviene automatizar el alta de clientes?",
+      "respuesta": "Solo las partes repetitivas y estables, como avisos o creación de cuentas, y después de que el proceso funcione a mano con varios clientes."
+    }
+  ],
+  "relacionados": [
+    "escalar-procesos-startup",
+    "procesos-que-se-rompen-al-crecer",
+    "niveles-madurez-procesos"
+  ],
+  "recurso": {
+    "tipo": "plantilla",
+    "titulo": "Plantilla de procedimiento de alta de clientes",
+    "descripcion": "El procedimiento paso a paso, la ficha de traspaso de ventas y el seguimiento de las altas en marcha. Las filas son ejemplos: sustitúyelas por tu caso.",
+    "tablas": [
+      {
+        "titulo": "1. Procedimiento de alta",
+        "descripcion": "Un paso por fila. Los plazos son días desde la firma y son orientativos.",
+        "columnas": [
+          "Paso",
+          "Responsable",
+          "Herramienta",
+          "Plazo",
+          "Evidencia",
+          "Si algo falla"
+        ],
+        "filas": [
+          [
+            "Ejemplo: traspaso de ventas a clientes",
+            "Ventas",
+            "CRM",
+            "Día 1",
+            "Ficha de traspaso completa",
+            "El alta no empieza hasta completarla"
+          ],
+          [
+            "Ejemplo: bienvenida y cita",
+            "Clientes",
+            "Email y calendario",
+            "Día 1",
+            "Email enviado y cita puesta",
+            "Si no responde en 2 días, llamada"
+          ],
+          [
+            "Ejemplo: facturación y contrato de datos",
+            "Finanzas",
+            "Herramienta de facturación",
+            "Día 2",
+            "Datos validados y documentos firmados",
+            "No se cargan datos sin firma"
+          ],
+          [
+            "Ejemplo: reunión de arranque",
+            "Clientes",
+            "Videollamada",
+            "Día 4",
+            "Objetivo y responsables anotados",
+            "Nueva cita en la misma semana"
+          ],
+          [
+            "Ejemplo: cuenta y permisos",
+            "Soporte",
+            "Panel de administración",
+            "Día 5",
+            "Usuarios activos",
+            "Aviso al responsable del alta"
+          ],
+          [
+            "Ejemplo: carga de datos",
+            "Soporte",
+            "Importador",
+            "Día 8",
+            "Datos revisados por el cliente",
+            "Recordatorio a los 3 días y aviso al comercial a los 5"
+          ],
+          [
+            "Ejemplo: formación",
+            "Clientes",
+            "Videollamada",
+            "Día 10",
+            "Asistentes y dudas registradas",
+            "Grabación y segunda sesión corta"
+          ],
+          [
+            "Ejemplo: primer resultado y cierre",
+            "Clientes",
+            "CRM",
+            "Día 15",
+            "El cliente confirma el resultado",
+            "Plan con fecha y motivo del retraso"
+          ]
+        ]
+      },
+      {
+        "titulo": "2. Ficha de traspaso de ventas",
+        "descripcion": "La rellena ventas antes de que empiece el alta.",
+        "columnas": [
+          "Pregunta",
+          "Qué poner",
+          "Ejemplo"
+        ],
+        "filas": [
+          [
+            "¿Qué ha comprado?",
+            "Plan, extras y lo que queda fuera",
+            "Ejemplo: plan de equipo para 15 usuarios, sin integración con su ERP"
+          ],
+          [
+            "¿Qué quiere resolver?",
+            "El problema, con sus palabras",
+            "Ejemplo: tarda tres días en preparar el informe mensual"
+          ],
+          [
+            "¿Cómo sabrá que ha funcionado?",
+            "El primer resultado que espera",
+            "Ejemplo: sacar el informe de enero desde la herramienta"
+          ],
+          [
+            "¿Quién participa?",
+            "Quién decide, quién usa y quién paga",
+            "Ejemplo: decide la directora de operaciones, usa su equipo, paga finanzas"
+          ],
+          [
+            "¿Qué se le ha prometido?",
+            "Plazos, funciones y condiciones",
+            "Ejemplo: formación incluida y alta en 15 días"
+          ],
+          [
+            "¿Algo delicado?",
+            "Riesgos o experiencias previas",
+            "Ejemplo: tuvo una mala migración con otro proveedor"
+          ]
+        ]
+      },
+      {
+        "titulo": "3. Seguimiento de altas",
+        "descripcion": "Una fila por cliente. Revísala cada semana con ventas.",
+        "columnas": [
+          "Cliente",
+          "Responsable",
+          "Fecha de firma",
+          "Paso actual",
+          "Bloqueo",
+          "Fecha prevista de cierre",
+          "Días hasta el primer resultado"
+        ],
+        "filas": [
+          [
+            "Ejemplo: Cliente A",
+            "Nombre de la persona",
+            "12 enero",
+            "Carga de datos",
+            "Falta el archivo de clientes",
+            "27 enero",
+            ""
+          ],
+          [
+            "Ejemplo: Cliente B",
+            "Nombre de la persona",
+            "8 enero",
+            "Formación",
+            "Ninguno",
+            "23 enero",
+            ""
+          ],
+          [
+            "Ejemplo: Cliente C",
+            "Nombre de la persona",
+            "2 enero",
+            "Cerrada",
+            "Ninguno",
+            "17 enero",
+            "13"
+          ]
+        ]
+      }
+    ],
+    "nota": "Puedes editar las celdas aquí mismo o descargar la plantilla y completarla en Excel o Google Sheets. Empieza con tu última alta real y corrige la plantilla después de cada cliente nuevo."
+  }
+}

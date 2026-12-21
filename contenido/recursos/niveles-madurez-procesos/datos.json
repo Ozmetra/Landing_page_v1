@@ -1,0 +1,181 @@
+{
+  "slug": "niveles-madurez-procesos",
+  "titulo": "Niveles de madurez de procesos: qué significa estar en L0, L1, L2 o L3",
+  "tituloSeo": "Niveles de madurez de procesos: de L0 a L3",
+  "descripcion": "Niveles de madurez de procesos L0 a L3 explicados con ejemplos: qué evidencias demuestran cada uno y cómo subir al siguiente. Checklist gratis.",
+  "entradilla": "Qué significa cada nivel, con el mismo ejemplo de principio a fin, las evidencias que lo demuestran y los pasos para subir al siguiente, con una checklist descargable para evaluar un proceso.",
+  "tema": "madurez",
+  "pilar": false,
+  "palabraClave": "niveles de madurez de procesos L0 a L3",
+  "palabrasSecundarias": [
+    "niveles de capacidad de procesos",
+    "ISO/IEC 33000 niveles",
+    "capacidad de procesos"
+  ],
+  "autor": "angel",
+  "publicado": "2026-12-21",
+  "actualizado": "2026-12-21",
+  "faq": [
+    {
+      "pregunta": "¿Qué significan los niveles L0, L1, L2 y L3 de un proceso?",
+      "respuesta": "L0 es incompleto: no se hace o no consigue su resultado. L1 es realizado: el resultado sale, aunque dependa de quién lo haga. L2 es gestionado: tiene responsable, se planifica, se controla y deja registros. L3 es establecido: hay una forma común de hacerlo y toda la empresa la sigue."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre capacidad y madurez?",
+      "respuesta": "La capacidad mide un proceso concreto, como la facturación. La madurez mide la empresa en conjunto a partir de la capacidad de los procesos que le corresponden en su fase."
+    },
+    {
+      "pregunta": "¿Hay niveles por encima de L3?",
+      "respuesta": "Sí. La escala de la norma ISO/IEC 33020 llega hasta el nivel 5. Los niveles 4 y 5 son para procesos controlados con datos estadísticos y en mejora continua, y una startup o una pyme pequeña rara vez los necesita."
+    },
+    {
+      "pregunta": "¿Un proceso documentado está ya en L2?",
+      "respuesta": "No necesariamente. Para estar en L2 tiene que conseguir su resultado, tener responsable y objetivos, seguirse de verdad y dejar registros que se revisan. Un documento que nadie usa no sube el nivel."
+    },
+    {
+      "pregunta": "¿Qué nivel debería tener una startup?",
+      "respuesta": "Depende del proceso. Un objetivo razonable entre 10 y 50 personas es tener en L2 los que afectan a clientes, dinero o personas, y dejar el resto en L1 mientras cumplan su función."
+    }
+  ],
+  "relacionados": [
+    "modelo-madurez-procesos",
+    "escalar-procesos-startup",
+    "checklist-due-diligence-operativa"
+  ],
+  "recurso": {
+    "tipo": "checklist",
+    "titulo": "Checklist para estimar el nivel de un proceso",
+    "descripcion": "Elige un solo proceso y marca únicamente lo que puedas enseñar con una evidencia. La puntuación es orientativa: para decidir el nivel, mira cuál es la última sección que cumples entera.",
+    "secciones": [
+      {
+        "titulo": "Antes de empezar",
+        "items": [
+          {
+            "texto": "Has elegido un único proceso y le has puesto nombre",
+            "detalle": "Si no cabe en una frase, probablemente son dos procesos."
+          },
+          {
+            "texto": "Puedes decir en una frase qué resultado debe conseguir"
+          },
+          {
+            "texto": "Tienes a mano los tres últimos casos reales",
+            "detalle": "Los tres últimos, no los tres mejores."
+          },
+          {
+            "texto": "Responde contigo la persona que hace el proceso cada día"
+          }
+        ]
+      },
+      {
+        "titulo": "L1, realizado: consigue su resultado",
+        "items": [
+          {
+            "texto": "Los tres últimos casos consiguieron el resultado esperado",
+            "detalle": "Si alguno falló sin que nadie se diera cuenta, no lo marques.",
+            "critico": true
+          },
+          {
+            "texto": "Hay al menos una persona que se encarga de hacerlo"
+          },
+          {
+            "texto": "Se sabe por dónde empieza: hay una entrada clara",
+            "detalle": "Un canal, un formulario o un evento, como la firma de un contrato."
+          },
+          {
+            "texto": "Puedes enseñar el resultado de cada caso",
+            "detalle": "Una factura emitida, un cliente activo, una incidencia cerrada."
+          }
+        ]
+      },
+      {
+        "titulo": "L2, gestionado: se planifica y se comprueba",
+        "items": [
+          {
+            "texto": "Tiene un dueño con nombre y apellidos",
+            "critico": true
+          },
+          {
+            "texto": "Los pasos están escritos y coinciden con lo que se hace",
+            "detalle": "Basta una página. Compruébalo con un caso reciente.",
+            "critico": true
+          },
+          {
+            "texto": "Tiene un objetivo medible",
+            "detalle": "Un plazo, un número de errores o un porcentaje."
+          },
+          {
+            "texto": "Cada caso queda registrado en el mismo sitio"
+          },
+          {
+            "texto": "Se han revisado los datos en los últimos tres meses y se decidió algo",
+            "detalle": "Una nota con la fecha y la decisión es suficiente."
+          },
+          {
+            "texto": "Una segunda persona puede hacerlo sin ayuda"
+          }
+        ]
+      },
+      {
+        "titulo": "L2, gestionado: lo que produce está controlado",
+        "items": [
+          {
+            "texto": "Los documentos y registros tienen fecha y versión"
+          },
+          {
+            "texto": "Cualquiera del equipo los encuentra en menos de cinco minutos"
+          },
+          {
+            "texto": "Alguien revisa el resultado antes de darlo por bueno, cuando un error sería caro"
+          },
+          {
+            "texto": "Los errores se apuntan y se corrige la causa, no solo el caso"
+          }
+        ]
+      },
+      {
+        "titulo": "L3, establecido: toda la empresa lo hace igual",
+        "items": [
+          {
+            "texto": "Hay una versión estándar aprobada para toda la empresa",
+            "critico": true
+          },
+          {
+            "texto": "Está escrito qué puede adaptar cada equipo y qué no"
+          },
+          {
+            "texto": "Quienes lo ejecutan han recibido formación y queda constancia"
+          },
+          {
+            "texto": "Se ha comprobado con casos reales que todos los equipos lo siguen",
+            "critico": true
+          },
+          {
+            "texto": "Los datos de los distintos equipos se pueden comparar y sirven para mejorar el estándar"
+          }
+        ]
+      }
+    ],
+    "niveles": [
+      {
+        "desde": 0,
+        "titulo": "Probablemente L0",
+        "texto": "El resultado no está asegurado. Antes de escribir nada, define qué debe conseguir el proceso, pon a una persona a cargo y abre una única entrada."
+      },
+      {
+        "desde": 30,
+        "titulo": "Probablemente L1",
+        "texto": "El resultado sale, pero depende de quién lo haga. Escribe los pasos en una página, acuerda un objetivo medible y prepara a una segunda persona."
+      },
+      {
+        "desde": 60,
+        "titulo": "Cerca de L2 o en él",
+        "texto": "Hay control. Comprueba que cumples enteras las dos secciones de L2; lo que falte ahí es tu siguiente paso."
+      },
+      {
+        "desde": 88,
+        "titulo": "Cerca de L3 o en él",
+        "texto": "El proceso es común a toda la empresa. Confirma que cumples entera la última sección y revisa si el esfuerzo de mantenerlo compensa."
+      }
+    ]
+  }
+}
