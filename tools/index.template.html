@@ -81,10 +81,14 @@
             </div>
           </div>
           <div class="prompt-chips" role="group" data-i18n-aria="prompt.chips" aria-label="Ideas para empezar">
-            <button class="prompt-chip" type="button" data-fill="1"><i class="ph ph-rocket-launch" aria-hidden="true"></i><span data-i18n="prompt.chip.1">Diagnosticar procesos</span></button>
-            <button class="prompt-chip" type="button" data-fill="2"><i class="ph ph-chart-line-up" aria-hidden="true"></i><span data-i18n="prompt.chip.2">Preparar ISO 9001</span></button>
-            <button class="prompt-chip" type="button" data-fill="3"><i class="ph ph-funnel-simple" aria-hidden="true"></i><span data-i18n="prompt.chip.3">Due diligence de inversores</span></button>
-            <button class="prompt-chip" type="button" data-fill="4"><i class="ph ph-users-three" aria-hidden="true"></i><span data-i18n="prompt.chip.4">Medir madurez</span></button>
+            <!--IF:home--><button class="prompt-chip" type="button" data-fill="1" data-goal="round"><i class="ph ph-chart-line-up" aria-hidden="true"></i><span data-i18n="prompt.chip.1">Diagnosticar procesos</span></button><!--/IF-->
+            <!--IF:programas--><button class="prompt-chip" type="button" data-fill="1"><i class="ph ph-rocket-launch" aria-hidden="true"></i><span data-i18n="prompt.chip.1">Diagnosticar procesos</span></button><!--/IF-->
+            <!--IF:home--><button class="prompt-chip" type="button" data-fill="2" data-goal="iso"><i class="ph ph-seal-check" aria-hidden="true"></i><span data-i18n="prompt.chip.2">Preparar ISO 9001</span></button><!--/IF-->
+            <!--IF:programas--><button class="prompt-chip" type="button" data-fill="2"><i class="ph ph-chart-line-up" aria-hidden="true"></i><span data-i18n="prompt.chip.2">Preparar ISO 9001</span></button><!--/IF-->
+            <!--IF:home--><button class="prompt-chip" type="button" data-fill="3" data-goal="order"><i class="ph ph-magnifying-glass" aria-hidden="true"></i><span data-i18n="prompt.chip.3">Due diligence de inversores</span></button><!--/IF-->
+            <!--IF:programas--><button class="prompt-chip" type="button" data-fill="3"><i class="ph ph-funnel-simple" aria-hidden="true"></i><span data-i18n="prompt.chip.3">Due diligence de inversores</span></button><!--/IF-->
+            <!--IF:home--><button class="prompt-chip" type="button" data-fill="4" data-goal="order"><i class="ph ph-arrows-clockwise" aria-hidden="true"></i><span data-i18n="prompt.chip.4">Medir madurez</span></button><!--/IF-->
+            <!--IF:programas--><button class="prompt-chip" type="button" data-fill="4"><i class="ph ph-users-three" aria-hidden="true"></i><span data-i18n="prompt.chip.4">Medir madurez</span></button><!--/IF-->
           </div>
         </form>
 
@@ -146,6 +150,47 @@
       </div>
     </div>
   </section>
+
+  <!--IF:home-->
+  <!-- WHAT WE SOLVE: funding round, ISO, programmes (in order of results) -->
+  <section class="section solve" id="para-que" aria-labelledby="solve-h2">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="solve-h2" data-i18n="solve.h2">Para qué nos llaman</h2>
+        <p data-i18n="solve.p">El análisis de procesos es lo que hacemos. Esto es lo que consigues con él.</p>
+      </div>
+      <div class="solve-grid">
+        <article class="solve-card solve-main">
+          <div>
+            <span class="moment-k"><i class="ph ph-chart-line-up" aria-hidden="true"></i><span data-i18n="solve.1.k">Rondas de financiación</span></span>
+            <h3 data-i18n="solve.1.h">x</h3>
+            <p data-i18n="solve.1.p">x</p>
+            <a class="btn btn-primary" href="#lista" data-goal="round"><span class="btn-label"><span data-i18n="solve.1.cta">x</span> <i class="ph-bold ph-arrow-right" aria-hidden="true"></i></span></a>
+          </div>
+          <div class="solve-list">
+            <p class="solve-list-h" data-i18n="solve.1.lh">x</p>
+            <ul><li data-i18n="solve.1.pt1">x</li><li data-i18n="solve.1.pt2">x</li><li data-i18n="solve.1.pt3">x</li><li data-i18n="solve.1.pt4">x</li></ul>
+            <p class="solve-src" data-i18n="solve.1.src">x</p>
+          </div>
+        </article>
+        <article class="solve-card">
+          <span class="moment-k"><i class="ph ph-seal-check" aria-hidden="true"></i><span data-i18n="solve.2.k">Normas ISO</span></span>
+          <h3 data-i18n="solve.2.h">x</h3>
+          <p data-i18n="solve.2.p">x</p>
+          <ul><li data-i18n="solve.2.pt1">x</li><li data-i18n="solve.2.pt2">x</li><li data-i18n="solve.2.pt3">x</li></ul>
+          <a class="solve-link" href="#lista" data-goal="iso"><span data-i18n="solve.2.cta">x</span><i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="solve-card">
+          <span class="moment-k"><i class="ph ph-users-three" aria-hidden="true"></i><span data-i18n="solve.3.k">Aceleradoras y viveros</span></span>
+          <h3 data-i18n="solve.3.h">x</h3>
+          <p data-i18n="solve.3.p">x</p>
+          <ol><li data-i18n="solve.3.pt1">x</li><li data-i18n="solve.3.pt2">x</li><li data-i18n="solve.3.pt3">x</li></ol>
+          <a class="solve-link" href="{{PROGRAMAS}}"><span data-i18n="solve.3.cta">x</span><i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!--/IF-->
 
   <!-- SOURCES -->
   <section class="sources" data-i18n-aria="sources.title" aria-label="Qué analizan los agentes">
@@ -697,13 +742,24 @@
                 </div><!--/IF-->
               </div>
 
-              <!--IF:home--><div class="field">
-                <label for="wl-size" data-i18n="st.form.size">¿Cuántas personas sois?</label>
-                <select id="wl-size" name="size">
-                  <option value="s" data-i18n="st.size.s">Menos de 15</option>
-                  <option value="m" selected data-i18n="st.size.m">15 a 60</option>
-                  <option value="l" data-i18n="st.size.l">Más de 60</option>
-                </select>
+              <!--IF:home--><div class="field-row">
+                <div class="field">
+                  <label for="wl-goal" data-i18n="goal.label">¿Qué necesitas?</label>
+                  <select id="wl-goal" name="goal">
+                    <option value="" selected data-i18n="goal.none">Elige una opción</option>
+                    <option value="round" data-i18n="goal.round">Preparar una ronda</option>
+                    <option value="iso" data-i18n="goal.iso">Preparar una ISO</option>
+                    <option value="order" data-i18n="goal.order">Ordenar procesos</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="wl-size" data-i18n="st.form.size">¿Cuántas personas sois?</label>
+                  <select id="wl-size" name="size">
+                    <option value="s" data-i18n="st.size.s">Menos de 15</option>
+                    <option value="m" selected data-i18n="st.size.m">15 a 60</option>
+                    <option value="l" data-i18n="st.size.l">Más de 60</option>
+                  </select>
+                </div>
               </div><!--/IF-->
               <!--IF:programas--><div class="field-row">
                 <div class="field">

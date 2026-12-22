@@ -504,6 +504,9 @@
     play();
   }));
 
+  /* ---------- Goal (funding round, ISO, order): picked in the page, already chosen in the form ---------- */
+  $$("[data-goal]").forEach((el) => el.addEventListener("click", () => { $("#wl-goal").value = el.dataset.goal; }));
+
   /* ---------- Sign-up form ---------- */
   const wl = $("[data-waitlist]");
   const wlForm = $("[data-waitlist-form]");
@@ -524,7 +527,7 @@
         // Programme type goes in quiz_phase, which the CRM turns into the lead segment.
         // Companies send their team size: 15 to 60 people ("m") is who the diagnosis is for
         p_quiz_phase: isProgram ? $("#wl-program").value : null,
-        p_quiz_size: isProgram ? null : $("#wl-size").value, p_quiz_pain: null,
+        p_quiz_size: isProgram ? null : $("#wl-size").value, p_quiz_pain: isProgram ? null : $("#wl-goal").value || null,
         p_source: "waitlist", p_consent: true,
         p_plan: isProgram ? "programs" : "custom",
         ...(wlPrompt.value.trim() && { p_prompt: wlPrompt.value.trim() }),

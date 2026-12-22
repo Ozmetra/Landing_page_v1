@@ -1749,3 +1749,28 @@ html:is([lang="fr"], [lang="de"], [lang="it"]) .st-hero h1 { font-size: clamp(2.
 .prompt-hint { flex: 1 1 190px; }
 .prompt-send { margin-left: auto; }
 @media (max-width: 520px) { .prompt-hint { flex: none; } .prompt-send { margin-left: 0; } }
+
+/* What we solve (2026-12-22): funding round first and biggest, then ISO and programmes */
+.solve-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.solve-card { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: clamp(22px, 3vw, 34px); border-radius: 24px; background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
+.solve-card h3 { font-size: clamp(22px, 2.2vw, 27px); line-height: 1.18; }
+.solve-card p { margin: 0; color: var(--ink-soft); font-size: 16px; line-height: 1.55; max-width: 56ch; }
+.solve-card ul, .solve-card ol { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 10px; counter-reset: s; }
+.solve-card li { position: relative; padding-left: 30px; font-size: 15.5px; line-height: 1.4; }
+.solve-card ul li::before { content: ""; position: absolute; left: 4px; top: 0.35em; width: 12px; height: 7px; border: 2px solid var(--tinta-3); border-top: 0; border-right: 0; transform: rotate(-45deg); }
+.solve-card ol li { counter-increment: s; }
+.solve-card ol li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; background: var(--lima); color: var(--tinta); font-size: 12px; font-weight: 600; }
+.solve-main { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); align-items: center; gap: clamp(28px, 5vw, 72px); background: var(--tinta); color: var(--on-tinta); border-color: transparent; }
+.solve-main > div { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.solve-main h3 { font-size: clamp(27px, 3.2vw, 40px); line-height: 1.1; color: var(--on-tinta); }
+.solve-main p, .solve-main .moment-k { color: var(--on-tinta-soft); }
+.solve-main ul li::before { border-color: var(--lima); }
+.solve-main .solve-list-h { color: var(--on-tinta); font-weight: 600; }
+.solve-main .solve-src { font-size: 13.5px; padding-top: 14px; border-top: 1px solid var(--tinta-3); }
+.solve-main .btn { margin-top: 6px; }
+.solve-link { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 10px; min-height: 44px; font-weight: 600; font-size: 15.5px; color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 5px; }
+.solve-link .ph { transition: transform 200ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) { .solve-link:hover { text-decoration-color: currentColor; } .solve-link:hover .ph { transform: translateX(3px); } }
+@media (max-width: 860px) { .solve-grid, .solve-main { grid-template-columns: minmax(0, 1fr); } }
+:root:not([data-theme="light"]) .solve-card ul li::before { border-color: var(--lima); }
+html[data-page="home"] .hero h1 .mark { display: block; width: fit-content; }
