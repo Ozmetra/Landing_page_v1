@@ -55,7 +55,7 @@ const pageUrl = (l) => (l === DEFAULT ? `${SITE_URL}/` : `${SITE_URL}/${l}/`);
 
 let variant = ""; // "pr." while the programmes page is being built
 // Questions of each page, in order (faq.qN / faq.aN)
-const FAQ = { home: [1, 13, 14, 4, 6, 10, 11, 8, 7], programas: [1, 2, 3, 9, 4, 5, 6, 10, 11, 8, 7] };
+const FAQ = { home: [1, 15, 13, 14, 4, 6, 10, 11, 8, 7], programas: [1, 2, 3, 9, 4, 5, 6, 10, 11, 8, 7] };
 function t(lang, key) {
   const v = (variant && I18N[lang][variant + key]) || (I18N[lang][key] ?? I18N[DEFAULT][key]);
   if (v === undefined) throw new Error(`Missing translation ${lang}:${key}`);

@@ -428,7 +428,7 @@ ${items}
 function llmsTxt(all) {
   return `# Ozmetra
 
-> Ozmetra es un software con IA que diagnostica los procesos internos de startups y pymes de 15 a 60 personas: qué falla, por qué y qué arreglar primero. También ayuda a aceleradoras, incubadoras y viveros de empresas a seleccionar candidatas con evidencias y a dar continuidad a la mentoría cuando termina el programa. Con sede en España; web en español, inglés, francés, alemán e italiano.
+> Ozmetra es un software con IA que diagnostica los procesos internos de startups y pymes de 15 a 60 personas para que lleguen mejor preparadas a una ronda de inversión o a una auditoría ISO (9001, 20000-1). También ofrece un paquete para aceleradoras, incubadoras y viveros: filtrado de candidatas, análisis de cada startup y panel de seguimiento de procesos. No intermedia con inversores ni certifica. Con sede en España; web en español, inglés, francés, alemán e italiano.
 
 ## Qué hace
 - Analiza cada empresa en ocho áreas: estrategia, producto, equipo, operaciones, ventas, marketing, finanzas y tecnología.
