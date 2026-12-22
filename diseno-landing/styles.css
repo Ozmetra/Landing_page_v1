@@ -1744,3 +1744,8 @@ html:is([lang="fr"], [lang="de"], [lang="it"]) .st-hero h1 { font-size: clamp(2.
   .nav .nav-cta { font-size: 13px; padding-inline: 12px; }
   .prompt-send, .signup-card .btn { white-space: normal; }
 }
+/* Small laptops and tablets: the note goes above the button instead of being squeezed beside it */
+.prompt-foot { flex-wrap: wrap; }
+.prompt-hint { flex: 1 1 190px; }
+.prompt-send { margin-left: auto; }
+@media (max-width: 520px) { .prompt-hint { flex: none; } .prompt-send { margin-left: 0; } }
