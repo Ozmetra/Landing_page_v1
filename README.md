@@ -1,3 +1,5 @@
+> **Actualización 21 dic 2026 · La home pasa a empresas:** `ozmetra.com` se dirige a startups y pymes de 15 a 60 personas y la página de aceleradoras, incubadoras y viveros pasa a `ozmetra.com/programas/`. Lo que sigue describe el estado anterior.
+
 > **Actualización 26 oct 2026 · Dos puertas de entrada:** la home (`tools/index.template.html`) se dirige a aceleradoras, incubadoras y viveros (piloto gratuito) y `ozmetra.com/startups/` (`tools/startups.template.html`, lógica en `diseno-landing/startups.js`) ofrece el diagnóstico de procesos a startups, sin precio publicado. `node tools/build-pages.mjs` genera ambas en los 5 idiomas y escribe en `terminos.html` y `privacidad.html` el texto en español para que se lean sin JavaScript. Los formularios comparten `diseno-landing/forms.js` y guardan la página de origen y los parámetros `utm_*` (migración `20261026111730_requests_page_and_utm.sql`). Las imágenes para redes salen de `tools/og-card.html` (`?lang=xx`, y `&v=startups` para la página de startups).
 
 > **Actualización 2 oct 2026 · Ozmetra:** la marca pasa de Evalyza a **Ozmetra** (logos en `diseno-landing/assets/ozmetra-*`, Bricolage Grotesque + Instrument Sans). Modo claro por defecto (Papel con paneles Bosque) y modo oscuro "Grafito". Nuevas secciones: normas ISO, modelo de madurez (LightStartup / LightSME) y base científica. Los formularios (lista de espera y petición de llamada) guardan en Supabase, proyecto `Landing_page_v1`; el esquema está en `supabase/migrations/`.
@@ -410,3 +412,13 @@ Don't introducir una segunda familia de texto; la mono no sirve para titulares n
 
 Don't inventar clientes, logos ni métricas reales.
 
+
+## Medición (sin cookies)
+
+`diseno-landing/medir.js` registra en Supabase (tabla `web_events`) cuántas visitas llegan por canal y cuántas pulsan el botón, empiezan el formulario y lo envían. No guarda IP ni identificadores entre visitas.
+
+- **Ver el embudo** (SQL Editor de Supabase): `select * from web_funnel(now() - interval '30 days');`
+- **Excluir tus visitas:** abre `https://ozmetra.com/?interno=1` una vez en cada navegador que uses (`?interno=0` lo deshace).
+- **Enlaces de campaña:** añade siempre `?utm_source=…&utm_medium=…&utm_campaign=…`. Por ejemplo, `https://ozmetra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=diagnostico-enero`.
+
+La home (empresas) y `/programas/` (aceleradoras, incubadoras y viveros) salen de `tools/index.template.html`. Los textos de `/programas/` son las claves `pr.` de `i18n.js`.

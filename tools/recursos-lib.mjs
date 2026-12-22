@@ -32,7 +32,7 @@ export const TEMAS = {
 
 // Cache-busting for styles.css / theme.js. build-pages.mjs and build-recursos.mjs both use it,
 // so the landing and the articles always ask for the same version.
-export const ASSET_VERSION = "26";
+export const ASSET_VERSION = "27";
 
 // Spanish-only link from a landing template to an article:
 //   <!--RECURSO:slug:Texto del enlace-->
@@ -48,6 +48,9 @@ export function recursoLinks(html, lang, articles) {
 export const pageUrl = (lang) => (lang === DEFAULT_LANG ? `${SITE_URL}/` : `${SITE_URL}/${lang}/`);
 export const articleUrl = (slug) => `${SITE_URL}/recursos/${slug}/`;
 export const startupsUrl = (lang) => `${pageUrl(lang)}startups/`;
+// Programmes page (accelerators, incubators, viveros): the address is translated
+export const PROGRAMAS_SLUG = { es: "programas", en: "programmes", fr: "programmes", de: "programme", it: "programmi" };
+export const programasUrl = (lang) => `${pageUrl(lang)}${PROGRAMAS_SLUG[lang]}/`;
 
 export function readAuthors() {
   const file = join(CONTENT, "autores.json");
@@ -90,16 +93,20 @@ export function writeSitemap(articles = readArticles()) {
 ${alts}
     <xhtml:link rel="alternate" hreflang="x-default" href="${pageUrl(DEFAULT_LANG)}"/>
   </url>`);
-  const startupsDate = lastChange("tools/startups.template.html", "diseno-landing/i18n.js");
-  const stAlts = LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${startupsUrl(l)}"/>`).join("\n");
-  const startups = LANGS.map((l) => `  <url>
-    <loc>${startupsUrl(l)}</loc>
-    <lastmod>${startupsDate}</lastmod>
+  // Pages that exist in every language, each with its alternates
+  const multi = (urlFor, date) => {
+    const alternates = LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${urlFor(l)}"/>`).join("\n");
+    return LANGS.map((l) => `  <url>
+    <loc>${urlFor(l)}</loc>
+    <lastmod>${date}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>${l === DEFAULT_LANG ? "0.9" : "0.8"}</priority>
-${stAlts}
-    <xhtml:link rel="alternate" hreflang="x-default" href="${startupsUrl(DEFAULT_LANG)}"/>
+${alternates}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${urlFor(DEFAULT_LANG)}"/>
   </url>`);
+  };
+  const startups = multi(startupsUrl, lastChange("tools/startups.template.html", "diseno-landing/i18n.js"));
+  const programas = multi(programasUrl, homeDate);
   const recursos = articles.length
     ? [`  <url>
     <loc>${SITE_URL}/recursos/</loc>
@@ -115,7 +122,7 @@ ${stAlts}
     : [];
   writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[...home, ...startups, ...recursos].join("\n")}
+${[...home, ...startups, ...programas, ...recursos].join("\n")}
 </urlset>
 `);
 }

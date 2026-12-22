@@ -14,7 +14,17 @@
   // Each language has its own static page (/, /en/, /fr/…) built by tools/build-pages.mjs
   const PAGE_LANG = document.documentElement.dataset.pageLang;
   const BASE = document.documentElement.dataset.base || "";
-  const langUrl = (l) => `${BASE}${l === "es" ? "" : `${l}/`}` || "./";
+  // Two pages share this script and template: the home (companies) and /programas/ (accelerators,
+  // incubators, viveros). A text with a "pr." version uses it on the programmes page
+  const PAGE = document.documentElement.dataset.page || "home";
+  const VARIANT = PAGE === "programas" ? "pr." : "";
+  // The programmes page has a translated address per language: take it from the hreflang links
+  const langUrl = (l) => {
+    if (VARIANT) return new URL($(`link[hreflang="${l}"]`).href).pathname;
+    return `${BASE}${l === "es" ? "" : `${l}/`}` || "./";
+  };
+  // Old links to the programmes section of the home
+  if (PAGE === "home" && location.hash === "#programa") location.replace($("[data-i18n='nav.programs']").href + location.search);
   const fromUrl = new URLSearchParams(location.search).get("lang");
   const fromBrowser = (navigator.language || "es").slice(0, 2);
   let lang = PAGE_LANG
@@ -29,7 +39,11 @@
     (_, page) => `href="${BASE}${page}.html${lang === "es" ? "" : `?lang=${lang}`}"`);
 
   const t = (key, vars = {}) => {
-    const v = window.I18N[lang][key] ?? window.I18N.es[key] ?? key;
+    const L = window.I18N[lang];
+    const v = (VARIANT && L[VARIANT + key]) ?? "";
+    return fill(v || (L[key] ?? window.I18N.es[key] ?? key), vars);
+  };
+  const fill = (v, vars) => {
     return typeof v === "string" ? v.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "") : v;
   };
   const langListeners = [];
@@ -345,7 +359,7 @@
 
   /* ---------- Forms: saved in Supabase through forms.js ---------- */
   const { send } = window.OzForms;
-  const attribution = () => window.OzForms.attribution("home");
+  const attribution = () => window.OzForms.attribution(PAGE);
   function setLoading(btn, on) {
     btn.disabled = on;
     const label = $(".btn-label", btn);
@@ -490,28 +504,7 @@
     play();
   }));
 
-  /* ---------- Plans: the cards preselect a plan in the sign-up form ---------- */
-  const wlRole = $("#wl-role");
-  const programField = $("[data-program-field]");
-  const planRadios = $$("input[name=plan]");
-  const planValue = () => (planRadios.find((r) => r.checked) || planRadios[0]).value;
-  const submitLabel = $("[data-waitlist-form] button[type=submit] [data-i18n]");
-  // Programme plans ask for the type of programme and are usually requested by the programme
-  // team. Every plan starts with a free pilot, so the button always asks for one
-  function applyPlan(plan) {
-    const isProgram = plan === "programs";
-    programField.hidden = !isProgram;
-    if (isProgram && wlRole.value === "founder") wlRole.value = "director";
-    if (!isProgram && wlRole.value === "director") wlRole.value = "founder";
-  }
-  function setPlan(plan) {
-    planRadios.forEach((r) => (r.checked = r.value === plan));
-    applyPlan(plan);
-  }
-  planRadios.forEach((r) => r.addEventListener("change", () => applyPlan(planValue())));
-  $$("[data-plan]").forEach((link) => link.addEventListener("click", () => setPlan(link.dataset.plan)));
-  applyPlan(planValue());
-
+  /* ---------- Sign-up form ---------- */
   const wl = $("[data-waitlist]");
   const wlForm = $("[data-waitlist-form]");
   wlForm.addEventListener("submit", async (e) => {
@@ -525,15 +518,15 @@
     if (!consent.checked) return fieldError(consent, consentErr, "err.consent");
     setLoading(btn, true);
     try {
-      // Programme type goes in quiz_phase, which the CRM turns into the lead segment
-      const plan = planValue();
+      const isProgram = PAGE === "programas";
       await send("join_waitlist", {
-        p_email: v, p_company: $("#wl-company").value, p_role: wlRole.value, p_lang: lang,
-        p_quiz_phase: plan === "programs" ? $("#wl-program").value : null,
-        p_quiz_size: null, p_quiz_pain: null,
+        p_email: v, p_company: $("#wl-company").value, p_role: isProgram ? $("#wl-role").value : "founder", p_lang: lang,
+        // Programme type goes in quiz_phase, which the CRM turns into the lead segment.
+        // Companies send their team size: 15 to 60 people ("m") is who the diagnosis is for
+        p_quiz_phase: isProgram ? $("#wl-program").value : null,
+        p_quiz_size: isProgram ? null : $("#wl-size").value, p_quiz_pain: null,
         p_source: "waitlist", p_consent: true,
-        // Plan chosen in the form (waitlist.plan): custom (companies), crm or programs
-        p_plan: plan,
+        p_plan: isProgram ? "programs" : "custom",
         ...(wlPrompt.value.trim() && { p_prompt: wlPrompt.value.trim() }),
       }, attribution());
     } catch {
@@ -541,10 +534,7 @@
       consentErr.textContent = t("err.send");
       return;
     }
-    // Companies (custom plan) get their access reply; programmes get the demo reply
-    const isStartup = planValue() !== "programs";
-    $("[data-success-program]", wl).hidden = isStartup;
-    $("[data-success-startup]", wl).hidden = !isStartup;
+    window.OzMedir?.track("form_ok");
     wl.classList.add("is-done");
   });
 
@@ -568,12 +558,13 @@
       await send("request_call", {
         p_name: name.value.trim(), p_phone_prefix: $("[name=prefix]", callForm).value, p_phone: digits,
         p_slot: $("#call-slot").value, p_lang: lang, p_consent: true,
-      }, window.OzForms.callAttribution("home"));
+      }, window.OzForms.callAttribution(PAGE));
     } catch {
       setLoading(btn, false);
       consentErr.textContent = t("err.send");
       return;
     }
+    window.OzMedir?.track("call_ok");
     call.classList.add("is-done");
   });
 

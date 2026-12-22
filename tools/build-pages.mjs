@@ -2,9 +2,13 @@
 //
 //   node tools/build-pages.mjs
 //
-// Sources: tools/index.template.html (home for programmes) and tools/startups.template.html
+// Sources: tools/index.template.html (home for companies AND the programmes page, /programas/) and tools/startups.template.html
 //          (process diagnosis for startups). Edit THESE files, not the generated HTML.
+// In index.template.html, <!--IF:home-->…<!--/IF--> and <!--IF:programas-->…<!--/IF--> mark what
+// only one of the two pages shows, and a text with a "pr." key in i18n.js replaces the
+// plain one on the programmes page.
 // Output: diseno-landing/index.html (es), diseno-landing/{en,fr,de,it}/index.html,
+//         diseno-landing/programas/ (es) and its translated address in each language folder,
 //         diseno-landing/startups/index.html (es), diseno-landing/{en,fr,de,it}/startups/index.html,
 //         the legal pages filled in Spanish (terminos.html, privacidad.html: readable without JS),
 //         diseno-landing/sitemap.xml, diseno-landing/robots.txt, diseno-landing/site.webmanifest
@@ -18,7 +22,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
-import { readArticles, writeSitemap, startupsUrl, recursoLinks, ASSET_VERSION } from "./recursos-lib.mjs";
+import { readArticles, writeSitemap, startupsUrl, programasUrl, PROGRAMAS_SLUG, recursoLinks, ASSET_VERSION } from "./recursos-lib.mjs";
 
 // ---- Change this when the final domain is known (no trailing slash) ----
 const SITE_URL = process.env.SITE_URL || "https://ozmetra.com";
@@ -49,8 +53,11 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const escAttr = (s) => esc(s).replace(/"/g, "&quot;");
 const pageUrl = (l) => (l === DEFAULT ? `${SITE_URL}/` : `${SITE_URL}/${l}/`);
 
+let variant = ""; // "pr." while the programmes page is being built
+// Questions of each page, in order (faq.qN / faq.aN)
+const FAQ = { home: [1, 13, 14, 4, 6, 10, 11, 8, 7], programas: [1, 2, 3, 9, 4, 5, 6, 10, 11, 8, 7] };
 function t(lang, key) {
-  const v = I18N[lang][key] ?? I18N[DEFAULT][key];
+  const v = (variant && I18N[lang][variant + key]) || (I18N[lang][key] ?? I18N[DEFAULT][key]);
   if (v === undefined) throw new Error(`Missing translation ${lang}:${key}`);
   return v;
 }
@@ -105,14 +112,15 @@ function headTags({ lang, base, title, desc, keywords, ogAlt, url, urlFor, ogIma
 const ORG = { "@type": "Organization", "@id": `${SITE_URL}/#org`, name: "Ozmetra", url: `${SITE_URL}/`, logo: `${SITE_URL}/assets/ozmetra-icono-app-512.png`, sameAs: ["https://www.linkedin.com/company/ozmetra/"] };
 const WEBSITE = { "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: `${SITE_URL}/`, name: "Ozmetra", inLanguage: LANGS, publisher: { "@id": `${SITE_URL}/#org` } };
 
-// Home (programmes): software + FAQ. Every faq.qN in the translations becomes a question.
-function seoHead(lang, base) {
+// Home and programmes page: software + FAQ, with the same questions the page shows
+function seoHead(lang, base, page) {
+  const urlFor = page === "programas" ? programasUrl : pageUrl;
   const title = t(lang, "meta.title");
   const desc = t(lang, "meta.desc");
-  const url = pageUrl(lang);
-  const ogImage = `${SITE_URL}/og/og-${lang}.png`;
+  const url = urlFor(lang);
+  const ogImage = `${SITE_URL}/og/og-${page === "programas" ? "programas-" : ""}${lang}.png`;
   const faq = [];
-  for (let n = 1; I18N[lang][`faq.q${n}`]; n++) {
+  for (const n of FAQ[page]) {
     faq.push({ "@type": "Question", name: t(lang, `faq.q${n}`), acceptedAnswer: { "@type": "Answer", text: t(lang, `faq.a${n}`) } });
   }
   const ld = {
@@ -124,14 +132,14 @@ function seoHead(lang, base) {
         "@type": "SoftwareApplication", "@id": `${SITE_URL}/#software`, name: "Ozmetra",
         applicationCategory: "BusinessApplication", operatingSystem: "Web",
         description: desc, inLanguage: lang, url, image: ogImage, publisher: { "@id": `${SITE_URL}/#org` },
-        audience: { "@type": "BusinessAudience", audienceType: "Companies, startups, business incubators and startup accelerators" },
+        audience: { "@type": "BusinessAudience", audienceType: page === "programas" ? "Startup accelerators, business incubators and universities" : "Startups and small and medium-sized companies of 15 to 60 people" },
         keywords: t(lang, "seo.keywords"),
       },
       { "@type": "FAQPage", "@id": `${url}#faq`, inLanguage: lang, mainEntity: faq },
     ],
   };
   return headTags({
-    lang, base, url, urlFor: pageUrl, ogImage, ld,
+    lang, base, url, urlFor, ogImage, ld,
     title: { key: "meta.title", text: title }, desc: { key: "meta.desc", text: desc },
     keywords: t(lang, "seo.keywords"), ogAlt: t(lang, "seo.ogAlt"),
   });
@@ -174,9 +182,28 @@ function translate(html, lang) {
   return html;
 }
 
-function buildPage(lang) {
-  const base = lang === DEFAULT ? "" : "../";
-  let html = template;
+function faqHtml(page) {
+  return FAQ[page].map((n) => {
+    const answer = n === 6
+      ? `<p><span data-i18n="faq.a6"></span> <a href="#lista" data-open-tab="call" data-i18n="cta.call"></a></p>`
+      : `<p data-i18n="faq.a${n}"></p>`;
+    return `<details>
+          <summary><span data-i18n="faq.q${n}"></span><i class="ph ph-plus"></i></summary>
+          ${answer}
+        </details>`;
+  }).join("\n        ");
+}
+
+// page: "home" (companies) or "programas"
+function buildPage(lang, page) {
+  const isHome = page === "home";
+  const depth = (lang === DEFAULT ? 0 : 1) + (isHome ? 0 : 1);
+  const base = "../".repeat(depth);
+  const home = isHome ? "" : "../"; // home of this language
+  variant = isHome ? "" : "pr.";
+  let html = template.replace(/<!--IF:(\w+)-->([\s\S]*?)<!--\/IF-->/g, (_, p, inner) => (p === page ? inner : ""))
+    .replace(/\n[ \t]*(?=\n)/g, "\n").replace(/\n{3,}/g, "\n\n");
+  html = html.replace("<!--FAQ-->", faqHtml(page));
 
   html = translate(html, lang);
 
@@ -188,17 +215,19 @@ function buildPage(lang) {
 
   html = relink(html, base, lang);
   html = legalLinks(html, base, lang);
-  html = html.replaceAll("{{STARTUPS}}", "startups/");
-  html = html.replaceAll("{{CUENTA}}", "cuenta/");
-  html = html.replace("<!--SEO-->", seoHead(lang, base).trimStart());
-  html = html.replace(/<html lang="es"><!--HTMLATTRS-->/, `<html lang="${lang}" data-page-lang="${lang}"${base ? ` data-base="${base}"` : ""}>`);
+  html = html.replaceAll("{{STARTUPS}}", `${home}startups/`);
+  html = html.replaceAll("{{CUENTA}}", `${home}cuenta/`);
+  html = html.replaceAll("{{PROGRAMAS}}", `${home}${PROGRAMAS_SLUG[lang]}/`);
+  html = html.replaceAll("{{HOME}}", home || "./");
+  html = html.replace("<!--SEO-->", seoHead(lang, base, page).trimStart());
+  html = html.replace(/<html lang="es"><!--HTMLATTRS-->/, `<html lang="${lang}" data-page="${page}" data-page-lang="${lang}"${base ? ` data-base="${base}"` : ""}>`);
   html = html.replaceAll("__V__", VERSION);
 
-  const dir = lang === DEFAULT ? OUT : join(OUT, lang);
+  const dir = join(OUT, ...(lang === DEFAULT ? [] : [lang]), ...(isHome ? [] : [PROGRAMAS_SLUG[lang]]));
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), html);
-  const left = (html.match(/data-i18n="/g) || []).length;
-  return `${lang}: ${pageUrl(lang)} (${left} textos traducidos en el HTML)`;
+  variant = "";
+  return `${lang}: ${isHome ? pageUrl(lang) : programasUrl(lang)} (${(html.match(/data-i18n="/g) || []).length} textos traducidos en el HTML)`;
 }
 
 function buildStartups(lang) {
@@ -211,8 +240,9 @@ function buildStartups(lang) {
   html = relink(html, base, lang);
   html = legalLinks(html, base, lang);
   html = html.replaceAll("{{HOME}}", "../");
+  html = html.replaceAll("{{PROGRAMAS}}", `../${PROGRAMAS_SLUG[lang]}/`);
   html = html.replace("<!--SEO-->", startupsHead(lang, base).trimStart());
-  html = html.replace(/<html lang="es"><!--HTMLATTRS-->/, `<html lang="${lang}" data-page-lang="${lang}" data-base="${base}">`);
+  html = html.replace(/<html lang="es"><!--HTMLATTRS-->/, `<html lang="${lang}" data-page="startups" data-page-lang="${lang}" data-base="${base}">`);
   html = html.replaceAll("__V__", VERSION);
   const dir = join(OUT, ...(lang === DEFAULT ? [] : [lang]), "startups");
   mkdirSync(dir, { recursive: true });
@@ -238,6 +268,7 @@ function buildCuenta(lang) {
   html = relink(html, base, lang);
   html = legalLinks(html, base, lang);
   html = html.replaceAll("{{HOME}}", "../");
+  html = html.replaceAll("{{PROGRAMAS}}", `../${PROGRAMAS_SLUG[lang]}/`);
   html = html.replace("<!--SEO-->", cuentaHead(lang, base).trimStart());
   html = html.replace(/<html lang="es"><!--HTMLATTRS-->/, `<html lang="${lang}" data-page-lang="${lang}" data-base="${base}">`);
   html = html.replaceAll("__V__", VERSION);
@@ -299,7 +330,8 @@ Sitemap: ${SITE_URL}/sitemap.xml
 }
 
 console.log(`SITE_URL = ${SITE_URL}`);
-for (const l of LANGS) console.log(buildPage(l));
+for (const l of LANGS) console.log(buildPage(l, "home"));
+for (const l of LANGS) console.log(buildPage(l, "programas"));
 for (const l of LANGS) console.log(buildStartups(l));
 for (const l of LANGS) console.log(buildCuenta(l));
 console.log(buildLegal("terminos.html", "terms"), "·", buildLegal("privacidad.html", "privacy"));

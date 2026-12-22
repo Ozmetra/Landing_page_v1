@@ -124,6 +124,7 @@
       consentErr.textContent = t("err.send");
       return;
     }
+    window.OzMedir?.track("form_ok");
     diag.classList.add("is-done");
   });
 
@@ -153,6 +154,7 @@
       consentErr.textContent = t("err.send");
       return;
     }
+    window.OzMedir?.track("call_ok");
     call.classList.add("is-done");
   });
 

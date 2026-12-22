@@ -32,7 +32,7 @@ window.LEGAL = {
           "Los resultados generados por IA pueden ser inexactos, incompletos, estar desactualizados o interpretarse de forma incorrecta. Eres responsable de revisarlos antes de actuar.",
         ]},
         { h: "Solicitudes de piloto, de diagnóstico y de llamada", b: [
-          "Mientras el Servicio está en fase MVP, ofrecemos pilotos a programas de aceleración e incubación y diagnósticos a startups. Cuando nos los solicitas, recogemos tu email de trabajo y, de forma opcional, tu organización, tu rol, la petición que escribas y tus respuestas al cuestionario, con la finalidad de:",
+          "Mientras el Servicio está en fase MVP, ofrecemos pilotos a programas de aceleración e incubación y diagnósticos a startups. Cuando nos los solicitas, recogemos tu email de trabajo y, de forma opcional, tu organización, el tamaño de tu equipo, tu rol, la petición que escribas y tus respuestas al cuestionario, con la finalidad de:",
           ["ponernos en contacto contigo para organizar la demo, el piloto o el diagnóstico;", "preparar la demo según lo que nos cuentas;", "informarte sobre el acceso al Servicio."],
           "Si solicitas una llamada, recogemos tu nombre, tu número de teléfono y la franja horaria que prefieras, con el único fin de llamarte.",
           "Enviar una solicitud no garantiza el acceso al Servicio ni una fecha, un precio, unas funciones o una disponibilidad determinados. Las condiciones de cada piloto o diagnóstico se acuerdan por separado antes de empezar.",
@@ -138,7 +138,7 @@ window.LEGAL = {
           "AI-generated results may be inaccurate, incomplete, outdated, or incorrectly interpreted. You are responsible for reviewing results before taking action.",
         ]},
         { h: "Pilot, diagnosis and call requests", b: [
-          "While the Service is at MVP stage, we offer pilots to accelerator and incubator programmes and diagnoses to startups. When you request one, we collect your work email and, optionally, your organisation, your role, the request you write and your answers to the quick check, for the purpose of:",
+          "While the Service is at MVP stage, we offer pilots to accelerator and incubator programmes and diagnoses to startups. When you request one, we collect your work email and, optionally, your organisation, your team size, your role, the request you write and your answers to the quick check, for the purpose of:",
           ["contacting you to arrange the demo, the pilot or the diagnosis;", "preparing the demo around what you tell us;", "providing information about access to the Service."],
           "If you request a call, we collect your name, phone number and preferred time slot solely so that we can call you.",
           "Sending a request does not guarantee access to the Service, or a particular date, price, features or availability. The terms of each pilot or diagnosis are agreed separately before it starts.",
@@ -244,7 +244,7 @@ window.LEGAL = {
           "Les résultats générés par l'IA peuvent être inexacts, incomplets, obsolètes ou mal interprétés. Il vous appartient de les vérifier avant d'agir.",
         ]},
         { h: "Demandes de pilote, de diagnostic et d'appel", b: [
-          "Tant que le Service est en phase MVP, nous proposons des pilotes aux programmes d'accélération et d'incubation et des diagnostics aux startups. Lorsque vous en faites la demande, nous recueillons votre e-mail professionnel et, de manière facultative, votre organisation, votre rôle, la demande que vous rédigez et vos réponses au questionnaire, afin de :",
+          "Tant que le Service est en phase MVP, nous proposons des pilotes aux programmes d'accélération et d'incubation et des diagnostics aux startups. Lorsque vous en faites la demande, nous recueillons votre e-mail professionnel et, de manière facultative, votre organisation, la taille de votre équipe, votre rôle, la demande que vous rédigez et vos réponses au questionnaire, afin de :",
           ["vous contacter pour organiser la démo, le pilote ou le diagnostic ;", "préparer la démo en fonction de ce que vous nous indiquez ;", "vous informer sur l'accès au Service."],
           "Si vous demandez un appel, nous recueillons votre nom, votre numéro de téléphone et le créneau horaire de votre choix, dans le seul but de vous appeler.",
           "L'envoi d'une demande ne garantit ni l'accès au Service, ni une date, un prix, des fonctionnalités ou une disponibilité particulières. Les conditions de chaque pilote ou diagnostic sont convenues séparément avant de commencer.",
@@ -350,7 +350,7 @@ window.LEGAL = {
           "KI-generierte Ergebnisse können ungenau, unvollständig, veraltet oder falsch interpretiert sein. Du bist dafür verantwortlich, die Ergebnisse zu prüfen, bevor du handelst.",
         ]},
         { h: "Anfragen für Pilot, Diagnose und Rückruf", b: [
-          "Solange sich der Dienst in der MVP-Phase befindet, bieten wir Accelerator- und Inkubatorprogrammen Pilotprojekte und Startups Diagnosen an. Wenn du eine anfragst, erheben wir deine geschäftliche E-Mail-Adresse und optional deine Organisation, deine Rolle, die Anfrage, die du schreibst, und deine Antworten auf den Schnelltest, um:",
+          "Solange sich der Dienst in der MVP-Phase befindet, bieten wir Accelerator- und Inkubatorprogrammen Pilotprojekte und Startups Diagnosen an. Wenn du eine anfragst, erheben wir deine geschäftliche E-Mail-Adresse und optional deine Organisation, die Größe deines Teams, deine Rolle, die Anfrage, die du schreibst, und deine Antworten auf den Schnelltest, um:",
           ["dich zu kontaktieren, um Demo, Pilot oder Diagnose zu organisieren;", "die Demo auf das abzustimmen, was du uns mitteilst;", "dich über den Zugang zum Dienst zu informieren."],
           "Wenn du einen Anruf anforderst, erheben wir deinen Namen, deine Telefonnummer und dein bevorzugtes Zeitfenster ausschließlich, um dich anzurufen.",
           "Eine Anfrage garantiert weder den Zugang zum Dienst noch ein bestimmtes Datum, bestimmte Preise, Funktionen oder eine bestimmte Verfügbarkeit. Die Bedingungen jedes Pilots oder jeder Diagnose werden vor Beginn gesondert vereinbart.",
@@ -456,7 +456,7 @@ window.LEGAL = {
           "I risultati generati dall'IA possono essere inesatti, incompleti, non aggiornati o interpretati in modo errato. Sei responsabile di verificarli prima di agire.",
         ]},
         { h: "Richieste di pilota, di diagnosi e di chiamata", b: [
-          "Finché il Servizio è in fase MVP, offriamo progetti pilota ai programmi di accelerazione e incubazione e diagnosi alle startup. Quando ce li richiedi, raccogliamo la tua email di lavoro e, facoltativamente, la tua organizzazione, il tuo ruolo, la richiesta che scrivi e le risposte al questionario, allo scopo di:",
+          "Finché il Servizio è in fase MVP, offriamo progetti pilota ai programmi di accelerazione e incubazione e diagnosi alle startup. Quando ce li richiedi, raccogliamo la tua email di lavoro e, facoltativamente, la tua organizzazione, la dimensione del team, il tuo ruolo, la richiesta che scrivi e le risposte al questionario, allo scopo di:",
           ["contattarti per organizzare la demo, il pilota o la diagnosi;", "preparare la demo in base a ciò che ci racconti;", "informarti sull'accesso al Servizio."],
           "Se richiedi una chiamata, raccogliamo il tuo nome, il numero di telefono e la fascia oraria preferita al solo scopo di chiamarti.",
           "Inviare una richiesta non garantisce l'accesso al Servizio, né una data, un prezzo, delle funzionalità o una disponibilità specifici. Le condizioni di ogni pilota o diagnosi si concordano separatamente prima di iniziare.",
@@ -561,10 +561,11 @@ window.LEGAL = {
         ]},
         { h: "Qué datos recogemos", b: [
           "Solo recogemos los datos que nos facilitas directamente o que son necesarios para mostrar el sitio web:",
-          ["Solicitud de piloto o de diagnóstico: tu email de trabajo y, de forma opcional, tu organización, tu rol, la petición que escribas y tus respuestas al cuestionario (tipo de programa, número de startups por convocatoria y principal preocupación). También guardamos la página desde la que envías la solicitud y, si la dirección los incluye, los parámetros de campaña utm_source, utm_medium y utm_campaign.",
+          ["Solicitud de piloto o de diagnóstico: tu email de trabajo y, de forma opcional, tu organización, el tamaño de tu equipo, tu rol, la petición que escribas y tus respuestas al cuestionario (tipo de programa, número de startups por convocatoria y principal preocupación). También guardamos la página desde la que envías la solicitud y, si la dirección los incluye, los parámetros de campaña utm_source, utm_medium y utm_campaign.",
            "Solicitud de llamada: tu nombre, tu número de teléfono con prefijo y la franja horaria que prefieras.",
            "Descarga de recursos (guías, checklists y plantillas de ozmetra.com/recursos): tu email de trabajo, el recurso que descargas y, si marcas la casilla opcional, tu consentimiento para recibir nuevos recursos por email.",
            "Preferencias del sitio: el idioma y el tema que eliges, los recursos que ya has desbloqueado y tus respuestas en las checklists se guardan solo en el almacenamiento local de tu navegador; no nos llegan. No usamos cookies de analítica ni de publicidad.",
+           "Estadísticas de uso: contamos, sin cookies, qué páginas se visitan, desde qué web o campaña se llega y si se pulsa el botón o se envía un formulario. No guardamos tu dirección IP ni ningún identificador que permita reconocerte entre visitas; el origen de la visita se recuerda en tu navegador solo hasta que cierras la pestaña. Conservamos estos datos 13 meses como máximo, por nuestro interés legítimo en mejorar el sitio (art. 6.1.f RGPD). No los recogemos si tu navegador envía la señal «No rastrear» o Global Privacy Control.",
            "Datos técnicos: al cargar las tipografías y los iconos del sitio desde servidores de terceros (Google Fonts y unpkg), esos proveedores reciben tu dirección IP."],
         ]},
         { h: "Para qué los usamos", b: [
@@ -616,10 +617,11 @@ window.LEGAL = {
         ]},
         { h: "What data we collect", b: [
           "We only collect the data you give us directly or that is necessary to display the website:",
-          ["Pilot or diagnosis request: your work email and, optionally, your organisation, your role, the request you write and your answers to the quick check (type of programme, startups per intake and main concern). We also store the page you send the request from and, if the address includes them, the campaign parameters utm_source, utm_medium and utm_campaign.",
+          ["Pilot or diagnosis request: your work email and, optionally, your organisation, your team size, your role, the request you write and your answers to the quick check (type of programme, startups per intake and main concern). We also store the page you send the request from and, if the address includes them, the campaign parameters utm_source, utm_medium and utm_campaign.",
            "Call request: your name, your phone number with country code, and your preferred time slot.",
            "Resource downloads (guides, checklists and templates at ozmetra.com/recursos): your work email, the resource you download and, if you tick the optional box, your consent to receive new resources by email.",
            "Site preferences: the language and theme you choose, the resources you have unlocked and your checklist answers are stored only in your browser's local storage; they never reach us. We do not use analytics or advertising cookies.",
+           "Usage statistics: without cookies, we count which pages are visited, which website or campaign visitors come from and whether the button is clicked or a form is sent. We do not store your IP address or any identifier that could recognise you between visits; the origin of the visit is remembered in your browser only until you close the tab. We keep this data for 13 months at most, based on our legitimate interest in improving the site (Art. 6(1)(f) GDPR). We do not collect it if your browser sends the Do Not Track or Global Privacy Control signal.",
            "Technical data: when the site's fonts and icons load from third-party servers (Google Fonts and unpkg), those providers receive your IP address."],
         ]},
         { h: "How we use it", b: [
@@ -671,10 +673,11 @@ window.LEGAL = {
         ]},
         { h: "Données recueillies", b: [
           "Nous recueillons uniquement les données que vous nous fournissez directement ou qui sont nécessaires à l'affichage du site :",
-          ["Demande de pilote ou de diagnostic : votre e-mail professionnel et, de manière facultative, votre organisation, votre rôle, la demande que vous rédigez et vos réponses au questionnaire (type de programme, nombre de startups par appel et principale préoccupation). Nous enregistrons aussi la page depuis laquelle vous envoyez la demande et, si l'adresse les contient, les paramètres de campagne utm_source, utm_medium et utm_campaign.",
+          ["Demande de pilote ou de diagnostic : votre e-mail professionnel et, de manière facultative, votre organisation, la taille de votre équipe, votre rôle, la demande que vous rédigez et vos réponses au questionnaire (type de programme, nombre de startups par appel et principale préoccupation). Nous enregistrons aussi la page depuis laquelle vous envoyez la demande et, si l'adresse les contient, les paramètres de campagne utm_source, utm_medium et utm_campaign.",
            "Demande d'appel : votre nom, votre numéro de téléphone avec indicatif et le créneau horaire de votre choix.",
            "Téléchargement de ressources (guides, checklists et modèles sur ozmetra.com/recursos) : votre email professionnel, la ressource téléchargée et, si vous cochez la case facultative, votre consentement à recevoir de nouvelles ressources par email.",
            "Préférences du site : la langue et le thème choisis, les ressources déjà débloquées et vos réponses aux checklists sont enregistrés uniquement dans le stockage local de votre navigateur ; ils ne nous parviennent pas. Nous n'utilisons pas de cookies d'analyse ni de publicité.",
+           "Statistiques d'utilisation : sans cookies, nous comptons les pages visitées, le site ou la campagne d'origine, et si le bouton est cliqué ou un formulaire envoyé. Nous n'enregistrons ni votre adresse IP ni aucun identifiant permettant de vous reconnaître d'une visite à l'autre ; l'origine de la visite n'est mémorisée dans votre navigateur que jusqu'à la fermeture de l'onglet. Nous conservons ces données 13 mois au maximum, sur la base de notre intérêt légitime à améliorer le site (art. 6.1.f RGPD). Nous ne les recueillons pas si votre navigateur envoie le signal « Do Not Track » ou Global Privacy Control.",
            "Données techniques : lorsque les polices et icônes du site sont chargées depuis des serveurs tiers (Google Fonts et unpkg), ces prestataires reçoivent votre adresse IP."],
         ]},
         { h: "Finalités", b: [
@@ -726,10 +729,11 @@ window.LEGAL = {
         ]},
         { h: "Welche Daten wir erheben", b: [
           "Wir erheben nur Daten, die du uns direkt mitteilst oder die zur Anzeige der Website erforderlich sind:",
-          ["Anfrage für Pilot oder Diagnose: deine geschäftliche E-Mail-Adresse und optional deine Organisation, deine Rolle, die Anfrage, die du schreibst, und deine Antworten auf den Schnelltest (Art des Programms, Startups pro Runde und größtes Anliegen). Außerdem speichern wir die Seite, von der du die Anfrage sendest, und, falls die Adresse sie enthält, die Kampagnenparameter utm_source, utm_medium und utm_campaign.",
+          ["Anfrage für Pilot oder Diagnose: deine geschäftliche E-Mail-Adresse und optional deine Organisation, die Größe deines Teams, deine Rolle, die Anfrage, die du schreibst, und deine Antworten auf den Schnelltest (Art des Programms, Startups pro Runde und größtes Anliegen). Außerdem speichern wir die Seite, von der du die Anfrage sendest, und, falls die Adresse sie enthält, die Kampagnenparameter utm_source, utm_medium und utm_campaign.",
            "Rückrufanfrage: dein Name, deine Telefonnummer mit Vorwahl und dein bevorzugtes Zeitfenster.",
            "Download von Ressourcen (Leitfäden, Checklisten und Vorlagen auf ozmetra.com/recursos): deine geschäftliche E-Mail-Adresse, die heruntergeladene Ressource und, wenn du das optionale Feld ankreuzt, deine Einwilligung, neue Ressourcen per E-Mail zu erhalten.",
            "Website-Einstellungen: die gewählte Sprache und das Farbschema, bereits freigeschaltete Ressourcen und deine Antworten in den Checklisten werden nur im lokalen Speicher deines Browsers gespeichert; sie erreichen uns nicht. Wir verwenden keine Analyse- oder Werbe-Cookies.",
+           "Nutzungsstatistik: Ohne Cookies zählen wir, welche Seiten besucht werden, von welcher Website oder Kampagne Besucher kommen und ob die Schaltfläche geklickt oder ein Formular gesendet wird. Wir speichern weder deine IP-Adresse noch eine Kennung, die dich zwischen Besuchen wiedererkennen könnte; die Herkunft des Besuchs merkt sich dein Browser nur, bis du den Tab schließt. Wir bewahren diese Daten höchstens 13 Monate auf, gestützt auf unser berechtigtes Interesse, die Website zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Wir erheben sie nicht, wenn dein Browser das Signal „Do Not Track“ oder Global Privacy Control sendet.",
            "Technische Daten: Wenn Schriften und Icons der Website von Servern Dritter (Google Fonts und unpkg) geladen werden, erhalten diese Anbieter deine IP-Adresse."],
         ]},
         { h: "Wofür wir sie verwenden", b: [
@@ -781,10 +785,11 @@ window.LEGAL = {
         ]},
         { h: "Quali dati raccogliamo", b: [
           "Raccogliamo solo i dati che ci fornisci direttamente o che sono necessari per visualizzare il sito web:",
-          ["Richiesta di pilota o di diagnosi: la tua email di lavoro e, facoltativamente, la tua organizzazione, il tuo ruolo, la richiesta che scrivi e le risposte al questionario (tipo di programma, numero di startup per bando e principale preoccupazione). Salviamo anche la pagina da cui invii la richiesta e, se l'indirizzo li contiene, i parametri di campagna utm_source, utm_medium e utm_campaign.",
+          ["Richiesta di pilota o di diagnosi: la tua email di lavoro e, facoltativamente, la tua organizzazione, la dimensione del team, il tuo ruolo, la richiesta che scrivi e le risposte al questionario (tipo di programma, numero di startup per bando e principale preoccupazione). Salviamo anche la pagina da cui invii la richiesta e, se l'indirizzo li contiene, i parametri di campagna utm_source, utm_medium e utm_campaign.",
            "Richiesta di chiamata: il tuo nome, il numero di telefono con prefisso e la fascia oraria preferita.",
            "Download di risorse (guide, checklist e modelli su ozmetra.com/recursos): la tua email di lavoro, la risorsa scaricata e, se selezioni la casella facoltativa, il consenso a ricevere nuove risorse via email.",
            "Preferenze del sito: la lingua e il tema scelti, le risorse già sbloccate e le risposte alle checklist vengono salvati solo nella memoria locale del browser; non ci arrivano. Non utilizziamo cookie di analisi né pubblicitari.",
+           "Statistiche di utilizzo: senza cookie, contiamo quali pagine vengono visitate, da quale sito o campagna si arriva e se si preme il pulsante o si invia un modulo. Non salviamo il tuo indirizzo IP né alcun identificativo che permetta di riconoscerti tra una visita e l'altra; l'origine della visita viene ricordata nel tuo browser solo finché non chiudi la scheda. Conserviamo questi dati per 13 mesi al massimo, in base al nostro legittimo interesse a migliorare il sito (art. 6.1.f GDPR). Non li raccogliamo se il tuo browser invia il segnale «Do Not Track» o Global Privacy Control.",
            "Dati tecnici: quando i caratteri e le icone del sito vengono caricati da server di terzi (Google Fonts e unpkg), tali fornitori ricevono il tuo indirizzo IP."],
         ]},
         { h: "Per cosa li utilizziamo", b: [
