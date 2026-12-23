@@ -150,6 +150,7 @@ const FOOTER = `<footer class="footer">
     <nav aria-label="Pie de página">
       <a href="/">Inicio</a>
       <a href="/startups/">Para startups</a>
+      <a href="/programas/">Para programas</a>
       <a href="/recursos/">Blog</a>
       <a href="/terminos.html">Términos de Servicio</a>
       <a href="/privacidad.html">Política de Privacidad</a>
@@ -175,7 +176,15 @@ const SCRIPTS = `<script>window.I18N={es:{"theme.toLight":"Cambiar a modo claro"
 // Bottom call to action: the articles speak to founders, so it leads to the diagnosis
 // for startups (/startups/), tagged with the article; programmes get a secondary link.
 // datos.json can override the heading and text with "cta": { "titulo": "…", "texto": "…" }.
-function ctaBlock(slug, cta = {}) {
+// ISO and investor articles lead to the company form on the home page with the goal already chosen.
+const DESTINO = {
+  iso: { href: (utm) => `/?${utm}&amp;objetivo=iso#lista`, boton: "Preparar mi ISO" },
+  inversores: { href: (utm) => `/?${utm}&amp;objetivo=round#lista`, boton: "Preparar mi ronda" },
+};
+const DESTINO_BASE = { href: (utm) => `/startups/?${utm}#diagnostico`, boton: "Ver el diagnóstico" };
+
+function ctaBlock(slug, cta = {}, tema) {
+  const destino = DESTINO[tema] || DESTINO_BASE;
   const utm = `utm_source=blog&amp;utm_medium=organic&amp;utm_campaign=${slug}`;
   return `<section class="rc-cta" aria-labelledby="cta-h">
       <div>
@@ -183,7 +192,7 @@ function ctaBlock(slug, cta = {}) {
         <h2 id="cta-h">${esc(cta.titulo || "¿Quieres ver los procesos de tu startup con este nivel de detalle?")}</h2>
         <p>${esc(cta.texto || "En dos semanas analizamos cómo trabaja vuestro equipo por dentro y os entregamos un plan priorizado para ordenar lo que se ha descontrolado al crecer.")} ¿Diriges una aceleradora o un vivero? <a href="/programas/?${utm}">Mira el piloto gratuito para programas</a>.</p>
       </div>
-      <a class="btn btn-primary" href="/startups/?${utm}#diagnostico" data-cta="final"><span>Ver el diagnóstico</span><i class="ph-bold ph-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn-primary" href="${destino.href(utm)}" data-cta="final"><span>${destino.boton}</span><i class="ph-bold ph-arrow-right" aria-hidden="true"></i></a>
     </section>`;
 }
 
@@ -323,7 +332,7 @@ ${a.faq.map((f) => `          <details><summary>${esc(f.pregunta)}<i class="ph p
           </div>
         </section>
 
-        ${ctaBlock(a.slug, a.cta)}
+        ${ctaBlock(a.slug, a.cta, a.tema)}
       </article>
     </div>
 

@@ -34,3 +34,16 @@
   meta?.setAttribute("content", current() === "light" ? "#F5F1E8" : "#0E100F");
   label();
 })();
+
+// Links that arrive at a section (/?objetivo=iso#lista from an article): the smooth scroll of the
+// page gets cut off while it loads and leaves the visitor at the top, so jump there once loaded.
+(() => {
+  if (location.hash.length < 2) return;
+  let moved = false;
+  const stop = () => { moved = true; };
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach((e) => addEventListener(e, stop, { once: true, passive: true }));
+  const go = () => {
+    if (!moved) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: "instant", block: "start" });
+  };
+  addEventListener("load", () => { go(); setTimeout(go, 400); }, { once: true });
+})();

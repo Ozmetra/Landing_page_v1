@@ -1,20 +1,21 @@
 {
   "slug": "checklist-due-diligence-operativa",
-  "titulo": "Checklist de due diligence operativa: qué revisa un inversor",
-  "tituloSeo": "Checklist de due diligence operativa para startups",
-  "descripcion": "Checklist de due diligence operativa para startups y pymes: qué pide un inversor área por área, señales de alarma y plan de 4-6 semanas para prepararla.",
-  "entradilla": "Qué mira un fondo de tus procesos, área por área, qué señales de alarma bajan el precio y cómo tenerlo todo listo en 4 a 6 semanas, con una checklist descargable para medir tu preparación.",
+  "titulo": "Due diligence para startups: checklist operativa para preparar tu ronda",
+  "tituloSeo": "Due diligence para startups: checklist para tu ronda",
+  "descripcion": "Checklist de due diligence para startups: qué pide un inversor antes de tu ronda, área por área, señales de alarma y plan de 4-6 semanas. Gratis.",
+  "entradilla": "Qué mira un inversor de tu startup antes de la ronda, área por área, qué señales de alarma bajan el precio y cómo tenerlo listo en 4 a 6 semanas, con una checklist descargable.",
   "tema": "inversores",
   "pilar": true,
-  "palabraClave": "checklist due diligence operativa",
+  "palabraClave": "due diligence para startups",
   "palabrasSecundarias": [
-    "due diligence operativa startup",
-    "due diligence startup checklist",
+    "checklist due diligence startup",
+    "due diligence operativa",
+    "preparar ronda de inversión",
     "qué revisa un inversor en una due diligence"
   ],
   "autor": "angel",
   "publicado": "2026-10-12",
-  "actualizado": "2026-10-12",
+  "actualizado": "2026-12-23",
   "faq": [
     {
       "pregunta": "¿Qué es una due diligence operativa?",
@@ -262,5 +263,9 @@
         "texto": "Puedes responder a la mayoría de preguntas con un documento. Mantenlo actualizado cada trimestre y ensaya las preguntas difíciles con alguien de fuera del equipo."
       }
     ]
+  },
+  "cta": {
+    "titulo": "¿Abres ronda pronto? Encuentra los huecos antes que el inversor",
+    "texto": "En dos semanas analizamos cómo trabaja vuestro equipo por dentro y os entregamos un plan priorizado con lo que conviene arreglar antes de la due diligence."
   }
 }

@@ -1,24 +1,34 @@
 {
   "slug": "iso-9001-startups",
   "titulo": "ISO 9001 para startups: cuándo merece la pena y cómo prepararla sin consultora",
-  "tituloSeo": "ISO 9001 para startups: cuándo y cómo prepararla",
-  "descripcion": "ISO 9001 para startups y pymes: cuándo compensa certificarse, qué exige de verdad, qué cambia en la versión 2026 y cómo prepararla sin consultora.",
-  "entradilla": "Qué es la ISO 9001, qué cambia con la versión de 2026, cuándo compensa certificarse y cómo prepararla paso a paso sin depender de una consultora, con una checklist descargable.",
+  "tituloSeo": "ISO 9001 para startups: requisitos, pasos y plazos",
+  "descripcion": "ISO 9001 para startups: cuándo compensa, qué exige la versión 2026, qué evidencias ya tienes, plazos y de qué depende el coste. Con checklist gratis.",
+  "entradilla": "Cuándo compensa certificarse, qué exige la versión de 2026, qué evidencias ya tienes, cuánto se tarda y cómo prepararla sin depender de una consultora, con una checklist descargable.",
   "tema": "iso",
   "pilar": true,
   "palabraClave": "ISO 9001 para startups",
   "palabrasSecundarias": [
     "certificación ISO 9001 startup",
     "ISO 9001 pyme",
-    "implantar ISO 9001"
+    "implantar ISO 9001",
+    "requisitos ISO 9001 startup",
+    "cuánto se tarda en conseguir la ISO 9001"
   ],
   "autor": "angel",
   "publicado": "2026-11-03",
-  "actualizado": "2026-11-10",
+  "actualizado": "2026-12-23",
   "faq": [
     {
       "pregunta": "¿Es obligatoria la ISO 9001 para una startup?",
       "respuesta": "No. Es una norma voluntaria. La piden algunos clientes grandes, licitaciones públicas o sectores exigentes, pero ninguna ley obliga a una startup a certificarse."
+    },
+    {
+      "pregunta": "¿Cuánto tarda una startup en conseguir la ISO 9001?",
+      "respuesta": "Depende del tamaño, del alcance y de lo ordenados que estén los procesos. Una referencia habitual es de tres a seis meses. Lo que más tiempo lleva es reunir registros que demuestren que el sistema funciona."
+    },
+    {
+      "pregunta": "¿Cuánto cuesta la ISO 9001 para una empresa pequeña?",
+      "respuesta": "No hay un precio único. Depende de los días de auditoría, que varían con las personas, las sedes y la complejidad, del tiempo de tu equipo y de si contratas ayuda. Pide presupuesto a dos o tres entidades acreditadas e incluye las auditorías de seguimiento."
     },
     {
       "pregunta": "¿Quién concede la certificación ISO 9001 en España?",
@@ -207,5 +217,9 @@
         "texto": "Puedes fechar la auditoría de certificación. Ensaya con cada dueño de proceso cómo enseñará sus evidencias."
       }
     ]
+  },
+  "cta": {
+    "titulo": "¿Quieres saber qué te falta para la ISO 9001?",
+    "texto": "En dos semanas analizamos cómo trabaja vuestro equipo por dentro y os entregamos un plan priorizado, alineado con lo que pide la norma."
   }
 }
