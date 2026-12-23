@@ -51,7 +51,7 @@
         <i class="ph ph-moon" aria-hidden="true"></i>
       </button>
       <a class="btn btn-outline btn-small nav-login" href="{{CUENTA}}#acceder" data-account-link data-i18n="cta.login">Acceder</a>
-      <a class="btn btn-primary btn-small nav-cta" href="#lista" data-open-tab="waitlist" data-i18n="cta.nav">Piloto gratuito</a>
+      <a class="btn btn-primary btn-small nav-cta" href="#lista" data-open-tab="waitlist" data-i18n="cta.nav">Pedir demo</a>
       <button class="nav-burger" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle data-i18n-aria="aria.menuOpen" aria-label="Abrir menú">
         <i class="ph ph-list" aria-hidden="true"></i><i class="ph ph-x" aria-hidden="true"></i>
       </button>
@@ -74,9 +74,9 @@
           <div class="prompt-box">
             <textarea id="hero-prompt" name="prompt" rows="3" maxlength="500" data-i18n-ph="prompt.ph" placeholder="Revisa cómo damos de alta a nuevos clientes y dime dónde se atasca" aria-describedby="hero-prompt-hint" data-prompt-input></textarea>
             <div class="prompt-foot">
-              <span class="prompt-hint" id="hero-prompt-hint"><i class="ph ph-sparkle" aria-hidden="true"></i><span data-i18n="prompt.hint">Gratis y sin tarjeta. Guardamos tu petición para tu primer diagnóstico.</span></span>
+              <span class="prompt-hint" id="hero-prompt-hint"><i class="ph ph-sparkle" aria-hidden="true"></i><span data-i18n="prompt.hint">Demo sin coste. Guardamos tu petición para prepararla.</span></span>
               <button class="btn btn-primary prompt-send" type="submit">
-                <span class="btn-label"><span data-i18n="cta.join">Pedir un piloto gratuito</span> <i class="ph-bold ph-arrow-right"></i></span>
+                <span class="btn-label"><span data-i18n="cta.join">Pedir una demo</span> <i class="ph-bold ph-arrow-right"></i></span>
               </button>
             </div>
           </div>
@@ -235,7 +235,7 @@
       <dl class="fit">
         <div><dt data-i18n="fit.yes.h">Encaja si…</dt><dd data-i18n="fit.yes.p">sois entre 15 y 60 personas.</dd></div>
         <div><dt data-i18n="fit.no.h">No encaja si…</dt><dd data-i18n="fit.no.p">sois muy pocos.</dd></div>
-        <div><dt data-i18n="fit.now.h">En qué punto estamos</dt><dd data-i18n="fit.now.p">Fase piloto.</dd></div>
+        <div><dt data-i18n="fit.now.h">En qué punto estamos</dt><dd data-i18n="fit.now.p">Estamos en fase piloto. Te enseñamos cómo funciona sin coste y, si encaja, te enviamos una propuesta.</dd></div>
       </dl>
     </div>
   </section>
@@ -321,7 +321,7 @@
       </ol>
 
       <div class="demo-cta">
-        <a class="btn btn-primary" href="#lista" data-open-tab="waitlist"><span data-i18n="cta.join">Pedir un piloto gratuito</span> <i class="ph-bold ph-arrow-right"></i></a>
+        <a class="btn btn-primary" href="#lista" data-open-tab="waitlist"><span data-i18n="cta.join">Pedir una demo</span> <i class="ph-bold ph-arrow-right"></i></a>
       </div>
     </div>
   </section>
@@ -701,21 +701,21 @@
     <div class="wrap signup-grid">
       <div class="signup-copy">
         <span class="eyebrow" data-i18n="signup.eyebrow">Empieza hoy</span>
-        <h2 id="signup-h2" data-i18n="close.h2">Empieza a analizar tus procesos</h2>
+        <h2 id="signup-h2" data-i18n="close.h2">Te enseñamos cómo funciona</h2>
         <p data-i18n="close.p">Elige tu plan y déjanos tus datos. Te escribimos en 24-48 horas para darte acceso.</p>
         <ul class="signup-points">
-          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">Piloto gratuito antes de contratar, sin tarjeta</span></li>
+          <li><i class="ph ph-credit-card" aria-hidden="true"></i><span data-i18n="signup.pt1">La demo no cuesta nada; después, propuesta a medida</span></li>
           <li><i class="ph ph-magnifying-glass" aria-hidden="true"></i><span data-i18n="signup.pt2">Cada hallazgo, con la fuente que lo respalda</span></li>
           <li><i class="ph ph-lock-simple" aria-hidden="true"></i><span data-i18n="signup.pt3">Tú decides qué compartes y quién lo ve</span></li>
         </ul>
         <p class="signup-founder"><img src="assets/ozmetra-icono-app.svg" alt="" width="40" height="40"><span data-i18n="signup.founder">Un miembro de nuestro equipo se pondrá en contacto contigo personalmente.</span></p>
-        <!--IF:home--><a class="startup-link" href="{{PROGRAMAS}}"><span data-i18n="st.programs">¿Diriges una aceleradora, incubadora o vivero? Mira el piloto gratuito para programas</span><i class="ph ph-arrow-right" aria-hidden="true"></i></a><!--/IF-->
+        <!--IF:home--><a class="startup-link" href="{{PROGRAMAS}}"><span data-i18n="st.programs">¿Diriges una aceleradora, incubadora o vivero? Mira el paquete para programas</span><i class="ph ph-arrow-right" aria-hidden="true"></i></a><!--/IF-->
       </div>
 
       <div class="signup-card">
         <div class="segmented" role="tablist" data-tabs>
           <span class="thumb" aria-hidden="true"></span>
-          <button type="button" role="tab" aria-pressed="true" aria-selected="true" data-v="waitlist" data-i18n="tabs.waitlist">Empezar</button>
+          <button type="button" role="tab" aria-pressed="true" aria-selected="true" data-v="waitlist" data-i18n="tabs.waitlist">Pedir demo</button>
           <button type="button" role="tab" aria-pressed="false" aria-selected="false" data-v="call" data-i18n="tabs.call">Agendar llamada</button>
         </div>
 
@@ -788,14 +788,14 @@
                 <label class="consent"><input type="checkbox" name="consent" aria-describedby="wl-consent-err"><span data-i18n-html="consent.html">Acepto los Términos de Servicio y he leído la Política de Privacidad.</span></label>
                 <span class="err" id="wl-consent-err" aria-live="polite"></span>
               </div>
-              <button class="btn btn-primary" type="submit"><span class="btn-label"><span data-i18n="cta.join">Pedir un piloto gratuito</span> <i class="ph-bold ph-arrow-right"></i></span></button>
-              <p class="privacy-note"><i class="ph ph-lock-simple"></i><span data-i18n="wl.privacy">Solo usaremos tu email para darte acceso y ayudarte a empezar.</span></p>
+              <button class="btn btn-primary" type="submit"><span class="btn-label"><span data-i18n="cta.join">Pedir una demo</span> <i class="ph-bold ph-arrow-right"></i></span></button>
+              <p class="privacy-note"><i class="ph ph-lock-simple"></i><span data-i18n="wl.privacy">Solo usaremos tu email para organizar la demo.</span></p>
             </div>
           </form>
           <div class="success" role="status">
             <div class="check"><i class="ph-bold ph-check"></i></div>
             <h3 data-i18n="wl.okH">Solicitud recibida</h3>
-            <p data-i18n="wl.okP">Gracias. Te escribimos en las próximas 24-48 horas.</p>
+            <p data-i18n="wl.okP">Gracias. Una persona de nuestro equipo se pondrá en contacto contigo en las próximas 24-48 horas para organizar la demo.</p>
             <p class="success-sign">— <span data-i18n="wl.okSign">El equipo de Ozmetra</span></p>
           </div>
         </div>

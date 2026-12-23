@@ -218,7 +218,7 @@
 
   /* ---------- Profile ---------- */
   let account = null;
-  const PLAN_FEATURES = { free: 4, custom: 5, crm: 4, programs: 4 };
+  const PLAN_FEATURES = { free: 0, custom: 5, crm: 4, programs: 4 };
 
   function renderPlan() {
     const plan = account.plan;
@@ -226,7 +226,10 @@
     $("[data-plan-price]").textContent = t(`plans.${plan}.price`);
     // The companies plan has a fixed price; CRM and programmes are "from" prices
     $("[data-plan-from]").hidden = !["crm", "programs"].includes(plan);
-    $("[data-plan-unit]").textContent = plan === "free" ? t("plans.free.unit") : t("plans.month");
+    $("[data-plan-unit]").textContent = t("plans.month");
+    // Without a plan there is no price or feature list to show
+    $(".plan-price").hidden = plan === "free";
+    $(".plan-includes").hidden = plan === "free";
     const status = $("[data-plan-status]");
     status.textContent = t(`acc.status.${account.plan_status}`);
     status.dataset.status = account.plan_status;

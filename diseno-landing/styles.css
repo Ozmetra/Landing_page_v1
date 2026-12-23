@@ -1768,8 +1768,9 @@ html:is([lang="fr"], [lang="de"], [lang="it"]) .st-hero h1 { font-size: clamp(2.
 .solve-main .solve-list-h { color: var(--on-tinta); font-weight: 600; }
 .solve-main .solve-src { font-size: 13.5px; padding-top: 14px; border-top: 1px solid var(--tinta-3); }
 .solve-main .btn { margin-top: 6px; }
-.solve-main .startup-link { margin-top: 0; color: var(--on-tinta); text-decoration-color: var(--on-tinta-soft); }
-@media (hover: hover) and (pointer: fine) { .solve-main .startup-link:hover { color: var(--lima); } }
+.solve-main .startup-link, .close-panel .startup-link { color: var(--on-tinta); text-decoration-color: var(--on-tinta-soft); }
+@media (hover: hover) and (pointer: fine) { .solve-main .startup-link:hover, .close-panel .startup-link:hover { color: var(--lima); } }
+.solve-main .startup-link { margin-top: 0; }
 .solve-link { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 10px; min-height: 44px; font-weight: 600; font-size: 15.5px; color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 5px; }
 .solve-link .ph { transition: transform 200ms var(--ease-out); }
 @media (hover: hover) and (pointer: fine) { .solve-link:hover { text-decoration-color: currentColor; } .solve-link:hover .ph { transform: translateX(3px); } }
