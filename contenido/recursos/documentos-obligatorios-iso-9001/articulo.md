@@ -2,6 +2,46 @@ Los documentos obligatorios de la ISO 9001 son menos de los que suele pensar una
 
 En esta guía tienes la lista completa de la información documentada que exige la norma, separada entre lo que hay que mantener y lo que hay que conservar, qué es opcional aunque te lo vendan como obligatorio y el enfoque mínimo para una empresa pequeña. Al final puedes descargar una checklist para marcar qué tienes, qué está en borrador y qué falta.
 
+## Lista rápida: documentos y registros obligatorios de la ISO 9001
+
+Esta tabla resume lo que pide la norma. Los **documentos** se mantienen al día; los **registros** se guardan como prueba.
+
+| Qué | Tipo | Cláusula | ¿Siempre? |
+|---|---|---|---|
+| Alcance del sistema | Documento | 4.3 | Sí |
+| Política de la calidad | Documento | 5.2 | Sí |
+| Objetivos de la calidad | Documento | 6.2 | Sí |
+| Información para que los procesos funcionen | Documento y registro | 4.4 y 8.1 | Solo la necesaria |
+| Equipos de medición adecuados | Registro | 7.1.5 | Si mides con equipos |
+| Competencia de las personas | Registro | 7.2 | Sí |
+| Revisión de los requisitos del cliente | Registro | 8.2.3 | Sí |
+| Diseño y desarrollo | Registro | 8.3 | Si diseñas lo que vendes |
+| Evaluación de proveedores | Registro | 8.4.1 | Sí, de los que afectan a lo que entregas |
+| Trazabilidad y propiedad del cliente | Registro | 8.5.2 y 8.5.3 | Si aplica |
+| Cambios en la prestación del servicio | Registro | 8.5.6 | Cuando los haya |
+| Verificación antes de entregar | Registro | 8.6 | Sí |
+| Salidas no conformes | Registro | 8.7.2 | Cuando las haya |
+| Seguimiento y medición | Registro | 9.1.1 | Sí |
+| Auditoría interna | Registro | 9.2.2 | Sí |
+| Revisión por la dirección | Registro | 9.3.3 | Sí |
+| No conformidades y acciones correctivas | Registro | 10.2.2 | Cuando las haya |
+
+## ¿Qué procedimientos son obligatorios en la ISO 9001?
+
+**Ninguno con nombre propio.** La versión de 2008 exigía seis procedimientos documentados: control de documentos, control de registros, auditoría interna, producto no conforme, acciones correctivas y acciones preventivas. La de 2015 eliminó esa lista.
+
+Eso no significa que puedas olvidarte de ellos. Tienes que seguir controlando tus documentos, haciendo auditorías internas y corrigiendo los fallos. Lo que cambia es que decides tú cuánto escribes:
+
+| Procedimiento de 2008 | Qué se pide ahora | Lo mínimo que suele funcionar |
+|---|---|---|
+| Control de documentos y de registros | Que la información esté identificada, actualizada y protegida (7.5) | Una carpeta única, con versión, fecha y responsable |
+| Auditoría interna | Un programa y sus resultados (9.2) | Una tabla anual y un informe por auditoría |
+| Producto no conforme | Registro de lo que falló y qué se hizo (8.7) | Una etiqueta en tu herramienta de incidencias |
+| Acciones correctivas | Causa, acción y resultado (10.2) | Una tabla con responsable y fecha |
+| Acciones preventivas | Abordar riesgos y oportunidades (6.1) | Una tabla de riesgos que se revisa |
+
+Si una plantilla o un proveedor te habla de «los seis procedimientos obligatorios», está usando una versión retirada.
+
 ## Información documentada: mantener y conservar
 
 Desde la versión de 2015, la ISO 9001 ya no habla de "documentos" y "registros", sino de **información documentada**. Distingue dos tipos:
@@ -59,7 +99,7 @@ La buena noticia es que muchas de estas evidencias ya existen en tus herramienta
 Estas son las cosas que más se añaden sin necesidad:
 
 - **El manual de calidad.** Era habitual con la versión de 2008. Desde 2015 no es un requisito. Puedes tenerlo si te ayuda, pero no lo exige la norma.
-- **Los seis procedimientos documentados de la versión antigua** (control de documentos, control de registros, auditoría interna, producto no conforme, acciones correctivas y preventivas). Ya no se piden como documentos separados. Lo que se pide es que esos procesos funcionen y dejen registros.
+- **Los seis procedimientos documentados de la versión de 2008.** Como has visto arriba, ya no se piden como documentos separados.
 - **Un procedimiento escrito para cada proceso.** Solo los que necesites para que el proceso funcione bien.
 - **Un registro formal de riesgos.** La norma pide que identifiques y abordes riesgos y oportunidades, no un documento concreto. Aun así, una tabla sencilla es la forma más fácil de demostrarlo en la auditoría.
 - **El mapa de procesos.** No es obligatorio como documento, pero es muy útil para explicar el sistema y casi todas las certificadoras esperan verlo de alguna forma.
@@ -79,7 +119,7 @@ Si tuviera que montar la documentación de una startup de 20 personas desde cero
 
 Con eso cubres los requisitos de información documentada con una carpeta que cabe en una pantalla. La auditoría interna para comprobarlo la tienes explicada paso a paso en la guía de [auditoría ISO](/recursos/auditoria-iso/).
 
-Es lo que estamos construyendo en Ozmetra: una herramienta que detecta qué información documentada te falta para cada norma, redacta borradores a partir de cómo trabajáis de verdad y enlaza cada evidencia con la herramienta donde está. Ozmetra te prepara para la auditoría; la certificación la concede una entidad de certificación acreditada.
+En Ozmetra hacemos este trabajo contigo: detectamos qué información documentada te falta, preparamos borradores a partir de cómo trabajáis de verdad y enlazamos cada evidencia con su fuente. Puedes [contarnos tu caso](/?objetivo=iso#lista). Ozmetra te prepara para la auditoría; la certificación la concede una entidad de certificación acreditada.
 
 ## Errores frecuentes con la documentación
 

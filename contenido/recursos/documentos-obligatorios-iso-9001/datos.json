@@ -1,24 +1,34 @@
 {
   "slug": "documentos-obligatorios-iso-9001",
-  "titulo": "Documentos obligatorios de la ISO 9001 para una pyme: la lista completa",
-  "tituloSeo": "Documentos obligatorios de la ISO 9001: lista completa",
-  "descripcion": "Documentos obligatorios de la ISO 9001: qué información hay que mantener y conservar, qué no es obligatorio y el enfoque mínimo. Checklist gratis.",
-  "entradilla": "La lista completa de la información documentada que exige la ISO 9001, qué es opcional aunque te lo vendan como obligatorio y cómo cubrirlo con lo mínimo, con una checklist descargable.",
+  "titulo": "Documentos, procedimientos y registros obligatorios de la ISO 9001: la lista completa",
+  "tituloSeo": "Documentos y registros obligatorios de la ISO 9001",
+  "descripcion": "Lista de documentos y registros obligatorios de la ISO 9001 con su cláusula, qué pasó con los seis procedimientos y qué no hace falta. Checklist gratis.",
+  "entradilla": "La lista de documentos y registros que exige la ISO 9001, con su cláusula, qué pasó con los seis procedimientos obligatorios y cómo cubrirlo con lo mínimo, con una checklist descargable.",
   "tema": "iso",
   "pilar": false,
   "palabraClave": "documentos obligatorios ISO 9001",
   "palabrasSecundarias": [
+    "registros obligatorios ISO 9001",
+    "procedimientos obligatorios ISO 9001",
     "documentación ISO 9001",
     "información documentada ISO 9001",
     "requisitos documentales ISO 9001 pyme"
   ],
   "autor": "angel",
   "publicado": "2026-12-03",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-23",
   "faq": [
     {
       "pregunta": "¿Qué documentos son obligatorios en la ISO 9001?",
       "respuesta": "Hay que mantener el alcance del sistema, la política de la calidad, los objetivos de la calidad y la información necesaria para que los procesos funcionen. Además hay que conservar registros como la evidencia de competencia, la evaluación de proveedores, los resultados de seguimiento, la auditoría interna, la revisión por la dirección y las no conformidades con sus acciones correctivas."
+    },
+    {
+      "pregunta": "¿Cuáles son los procedimientos obligatorios de la ISO 9001?",
+      "respuesta": "Desde la versión de 2015 no hay ninguno obligatorio con nombre propio. Los seis de la versión de 2008 dejaron de exigirse como documentos separados. La empresa decide qué procesos necesita describir por escrito."
+    },
+    {
+      "pregunta": "¿Qué registros son obligatorios en la ISO 9001?",
+      "respuesta": "Los principales son la competencia del personal, la revisión de los requisitos del cliente, la evaluación de proveedores, la verificación antes de entregar, el seguimiento y la medición, la auditoría interna, la revisión por la dirección y las no conformidades con sus acciones correctivas. Otros, como los de diseño o trazabilidad, solo si aplican a tu actividad."
     },
     {
       "pregunta": "¿Es obligatorio el manual de calidad en la ISO 9001?",
@@ -194,5 +204,9 @@
         "texto": "Cubres la información documentada que pide la norma. Comprueba en una auditoría interna que lo escrito coincide con lo que se hace."
       }
     ]
+  },
+  "cta": {
+    "titulo": "¿Quieres saber qué documentos te faltan?",
+    "texto": "En dos semanas analizamos cómo trabaja vuestro equipo por dentro y os entregamos un plan priorizado, alineado con lo que pide la norma."
   }
 }
