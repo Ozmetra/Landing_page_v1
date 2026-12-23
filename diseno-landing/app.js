@@ -506,6 +506,9 @@
 
   /* ---------- Goal (funding round, ISO, order): picked in the page, already chosen in the form ---------- */
   $$("[data-goal]").forEach((el) => el.addEventListener("click", () => { $("#wl-goal").value = el.dataset.goal; }));
+  // Blog articles arrive with ?objetivo=iso or ?objetivo=round
+  const goalFromUrl = new URLSearchParams(location.search).get("objetivo");
+  if ($("#wl-goal") && ["round", "iso", "order"].includes(goalFromUrl)) $("#wl-goal").value = goalFromUrl;
 
   /* ---------- Sign-up form ---------- */
   const wl = $("[data-waitlist]");

@@ -1,6 +1,8 @@
 La ISO 9001 para startups tiene mala fama: parece cosa de fábricas, consultoras caras y carpetas que nadie lee. En realidad es una norma sobre algo que cualquier startup necesita al crecer, que es hacer las cosas de forma ordenada, medirlas y mejorarlas. La pregunta no es si es buena idea, sino cuándo te compensa y cómo prepararla sin que se coma tu equipo.
 
-En esta guía tienes qué es la ISO 9001 y qué cambia con la versión de 2026, cuándo merece la pena certificarse, qué exige de verdad a una empresa pequeña, el camino hasta la auditoría y cómo prepararla sin depender de una consultora. Al final puedes descargar una checklist para saber en qué punto estás.
+**La respuesta corta:** certifícate si un cliente, una licitación o tu sector te la piden, o si sabes que te la van a pedir este año. Si no, ordena tus procesos con la estructura de la norma y deja el certificado para cuando haga falta. En los dos casos el trabajo de fondo es el mismo: pocos procesos, con responsable, y pruebas de que se cumplen.
+
+En esta guía tienes qué cambia con la versión de 2026, qué exige de verdad a una empresa pequeña, qué evidencias ya tienes sin saberlo, los pasos y plazos hasta la auditoría, de qué depende el coste y cómo prepararla sin una consultora. Al final puedes descargar una checklist para saber en qué punto estás.
 
 ## Cómo llegué a la ISO 9001
 
@@ -44,7 +46,9 @@ La norma se ha revisado. Según [LRQA](https://www.lrqa.com/en-gb/latest-news/is
 - **Riesgos y oportunidades separados**, con requisitos distintos para cada uno.
 - **Más exigencia en la gestión de cambios**: planificar, comunicar y revisar los cambios en el sistema.
 
-Las empresas certificadas con la versión de 2015 tienen tres años para adaptarse; según la misma fuente, el periodo de transición termina el 30 de septiembre de 2029. Si empiezas ahora desde cero, prepárate directamente con la versión de 2026 y confirma con tu entidad certificadora desde cuándo emite certificados con ella.
+Las empresas certificadas con la versión de 2015 tienen tres años para adaptarse; según la misma fuente, el periodo de transición termina el 30 de septiembre de 2029. Las guías de transición publicadas, como la de [Confirmer360](https://confirmer360.com/guias/iso-9001-2026-cambios-transicion/), añaden otra fecha: desde el 31 de marzo de 2028, las certificaciones nuevas solo podrán hacerse con la versión de 2026.
+
+Si empiezas ahora desde cero, prepárate directamente con la versión de 2026 y confirma con tu entidad certificadora desde cuándo emite certificados con ella.
 
 ## Cuándo merece la pena para una startup
 
@@ -63,6 +67,24 @@ Y cuándo **no** compensa todavía:
 
 Hay un punto intermedio que funciona muy bien: **trabajar "en modo ISO" sin certificarte**. Ordenas los procesos con la estructura de la norma desde el principio y, cuando llegue el cliente que la pide, la certificación es un trámite y no un proyecto de seis meses. Es lo mismo que recomendamos en la guía para [escalar los procesos de una startup](/recursos/escalar-procesos-startup/): pocos procesos, bien escritos y con dueño.
 
+### ¿Ayuda la ISO 9001 a conseguir inversión?
+
+El certificado, por sí solo, no cierra una ronda. Lo que ayuda es lo que hay detrás. Un inversor que revisa tu empresa pregunta quién es responsable de cada proceso, cómo se mide y qué pasa si falta una persona clave, y un sistema de calidad que funciona responde a buena parte de esas preguntas.
+
+Si tienes una ronda cerca, no hagas el trabajo dos veces: el mapa de procesos, los responsables, los indicadores y el registro de incidencias sirven para la norma y para la [due diligence operativa](/recursos/checklist-due-diligence-operativa/).
+
+## ISO 9001, ISO 27001 o ISO/IEC 20000-1: cuál va primero
+
+Si vendes software, es probable que un cliente te pregunte por más de una. Cada norma responde a una duda distinta:
+
+| Norma | La duda del cliente | Suele ir primero si… |
+|---|---|---|
+| ISO 9001 | ¿Entregáis de forma fiable lo que prometéis? | Te la piden en una homologación de proveedores o en una licitación |
+| ISO/IEC 27001 | ¿Protegéis bien mi información? | Tratas datos sensibles o tus clientes te envían cuestionarios de seguridad |
+| ISO/IEC 20000-1 | ¿Gestionáis bien el servicio de TI y su soporte? | Vendes servicios gestionados, soporte o infraestructura |
+
+La regla práctica es empezar por la que te pide el cliente que tienes delante. Las tres comparten estructura: el alcance, los objetivos, la auditoría interna y la revisión por la dirección se montan una vez y se amplían después.
+
 ## Qué exige de verdad a una empresa pequeña
 
 La norma no pide un manual de calidad de 200 páginas. Pide que ciertas cosas existan y se puedan demostrar. En una startup, lo esencial se reduce a esto:
@@ -76,6 +98,22 @@ La norma no pide un manual de calidad de 200 páginas. Pide que ciertas cosas ex
 - **Una auditoría interna y una revisión por la dirección**, al menos una vez antes de la auditoría de certificación.
 
 La clave está en la palabra **evidencias**. Un auditor no se queda con lo que le cuentas, sino con lo que puedes enseñar. Por eso tantas empresas que "lo hacen bien" no pasan la auditoría a la primera: lo hacen, pero no lo pueden demostrar.
+
+## Las evidencias que tu startup ya tiene
+
+Pocas startups parten de cero. Muchas evidencias ya se generan solas en las herramientas del día a día; falta reconocerlas y guardarlas con orden. Este es un ejemplo para una empresa de software que vende a otras empresas:
+
+| Lo que pide la norma | Dónde suele estar ya | Lo que suele faltar |
+|---|---|---|
+| Revisar lo que pide el cliente antes de comprometerse | Propuestas y contratos en el CRM | Que alguien confirme por escrito que se puede cumplir |
+| Controlar el diseño y los cambios | Gestor de tareas y revisiones de código | Un criterio escrito de cuándo algo está listo |
+| Verificar antes de entregar | Pruebas automáticas y registro de despliegues | Quién aprueba la entrega y qué pasa si falla |
+| Tratar las incidencias | Herramienta de soporte | La causa y la acción para que no se repita |
+| Medir la satisfacción del cliente | Encuestas, renovaciones y bajas | Revisar el dato con una frecuencia fija |
+| Demostrar la competencia del equipo | Currículums y plan de incorporación | Un registro sencillo por persona |
+| Evaluar a los proveedores | Facturas y contratos | Una lista de los críticos y una revisión al año |
+
+Fíjate en la última columna: casi nunca es un documento largo. Suele ser un responsable, un criterio o una fecha.
 
 ## El camino hasta la certificación
 
@@ -103,6 +141,24 @@ Suele hacerse en dos fases: una primera revisión de que el sistema está listo 
 
 El certificado dura tres años, con auditorías de seguimiento anuales y una de renovación al final del ciclo. Si el sistema está vivo, el seguimiento es un trámite; si la documentación se quedó en un cajón, cada auditoría es una carrera.
 
+## Cuánto se tarda y de qué depende el coste
+
+### Plazos
+
+No hay un plazo único. [Sprinto](https://sprinto.com/iso-9001/certification/) calcula que el proceso suele llevar entre tres y seis meses, según el tamaño, el alcance y lo preparada que esté la empresa. Lo que más lo alarga no es escribir, sino reunir registros: el sistema tiene que haber funcionado un tiempo antes de que alguien pueda auditarlo.
+
+Si un cliente te ha puesto fecha, cuenta hacia atrás desde ella y reserva sitio pronto con la entidad certificadora.
+
+### Coste
+
+Desconfía de cualquier precio cerrado antes de que te pregunten por tu empresa. El coste tiene tres partes:
+
+- **La entidad certificadora.** Cobra sobre todo por días de auditoría, que dependen de las personas incluidas, las sedes y la complejidad de lo que haces. Pide el precio de los tres años, con los seguimientos, y no solo el del primero.
+- **El tiempo de tu equipo.** Suele ser la parte que nadie presupuesta. Se reduce con un alcance pequeño y reutilizando lo que ya tenéis.
+- **La ayuda externa**, si la quieres: puede ser un proyecto completo o solo un diagnóstico y una auditoría interna.
+
+La decisión que más ahorra es el alcance. Certificar el servicio que te pide el cliente es más rápido que certificar toda la empresa, y siempre puedes ampliarlo.
+
 ## Cómo prepararla sin depender de una consultora
 
 Una consultora puede ayudarte, pero no es obligatoria. Muchas startups pueden preparar la mayor parte del trabajo por su cuenta si se organizan bien:
@@ -113,7 +169,7 @@ Una consultora puede ayudarte, pero no es obligatoria. Muchas startups pueden pr
 4. **Empieza por los procesos que tocan al cliente**: venta, alta, entrega del servicio, soporte e incidencias.
 5. **Haz una auditoría interna seria**, aunque sea con alguien de fuera del equipo o con un auditor externo solo para ese paso.
 
-Esto es justo lo que estamos construyendo en Ozmetra: una herramienta que evalúa tus procesos, detecta qué documentos te faltan para cada norma, redacta borradores a partir de cómo trabajáis de verdad y enlaza cada evidencia con su fuente. Ozmetra te prepara para la auditoría; la certificación la concede siempre una entidad de certificación acreditada.
+Si prefieres no hacerlo a solas, en Ozmetra analizamos cómo trabaja tu equipo, te decimos qué te falta para la norma y preparamos borradores a partir de vuestros procesos reales, con cada evidencia enlazada a su fuente. Puedes [contarnos tu caso](/?objetivo=iso#lista). Ozmetra te prepara para la auditoría; la certificación la concede siempre una entidad de certificación acreditada.
 
 ## Errores frecuentes
 

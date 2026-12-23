@@ -1,6 +1,22 @@
-Una checklist de due diligence operativa es la lista de lo que un inversor va a comprobar sobre cómo funciona tu empresa por dentro. Quién decide, cómo se vende, cómo se entrega el producto, cómo se cobra y qué pasa si alguien clave se va. En esta guía tienes qué es, qué pide un fondo área por área, las señales de alarma que bajan el precio y un plan de 4 a 6 semanas para tenerlo listo antes de que llegue la lista de documentación.
+Si vas a levantar una ronda, esta checklist de due diligence para startups te dice qué va a comprobar el inversor sobre cómo funciona tu empresa por dentro: la parte operativa. Quién decide, cómo se vende, cómo se entrega el producto, cómo se cobra y qué pasa si alguien clave se va. En esta guía tienes qué es, qué pide un fondo área por área, las señales de alarma que bajan el precio y un plan de 4 a 6 semanas para tenerlo listo antes de que llegue la lista de documentación.
 
 Está escrita desde el lado del fundador y del responsable de operaciones de una startup o pyme en España, no desde el del fondo. Al final del artículo puedes descargar la checklist completa con puntuación de preparación para saber hoy en qué punto estás.
+
+## Lo mínimo que debes tener listo antes de abrir la ronda
+
+Si solo tienes una tarde, empieza por aquí. Son los puntos que más preguntas provocan cuando fallan:
+
+| Qué preparar | La pregunta que responde |
+|---|---|
+| Ingresos, burn y runway con la misma cifra en todos los documentos | ¿Me puedo fiar de tus números? |
+| Lista de clientes que cuadra con la facturación | ¿Los ingresos son reales y se repiten? |
+| Mapa de procesos de una página, con un responsable por proceso | ¿La empresa funciona sin ti? |
+| Dominio, repositorios y cuentas en la nube a nombre de la empresa | ¿Lo que compro es de la empresa? |
+| Cesiones de propiedad intelectual firmadas por equipo y freelances | ¿Alguien puede reclamar el producto? |
+| Dos personas capaces de desplegar a producción | ¿Qué pasa si se va tu CTO? |
+| Contratos con clientes localizados, con sus condiciones especiales | ¿Qué has prometido que yo no sepa? |
+
+El resto de la guía explica cada área con detalle.
 
 ## Qué es la due diligence operativa (u operacional)
 
@@ -196,7 +212,7 @@ El estudio [LightStartup](https://hdl.handle.net/10125/109456), presentado en HI
 
 La idea útil para tu due diligence es que cada proceso puede estar en un nivel distinto: incompleto (L0), realizado (L1), gestionado (L2) o establecido (L3). Un inversor no espera L3 en todo. Espera que sepas en qué nivel está cada proceso crítico y qué vas a hacer con el dinero para subirlo.
 
-Es lo que estamos construyendo en Ozmetra: una herramienta que entrevista al equipo, lee los documentos que decidas compartir y puntúa cada proceso en cuatro dimensiones (si está definido, si se ejecuta, si se mide y si aguantará el crecimiento), con la fuente de cada conclusión. Puedes ver [el método en que se apoya](/#framework).
+Es lo que hacemos en Ozmetra antes de una ronda: entrevistamos al equipo, leemos los documentos que decidas compartir y puntuamos cada proceso en cuatro dimensiones (si está definido, si se ejecuta, si se mide y si aguantará el crecimiento), con la fuente de cada conclusión. Puedes ver [el método en que se apoya](/#framework) o [contarnos cuándo abres la ronda](/?objetivo=round#lista).
 
 ## Errores frecuentes y por dónde empezar esta semana
 
