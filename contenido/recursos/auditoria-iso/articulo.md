@@ -71,9 +71,35 @@ Habla con quien hace el trabajo, no solo con quien lo dirige. Pide ejemplos conc
 
 Cada hallazgo, con la cláusula afectada, la evidencia que lo sostiene y su gravedad: no conformidad (no se cumple un requisito), observación (se cumple, pero hay riesgo) u oportunidad de mejora.
 
+Un hallazgo bien escrito se entiende sin haber estado en la auditoría. Este es un ejemplo inventado:
+
+| Parte | Mal escrito | Bien escrito |
+|---|---|---|
+| Qué pasa | «Soporte no registra bien» | «En 2 de los 5 tickets revisados no consta la causa del fallo» |
+| Requisito | «No cumple la norma» | «Cláusula 10.2: hay que analizar la causa de las no conformidades» |
+| Evidencia | «Lo comentó el equipo» | «Tickets 118 y 131, revisados en la herramienta de soporte» |
+| Gravedad | «Importante» | «No conformidad menor: el proceso existe y falla en casos aislados» |
+
 ### 6. Cierra las acciones correctivas
 
 Para cada no conformidad: qué la causó, qué vais a cambiar, quién y para cuándo. Y una comprobación posterior de que el cambio ha funcionado. Después, la dirección revisa los resultados en la revisión por la dirección y queda registrado.
+
+## Diez preguntas para tu auditoría interna de ISO 9001
+
+Si no sabes por dónde empezar, usa estas. Todas piden enseñar algo, no explicarlo:
+
+1. ¿Qué servicios cubre el sistema y dónde está escrito? (4.3)
+2. ¿Cuál es la política de calidad y cómo la conoce el equipo? (5.2)
+3. ¿Qué riesgos habéis identificado y qué habéis hecho con ellos? (6.1)
+4. Enséñame un objetivo de calidad y su último dato. (6.2)
+5. ¿Cómo sabéis que esta persona está preparada para este trabajo? (7.2)
+6. Enséñame un contrato reciente y quién comprobó que podíais cumplirlo. (8.2)
+7. ¿Cómo elegisteis a este proveedor y cuándo lo revisasteis? (8.4)
+8. ¿Quién dio el visto bueno a la última entrega? (8.6)
+9. Enséñame el último fallo: causa, acción y comprobación. (10.2)
+10. ¿Qué decidió la dirección en su última revisión? (9.3)
+
+Si alguna respuesta empieza por «normalmente…», pide un caso concreto. Ahí suele estar el hallazgo. Para saber qué registros deberían existir, usa la lista de [documentos y registros obligatorios de la ISO 9001](/recursos/documentos-obligatorios-iso-9001/).
 
 ## Cómo es la auditoría de certificación
 
